@@ -49,13 +49,13 @@ function Index() {
     <SiteLayout>
       {/* Hero */}
       <section className="px-3 pb-4 md:px-6 md:pb-6">
-        <div className="aura-hero glow-ring relative overflow-hidden rounded-[26px] px-5 pb-0 pt-10 md:rounded-[32px] md:px-12 md:pt-16">
+        <div className="aura-hero glow-ring relative overflow-hidden rounded-[26px] px-4 pb-0 pt-10 md:rounded-[32px] md:px-12 md:pt-16">
           <div className="relative z-10 max-w-3xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] uppercase tracking-[0.2em] text-foreground/70">
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
               Available for work
             </span>
-            <h1 className="mt-5 text-[12.5vw] leading-[0.95] sm:text-6xl md:text-8xl">
+            <h1 className="mt-5 text-[10.5vw] leading-[0.95] sm:text-6xl md:text-8xl">
               <span className="text-aura">Creative</span>
               <br />
               Technologist
