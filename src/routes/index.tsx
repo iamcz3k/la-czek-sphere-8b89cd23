@@ -47,14 +47,14 @@ function Index() {
           <div className="relative grid gap-8 md:grid-cols-2 md:items-start">
             <div>
               <p className="text-sm text-primary-foreground/80">Hey, I'm a</p>
-              <h1 className="mt-2 text-6xl text-primary-foreground md:text-8xl">
+              <h1 className="mt-2 text-[13vw] text-primary-foreground sm:text-6xl md:text-8xl">
                 Creative
                 <br />
                 Technologist
               </h1>
             </div>
             <div className="md:pt-14 md:text-right">
-              <p className="font-display text-xl font-bold text-primary-foreground md:text-2xl">
+              <p className="font-display text-lg font-bold text-primary-foreground md:text-2xl">
                 Sound, code and quiet intelligence.
               </p>
               <p className="mt-3 text-sm text-primary-foreground/75">
