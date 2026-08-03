@@ -20,7 +20,9 @@ export const Route = createFileRoute("/contact")({
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://laczek.dpdns.org/contact" },
     ],
+    links: [{ rel: "canonical", href: "https://laczek.dpdns.org/contact" }],
   }),
   component: Contact,
 });

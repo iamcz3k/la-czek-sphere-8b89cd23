@@ -20,7 +20,9 @@ export const Route = createFileRoute("/skills")({
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://laczek.dpdns.org/skills" },
     ],
+    links: [{ rel: "canonical", href: "https://laczek.dpdns.org/skills" }],
   }),
   component: Skills,
 });
