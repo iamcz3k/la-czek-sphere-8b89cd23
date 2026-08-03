@@ -28,9 +28,9 @@ export const Route = createFileRoute("/contact")({
 function Contact() {
   return (
     <SiteLayout>
-      <section className="mx-auto max-w-6xl px-5 py-20">
-        <p className="text-xs uppercase tracking-[0.35em] text-primary">Contact</p>
-        <h1 className="mt-4 text-5xl md:text-6xl">Find Me</h1>
+      <section className="px-5 py-16 md:px-8">
+        <p className="font-display text-lg font-bold text-primary">Contact</p>
+        <h1 className="mt-3 text-5xl md:text-6xl">Find Me</h1>
         <p className="mt-6 max-w-2xl text-muted-foreground">
           Tap any handle to open my profile. WhatsApp opens a free chat with me directly.
         </p>
@@ -42,7 +42,7 @@ function Contact() {
                 href={s.href}
                 target="_blank"
                 rel="noreferrer"
-                className="flex h-full items-center gap-4 rounded-lg matte-panel px-5 py-5 transition-colors hover:border-primary"
+                className="flex h-full items-center gap-4 rounded-2xl bg-card px-5 py-5 transition-colors hover:bg-accent"
               >
                 <BrandIcon name={s.icon} className="h-8 w-8 text-primary" />
                 <span>
@@ -58,11 +58,11 @@ function Contact() {
 
         <div className="mt-14 grid gap-5 md:grid-cols-2">
           <Reveal>
-            <div className="rounded-lg matte-panel p-8">
+            <div className="rounded-2xl bg-card p-8">
               <img
                 src={IMAGES.studio}
                 alt="Music production session"
-                className="h-36 w-full rounded-md object-cover"
+                className="h-36 w-full rounded-xl object-cover"
                 loading="lazy"
               />
               <h2 className="mt-5 text-2xl">Book a music session</h2>
@@ -73,18 +73,18 @@ function Contact() {
                 href={wa("Hello LaCzek, I want to make music with you.")}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-5 inline-flex rounded-md bg-primary px-5 py-3 text-xs font-semibold uppercase tracking-widest text-primary-foreground transition-opacity hover:opacity-90"
+                className="mt-5 inline-flex rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
               >
                 Message on WhatsApp
               </a>
             </div>
           </Reveal>
           <Reveal delay={100}>
-            <div className="rounded-lg matte-panel p-8">
+            <div className="rounded-2xl bg-card p-8">
               <img
                 src={IMAGES.hacker}
                 alt="Hacking courses"
-                className="h-36 w-full rounded-md object-contain"
+                className="h-36 w-full rounded-xl object-contain"
                 loading="lazy"
               />
               <h2 className="mt-5 text-2xl">Hacking courses & jobs</h2>
@@ -95,7 +95,7 @@ function Contact() {
                 href={tg("Hello LaCzek, I am interested in your hacking courses.")}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-5 inline-flex rounded-md border border-border px-5 py-3 text-xs font-semibold uppercase tracking-widest transition-colors hover:border-primary hover:text-primary"
+                className="mt-5 inline-flex rounded-full border border-border px-6 py-3 text-sm font-semibold transition-colors hover:border-primary hover:text-primary"
               >
                 Message on Telegram
               </a>

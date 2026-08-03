@@ -28,9 +28,9 @@ export const Route = createFileRoute("/skills")({
 function Skills() {
   return (
     <SiteLayout>
-      <section className="mx-auto max-w-6xl px-5 py-20">
-        <p className="text-xs uppercase tracking-[0.35em] text-primary">Hobbies & Craft</p>
-        <h1 className="mt-4 text-5xl md:text-6xl">What I Do</h1>
+      <section className="px-5 py-16 md:px-8">
+        <p className="font-display text-lg font-bold text-primary">Hobbies & Craft</p>
+        <h1 className="mt-3 text-5xl md:text-6xl">What I Do</h1>
         <p className="mt-6 max-w-2xl text-muted-foreground">
           Five disciplines, one standard. Pick the one you need and reach me on the channel
           listed under it.
@@ -39,11 +39,11 @@ function Skills() {
         <div className="mt-12 space-y-6">
           {hobbies.map((h, i) => (
             <Reveal key={h.slug} delay={i * 60}>
-              <article className="grid items-center gap-6 rounded-lg matte-panel p-6 md:grid-cols-[auto_1fr_auto] md:p-8">
+              <article className="grid items-center gap-6 rounded-2xl bg-card p-6 md:grid-cols-[auto_1fr_auto] md:p-8">
                 <img
                   src={h.image}
                   alt={`${h.title} emblem`}
-                  className="h-24 w-24 rounded-md object-cover"
+                  className="h-24 w-24 rounded-xl object-cover"
                   loading="lazy"
                 />
                 <div>
@@ -54,7 +54,7 @@ function Skills() {
                   href={h.cta.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex justify-center rounded-md bg-primary px-5 py-3 text-xs font-semibold uppercase tracking-widest text-primary-foreground transition-opacity hover:opacity-90"
+                  className="inline-flex justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
                 >
                   {h.cta.label}
                 </a>
