@@ -38,9 +38,9 @@ const facts = [
 function About() {
   return (
     <SiteLayout>
-      <section className="mx-auto max-w-6xl px-5 py-20">
-        <p className="text-xs uppercase tracking-[0.35em] text-primary">About</p>
-        <h1 className="mt-4 text-5xl md:text-6xl">Titus LaCzek</h1>
+      <section className="px-5 py-16 md:px-8">
+        <p className="font-display text-lg font-bold text-primary">About</p>
+        <h1 className="mt-3 text-5xl md:text-6xl">Titus LaCzek</h1>
         <p className="mt-6 max-w-2xl text-muted-foreground">
           Known online as LA CZEK MD. I was born on 30 October 2007 in Uganda to a South
           African father and a Muganda mother, which makes me both South African and
@@ -55,7 +55,7 @@ function About() {
 
         <div className="mt-12 grid gap-5 md:grid-cols-[1.4fr_1fr]">
           <Reveal>
-            <div className="rounded-lg matte-panel p-8">
+            <div className="rounded-2xl bg-card p-8">
               <h2 className="text-2xl">Personal details</h2>
               <dl className="mt-6 grid gap-4 sm:grid-cols-2">
                 {facts.map((f) => (
@@ -70,11 +70,11 @@ function About() {
             </div>
           </Reveal>
           <Reveal delay={100}>
-            <div className="flex h-full flex-col items-center justify-center rounded-lg matte-panel p-8 text-center">
+            <div className="flex h-full flex-col items-center justify-center rounded-2xl bg-card p-8 text-center">
               <img
-                src={IMAGES.spy}
-                alt="Spy emblem"
-                className="w-40 rounded-md object-cover"
+                src={IMAGES.portrait}
+                alt="Titus LaCzek holding a camera"
+                className="w-56"
                 loading="lazy"
               />
               <p className="mt-6 text-sm text-muted-foreground">
