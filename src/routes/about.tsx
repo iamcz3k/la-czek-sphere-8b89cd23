@@ -1,0 +1,89 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { SiteLayout } from "@/components/site-layout";
+import { Reveal } from "@/components/reveal";
+import { IMAGES, profile } from "@/lib/site-data";
+
+export const Route = createFileRoute("/about")({
+  head: () => ({
+    meta: [
+      { title: "About Titus LaCzek — LA CZEK MD" },
+      {
+        name: "description",
+        content:
+          "Who Titus LaCzek is: born 30 October 2007 in Uganda, South African and Muganda heritage, one of 8 children, and the mind behind LA CZEK MD.",
+      },
+      { property: "og:title", content: "About Titus LaCzek — LA CZEK MD" },
+      {
+        property: "og:description",
+        content: "Background, heritage and family of Titus LaCzek (LA CZEK MD).",
+      },
+      { property: "og:type", content: "profile" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: About,
+});
+
+const facts = [
+  { label: "Full name", value: profile.name },
+  { label: "Date of birth", value: profile.born },
+  { label: "Age", value: `${profile.age} years old` },
+  { label: "Nationality", value: "South African & Muganda" },
+  { label: "Born in", value: "Uganda" },
+  { label: "Father", value: profile.father },
+  { label: "Mother", value: profile.mother },
+  { label: "Siblings", value: `${profile.siblings} siblings` },
+];
+
+function About() {
+  return (
+    <SiteLayout>
+      <section className="mx-auto max-w-6xl px-5 py-20">
+        <p className="text-xs uppercase tracking-[0.35em] text-primary">About</p>
+        <h1 className="mt-4 text-5xl md:text-6xl">Titus LaCzek</h1>
+        <p className="mt-6 max-w-2xl text-muted-foreground">
+          Known online as LA CZEK MD. I was born on 30 October 2007 in Uganda to a South
+          African father and a Muganda mother, which makes me both South African and
+          Muganda. I grew up in a big house — I have {profile.siblings} siblings — and that
+          taught me two things early: how to read people, and how to work when it's loud.
+        </p>
+        <p className="mt-4 max-w-2xl text-muted-foreground">
+          Today I split my time between the studio, the code editor and security work.
+          Music production and software development pay the bills, psychology keeps me
+          sharp, and the quieter work stays quiet.
+        </p>
+
+        <div className="mt-12 grid gap-5 md:grid-cols-[1.4fr_1fr]">
+          <Reveal>
+            <div className="rounded-lg matte-panel p-8">
+              <h2 className="text-2xl">Personal details</h2>
+              <dl className="mt-6 grid gap-4 sm:grid-cols-2">
+                {facts.map((f) => (
+                  <div key={f.label}>
+                    <dt className="text-xs uppercase tracking-widest text-muted-foreground">
+                      {f.label}
+                    </dt>
+                    <dd className="mt-1">{f.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </Reveal>
+          <Reveal delay={100}>
+            <div className="flex h-full flex-col items-center justify-center rounded-lg matte-panel p-8 text-center">
+              <img
+                src={IMAGES.spy}
+                alt="Spy emblem"
+                className="w-40 rounded-md object-cover"
+                loading="lazy"
+              />
+              <p className="mt-6 text-sm text-muted-foreground">
+                Eyes open. Mouth shut. Suit on.
+              </p>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+    </SiteLayout>
+  );
+}
