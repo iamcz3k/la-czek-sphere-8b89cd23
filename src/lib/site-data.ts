@@ -111,7 +111,7 @@ export const hobbies = [
 
 export const profile = {
   name: "Titus LaCzek",
-  brand: "LA CZEK MD",
+  brand: "LA CZEK V3",
   born: "30 October 2007",
   age: 18,
   nationality: "South African & Muganda — born in Uganda",
