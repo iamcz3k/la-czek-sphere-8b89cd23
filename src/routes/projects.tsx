@@ -6,13 +6,13 @@ import { IMAGES, tg, wa } from "@/lib/site-data";
 export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
-      { title: "Projects & Work — LA CZEK MD" },
+      { title: "Projects & Work — LA CZEK V3" },
       {
         name: "description",
         content:
           "Websites, music and security work by Titus LaCzek. Visit LaCzek Stream, book a beat, or request a private job.",
       },
-      { property: "og:title", content: "Projects & Work — LA CZEK MD" },
+      { property: "og:title", content: "Projects & Work — LA CZEK V3" },
       {
         property: "og:description",
         content: "See LaCzek Stream and other work by Titus LaCzek, or hire him directly.",

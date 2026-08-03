@@ -6,13 +6,13 @@ import { hobbies } from "@/lib/site-data";
 export const Route = createFileRoute("/skills")({
   head: () => ({
     meta: [
-      { title: "What I Do — Music, Code, Hacking & Psychology | LA CZEK MD" },
+      { title: "What I Do — Music, Code, Hacking & Psychology | LA CZEK V3" },
       {
         name: "description",
         content:
           "Titus LaCzek's crafts: music production, software development, hacking courses, psychology and intelligence work — with direct booking links.",
       },
-      { property: "og:title", content: "What I Do — LA CZEK MD" },
+      { property: "og:title", content: "What I Do — LA CZEK V3" },
       {
         property: "og:description",
         content:
