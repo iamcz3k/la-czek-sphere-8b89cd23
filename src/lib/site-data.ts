@@ -9,6 +9,8 @@ export const IMAGES = {
   filmmaker: "/images/filmmaker.png",
   hatOutline: "/images/hat-outline.png",
   hatSilhouette: "/images/hat-silhouette.png",
+  portrait: "/images/hero-portrait.png",
+  techMeme: "/images/tech-meme.png",
 };
 
 export const WHATSAPP_NUMBER = "256704232796";
