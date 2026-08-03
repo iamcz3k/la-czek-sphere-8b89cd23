@@ -4,10 +4,12 @@ export function Reveal({
   children,
   className = "",
   delay = 0,
+  variant = "up",
 }: {
   children: ReactNode;
   className?: string;
   delay?: number;
+  variant?: "up" | "scale" | "left";
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
@@ -35,7 +37,7 @@ export function Reveal({
       ref={ref}
       data-visible={visible}
       style={{ transitionDelay: `${delay}ms` }}
-      className={`reveal-on-scroll ${className}`}
+      className={`reveal-${variant} ${className}`}
     >
       {children}
     </div>

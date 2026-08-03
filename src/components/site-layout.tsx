@@ -25,13 +25,13 @@ export function SiteLayout({ children }: { children: ReactNode }) {
   return (
     <div className="page-shell min-h-screen px-3 py-3 md:px-6 md:py-6">
       <div className="mx-auto max-w-6xl overflow-hidden rounded-[28px] bg-background">
-      <header className="sticky top-0 z-50 bg-background/80 backdrop-blur">
+      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/70 backdrop-blur-xl">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4 md:flex md:justify-between md:px-8">
           <Link to="/" className="flex min-w-0 items-center gap-3">
             <img
               src={IMAGES.logo}
-              alt="LA CZEK MD logo"
-              className="h-9 w-9 shrink-0 rounded-full object-cover ring-1 ring-border"
+              alt="LA CZEK V3 hat logo"
+              className="h-9 w-9 shrink-0 object-contain"
             />
             <span className="truncate font-display text-lg font-extrabold tracking-tight">
               {profile.brand}
@@ -74,7 +74,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       </header>
 
       {open && (
-        <div className="fixed inset-0 z-[60] bg-background md:hidden">
+        <div className="fixed inset-0 z-[60] aura-hero animate-in fade-in duration-300 md:hidden">
           <div className="flex h-16 items-center justify-between px-5">
             <span className="font-display text-lg font-extrabold">{profile.brand}</span>
             <button
@@ -115,7 +115,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             ))}
           </div>
           <img
-            src={IMAGES.hatSilhouette}
+            src={IMAGES.logo}
             alt=""
             aria-hidden="true"
             className="pointer-events-none absolute bottom-6 right-6 w-40 opacity-10 invert"
@@ -130,8 +130,8 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           <div className="flex items-center gap-3">
             <img
               src={IMAGES.logo}
-              alt="LA CZEK MD logo"
-              className="h-8 w-8 rounded-full object-cover ring-1 ring-border"
+              alt="LA CZEK V3 hat logo"
+              className="h-8 w-8 object-contain"
             />
             <p className="text-sm text-muted-foreground">
               © {new Date().getFullYear()} {profile.brand} — {profile.name}

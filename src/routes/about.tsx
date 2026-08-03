@@ -6,20 +6,22 @@ import { IMAGES, profile } from "@/lib/site-data";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Titus LaCzek — LA CZEK MD" },
+      { title: "About Titus LaCzek — LA CZEK V3" },
       {
         name: "description",
         content:
-          "Who Titus LaCzek is: born 30 October 2007 in Uganda, South African and Muganda heritage, one of 8 children, and the mind behind LA CZEK MD.",
+          "Who Titus LaCzek is: born 30 October 2007 in Uganda, South African and Muganda heritage, one of 8 children, and the mind behind LA CZEK V3.",
       },
-      { property: "og:title", content: "About Titus LaCzek — LA CZEK MD" },
+      { property: "og:title", content: "About Titus LaCzek — LA CZEK V3" },
       {
         property: "og:description",
-        content: "Background, heritage and family of Titus LaCzek (LA CZEK MD).",
+        content: "Background, heritage and family of Titus LaCzek (LA CZEK V3).",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: "https://laczek.dpdns.org/about" },
     ],
+    links: [{ rel: "canonical", href: "https://laczek.dpdns.org/about" }],
   }),
   component: About,
 });
@@ -42,7 +44,7 @@ function About() {
         <p className="font-display text-lg font-bold text-primary">About</p>
         <h1 className="mt-3 text-5xl md:text-6xl">Titus LaCzek</h1>
         <p className="mt-6 max-w-2xl text-muted-foreground">
-          Known online as LA CZEK MD. I was born on 30 October 2007 in Uganda to a South
+          Known online as LA CZEK V3. I was born on 30 October 2007 in Uganda to a South
           African father and a Muganda mother, which makes me both South African and
           Muganda. I grew up in a big house — I have {profile.siblings} siblings — and that
           taught me two things early: how to read people, and how to work when it's loud.

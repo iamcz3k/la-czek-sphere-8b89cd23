@@ -1,7 +1,10 @@
-export const LOGO = "/images/laczek-logo.jpg";
+export const LOGO = "/images/logo-hat.png";
 
 export const IMAGES = {
-  logo: "/images/laczek-logo.jpg",
+  logo: "/images/logo-hat.png",
+  logoLegacy: "/images/laczek-logo.jpg",
+  figureSofa: "/images/figure-sofa.png",
+  hackerDesk: "/images/hacker-desk.png",
   brain: "/images/brain.jpg",
   spy: "/images/spy.jpg",
   hacker: "/images/joker-pixel.png",
@@ -108,7 +111,7 @@ export const hobbies = [
 
 export const profile = {
   name: "Titus LaCzek",
-  brand: "LA CZEK MD",
+  brand: "LA CZEK V3",
   born: "30 October 2007",
   age: 18,
   nationality: "South African & Muganda — born in Uganda",
