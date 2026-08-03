@@ -1,7 +1,10 @@
-export const LOGO = "/images/laczek-logo.jpg";
+export const LOGO = "/images/logo-hat.png";
 
 export const IMAGES = {
-  logo: "/images/laczek-logo.jpg",
+  logo: "/images/logo-hat.png",
+  logoLegacy: "/images/laczek-logo.jpg",
+  figureSofa: "/images/figure-sofa.png",
+  hackerDesk: "/images/hacker-desk.png",
   brain: "/images/brain.jpg",
   spy: "/images/spy.jpg",
   hacker: "/images/joker-pixel.png",
