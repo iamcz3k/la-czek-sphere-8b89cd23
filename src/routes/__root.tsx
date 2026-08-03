@@ -77,21 +77,25 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "LA CZEK MD — Titus LaCzek" },
+      { title: "LA CZEK MD — Titus LaCzek | Producer, Developer, Hacker" },
       {
         name: "description",
         content:
-          "Official website of Titus LaCzek (LA CZEK MD): music production, software development, hacking, psychology and more.",
+          "Official site of Titus LaCzek (LA CZEK MD): music production, software development, hacking courses, psychology and more. Projects, socials and direct contact.",
       },
       { name: "author", content: "Titus LaCzek" },
-      { property: "og:title", content: "LA CZEK MD — Titus LaCzek" },
+      { property: "og:title", content: "LA CZEK MD — Titus LaCzek | Producer, Developer, Hacker" },
       {
         property: "og:description",
-        content: "Music production, software development, hacking, psychology and spy work.",
+        content: "Official site of Titus LaCzek (LA CZEK MD): music production, software development, hacking courses, psychology and more. Projects, socials and direct contact.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@iam_czek" },
+      { name: "twitter:title", content: "LA CZEK MD — Titus LaCzek | Producer, Developer, Hacker" },
+      { name: "twitter:description", content: "Official site of Titus LaCzek (LA CZEK MD): music production, software development, hacking courses, psychology and more. Projects, socials and direct contact." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e2b1834b-2c04-4c41-8be6-505ec7e4fe2d/id-preview-eb5125b5--6553807d-134e-4484-8a33-221ce3a5925c.lovable.app-1785725124869.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e2b1834b-2c04-4c41-8be6-505ec7e4fe2d/id-preview-eb5125b5--6553807d-134e-4484-8a33-221ce3a5925c.lovable.app-1785725124869.png" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },

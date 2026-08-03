@@ -13,11 +13,11 @@ export const Route = createFileRoute("/")({
         content:
           "Official site of Titus LaCzek (LA CZEK MD): music production, software development, hacking courses, psychology and more. Projects, socials and direct contact.",
       },
-      { property: "og:title", content: "LA CZEK MD — Titus LaCzek" },
+      { property: "og:title", content: "LA CZEK MD — Titus LaCzek | Producer, Developer, Hacker" },
       {
         property: "og:description",
         content:
-          "Music production, software development, hacking, psychology and spy work. Contact LaCzek directly.",
+          "Official site of Titus LaCzek (LA CZEK MD): music production, software development, hacking courses, psychology and more. Projects, socials and direct contact.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
