@@ -55,7 +55,7 @@ function Index() {
               <span className="h-1.5 w-1.5 rounded-full bg-primary" />
               Available for work
             </span>
-            <h1 className="mt-5 text-[15vw] leading-[0.9] sm:text-6xl md:text-8xl">
+            <h1 className="mt-5 text-[12.5vw] leading-[0.95] sm:text-6xl md:text-8xl">
               <span className="text-aura">Creative</span>
               <br />
               Technologist
