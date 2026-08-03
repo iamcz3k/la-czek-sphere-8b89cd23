@@ -1,0 +1,116 @@
+export const LOGO = "/images/laczek-logo.jpg";
+
+export const IMAGES = {
+  logo: "/images/laczek-logo.jpg",
+  brain: "/images/brain.jpg",
+  spy: "/images/spy.jpg",
+  hacker: "/images/joker-pixel.png",
+  studio: "/images/studio.jpg",
+  filmmaker: "/images/filmmaker.png",
+  hatOutline: "/images/hat-outline.png",
+  hatSilhouette: "/images/hat-silhouette.png",
+};
+
+export const WHATSAPP_NUMBER = "256704232796";
+
+export const wa = (message: string) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+export const tg = (message: string) =>
+  `https://t.me/sfw_czek?text=${encodeURIComponent(message)}`;
+
+export const socials = [
+  {
+    name: "Instagram",
+    handle: "@iamczek",
+    href: "https://instagram.com/iamczek",
+    icon: "instagram" as const,
+  },
+  {
+    name: "X (Twitter)",
+    handle: "@iam_czek",
+    href: "https://x.com/iam_czek",
+    icon: "x" as const,
+  },
+  {
+    name: "Twitch",
+    handle: "@iamcz3k",
+    href: "https://twitch.tv/iamcz3k",
+    icon: "twitch" as const,
+  },
+  {
+    name: "TikTok",
+    handle: "@iamczek",
+    href: "https://tiktok.com/@iamczek",
+    icon: "tiktok" as const,
+  },
+  {
+    name: "Telegram",
+    handle: "@sfw_czek",
+    href: "https://t.me/sfw_czek",
+    icon: "telegram" as const,
+  },
+  {
+    name: "WhatsApp",
+    handle: "+256 704 232 796",
+    href: wa("Hello LaCzek"),
+    icon: "whatsapp" as const,
+  },
+];
+
+export const hobbies = [
+  {
+    slug: "music",
+    title: "Music Production",
+    image: IMAGES.studio,
+    blurb:
+      "Beats, mixing and full arrangements built in the DAW — from mystery keys and trombones to hard 128 BPM leads.",
+    cta: { label: "Make music with me", href: wa("Hello LaCzek, I want to make music with you.") },
+  },
+  {
+    slug: "software",
+    title: "Software Developing",
+    image: IMAGES.filmmaker,
+    blurb:
+      "Websites and web apps built end to end — clean interfaces, fast pages and things that actually ship.",
+    cta: { label: "See my work", href: "https://laczekstream.qzz.io" },
+  },
+  {
+    slug: "hacking",
+    title: "Hacking",
+    image: IMAGES.hacker,
+    blurb:
+      "Security work and hacking courses. Private lessons and jobs are handled on Telegram only.",
+    cta: {
+      label: "Contact on Telegram",
+      href: tg("Hello LaCzek, I am interested in your hacking courses."),
+    },
+  },
+  {
+    slug: "psychology",
+    title: "Psychologist",
+    image: IMAGES.brain,
+    blurb:
+      "Reading people, behaviour patterns and the mind — the quiet skill behind everything else I do.",
+    cta: { label: "Talk to me", href: wa("Hello LaCzek, I would like to talk about psychology.") },
+  },
+  {
+    slug: "spy",
+    title: "Spy",
+    image: IMAGES.spy,
+    blurb:
+      "Information, observation and discretion. Eyes open, mouth shut, suit on.",
+    cta: { label: "Discreet enquiry", href: tg("Hello LaCzek, I have a discreet enquiry.") },
+  },
+];
+
+export const profile = {
+  name: "Titus LaCzek",
+  brand: "LA CZEK MD",
+  born: "30 October 2007",
+  age: 18,
+  nationality: "South African & Muganda — born in Uganda",
+  father: "South African dad",
+  mother: "Muganda mom",
+  siblings: 7,
+};
