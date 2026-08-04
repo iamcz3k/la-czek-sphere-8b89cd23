@@ -7,13 +7,13 @@ import { IMAGES, socials, tg, wa } from "@/lib/site-data";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact & Socials — LA CZEK V3" },
+      { title: "Contact & Socials — LACZEK" },
       {
         name: "description",
         content:
           "Reach Titus LaCzek on WhatsApp (+256 704 232 796), Telegram @sfw_czek, Instagram @iamczek, X @iam_czek, Twitch @iamcz3k and TikTok @iamczek.",
       },
-      { property: "og:title", content: "Contact & Socials — LA CZEK V3" },
+      { property: "og:title", content: "Contact & Socials — LACZEK" },
       {
         property: "og:description",
         content: "All the ways to reach Titus LaCzek — WhatsApp is free and always open.",
