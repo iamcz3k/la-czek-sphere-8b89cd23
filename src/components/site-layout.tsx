@@ -23,39 +23,39 @@ export function SiteLayout({ children }: { children: ReactNode }) {
   }, [open]);
 
   return (
-    <div className="page-shell min-h-screen px-3 py-3 md:px-6 md:py-6">
-      <div className="mx-auto max-w-6xl overflow-hidden rounded-[28px] bg-background">
-      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/70 backdrop-blur-xl">
+    <div className="page-shell min-h-screen px-2 py-2 md:px-4 md:py-4">
+      <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl bg-background">
+      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4 md:flex md:justify-between md:px-8">
-          <Link to="/" className="flex min-w-0 items-center gap-3">
+          <Link to="/" className="flex min-w-0 items-center gap-2.5">
             <img
               src={IMAGES.logo}
-              alt="LA CZEK V3 hat logo"
-              className="h-9 w-9 shrink-0 object-contain"
+              alt="LACZEK hat logo"
+              className="h-8 w-8 shrink-0 object-contain"
             />
-            <span className="truncate font-display text-lg font-extrabold tracking-tight">
+            <span className="truncate font-display text-2xl tracking-[0.08em]">
               {profile.brand}
             </span>
           </Link>
 
-          <nav className="hidden items-center gap-8 md:flex">
+          <nav className="hidden items-center gap-7 md:flex">
             {nav.map((item) => (
               <Link
                 key={item.to}
                 to={item.to}
                 activeOptions={{ exact: item.to === "/" }}
                 activeProps={{ className: "text-primary" }}
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground transition-colors hover:text-foreground"
               >
                 {item.label}
               </Link>
             ))}
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 rounded-full bg-primary py-2 pl-5 pr-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
+              className="inline-flex items-center gap-2 rounded-full bg-primary py-2 pl-5 pr-2 text-[11px] font-bold uppercase tracking-[0.18em] text-primary-foreground transition-opacity hover:opacity-90"
             >
               Get in touch
-              <span className="grid h-7 w-7 place-items-center rounded-full bg-background/25">
+              <span className="grid h-6 w-6 place-items-center rounded-full bg-background/25">
                 <ArrowUpRight className="h-4 w-4" />
               </span>
             </Link>
@@ -76,7 +76,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       {open && (
         <div className="fixed inset-0 z-[60] aura-hero animate-in fade-in duration-300 md:hidden">
           <div className="flex h-16 items-center justify-between px-5">
-            <span className="font-display text-lg font-extrabold">{profile.brand}</span>
+            <span className="font-display text-2xl tracking-[0.08em]">{profile.brand}</span>
             <button
               type="button"
               aria-label="Close menu"
@@ -94,7 +94,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                 onClick={() => setOpen(false)}
                 activeOptions={{ exact: item.to === "/" }}
                 activeProps={{ className: "text-primary" }}
-                className="border-b border-border/60 py-4 font-display text-3xl font-extrabold tracking-tight"
+                className="border-b border-border/60 py-4 font-display text-4xl tracking-[0.04em]"
               >
                 {item.label}
               </Link>
@@ -130,7 +130,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           <div className="flex items-center gap-3">
             <img
               src={IMAGES.logo}
-              alt="LA CZEK V3 hat logo"
+              alt="LACZEK hat logo"
               className="h-8 w-8 object-contain"
             />
             <p className="text-sm text-muted-foreground">
