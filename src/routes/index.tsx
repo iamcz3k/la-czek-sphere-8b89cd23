@@ -312,6 +312,8 @@ function Index() {
       </section>
 
       {/* Closing band */}
+      <HackBooking />
+
       <section className="px-5 pb-14 md:px-8">
         <Reveal>
           <div className="aura-plate overflow-hidden rounded-2xl p-6 md:p-10">
