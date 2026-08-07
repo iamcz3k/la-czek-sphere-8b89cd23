@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { BrandIcon } from "@/components/brand-icons";
-import { IMAGES, socials, tg, wa } from "@/lib/site-data";
+import { IMAGES, socials, wa } from "@/lib/site-data";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
