@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { BrandIcon } from "@/components/brand-icons";
-import { IMAGES, socials, tg, wa } from "@/lib/site-data";
+import { IMAGES, socials, wa } from "@/lib/site-data";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -91,15 +91,15 @@ function Contact() {
               />
               <h2 className="mt-5 text-2xl">Hacking courses & jobs</h2>
               <p className="mt-2 text-sm text-muted-foreground">
-                Telegram only — @sfw_czek.
+                Booked on WhatsApp — +256 704 232 796.
               </p>
               <a
-                href={tg("Hello LaCzek, I am interested in your hacking courses.")}
+                href={wa("Hello LaCzek, I am interested in your hacking courses.")}
                 target="_blank"
                 rel="noreferrer"
                 className="mt-5 inline-flex rounded-full border border-border px-6 py-3 text-sm font-semibold transition-colors hover:border-primary hover:text-primary"
               >
-                Message on Telegram
+                Message on WhatsApp
               </a>
             </div>
           </Reveal>

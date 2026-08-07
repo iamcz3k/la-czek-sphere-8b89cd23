@@ -73,9 +73,9 @@ const selectedWork = [
   {
     n: "03",
     title: "Night Desk",
-    meta: ["Security", "Courses on Telegram"],
+    meta: ["Security", "Booked on WhatsApp"],
     image: IMAGES.hackerDesk,
-    href: "https://t.me/sfw_czek",
+    href: wa("Hello LaCzek, I am interested in your hacking courses."),
     span: "",
   },
   {
@@ -124,13 +124,9 @@ function Index() {
                 </div>
 
                 <div className="relative z-20 pb-10 md:pb-16">
-                  <h2 className="text-3xl tracking-wide md:text-4xl">
-                    Built in the dark <span className="text-primary">✦</span>
-                  </h2>
-                  <p className="mt-4 max-w-sm text-sm leading-relaxed text-foreground/70">
+                  <p className="max-w-sm text-sm leading-relaxed text-foreground/70">
                     I make music, build websites and teach security. 18, born in Uganda
-                    to a South African dad and a Muganda mom — one standard across
-                    everything I touch.
+                    to a South African dad and a Muganda mom.
                   </p>
                   <p className="eyebrow mt-6">Based in Kampala, Uganda</p>
                   <div className="mt-6 flex flex-wrap gap-3">
@@ -164,7 +160,7 @@ function Index() {
               key={`${m}-${i}`}
               className="font-display text-xl font-extrabold uppercase tracking-tight text-foreground/25 md:text-3xl"
             >
-              {m} <span className="text-primary">✦</span>
+              {m} <span className="text-primary">·</span>
             </span>
           ))}
         </div>
@@ -176,7 +172,7 @@ function Index() {
           <h2 className="text-4xl md:text-5xl">
             The Work <span className="text-primary">↘</span>
           </h2>
-          <p className="eyebrow max-w-[16rem] text-right">Things I built and bring to life</p>
+        <p className="eyebrow max-w-[16rem] text-right">Recent projects and sessions</p>
         </div>
 
         <div className="mt-8 grid gap-3 md:grid-cols-3">
@@ -320,11 +316,11 @@ function Index() {
             <div className="grid gap-8 md:grid-cols-[1.2fr_minmax(0,1fr)] md:items-end">
               <div>
                 <h2 className="text-5xl leading-[0.85] md:text-7xl">
-                  Let's Create
+                  Got A Job
                   <br />
-                  Something
+                  For
                   <br />
-                  <span className="text-aura">Unforgettable</span>
+                  <span className="text-aura">Me?</span>
                 </h2>
                 <p className="mt-5 max-w-md text-sm text-foreground/70">
                   Born {profile.born}, {profile.age} years old. {profile.nationality}.

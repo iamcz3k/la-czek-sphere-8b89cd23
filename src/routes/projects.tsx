@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
-import { IMAGES, tg, wa } from "@/lib/site-data";
+import { IMAGES, wa } from "@/lib/site-data";
 
 export const Route = createFileRoute("/projects")({
   head: () => ({
@@ -72,7 +72,7 @@ export const Route = createFileRoute("/projects")({
                   "@type": "Course",
                   name: "Security & Hacking Courses",
                   description:
-                    "Private security and hacking courses arranged on Telegram only.",
+                    "Private security and hacking courses booked on WhatsApp.",
                   provider: { "@id": "https://laczek.dpdns.org/#person" },
                   hasCourseInstance: {
                     "@type": "CourseInstance",
@@ -111,11 +111,11 @@ const work = [
   {
     title: "Security & Hacking Courses",
     image: IMAGES.hacker,
-    tag: "Private — Telegram only",
-    text: "Courses and private jobs. All arrangements are handled on Telegram, nowhere else.",
+    tag: "Private — WhatsApp only",
+    text: "Courses and private jobs. Everything is arranged on WhatsApp.",
     cta: {
-      label: "Contact on Telegram",
-      href: tg("Hello LaCzek, I am interested in your hacking courses."),
+      label: "Book on WhatsApp",
+      href: wa("Hello LaCzek, I am interested in your hacking courses."),
     },
   },
 ];
