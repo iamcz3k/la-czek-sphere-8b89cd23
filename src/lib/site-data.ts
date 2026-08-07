@@ -111,6 +111,8 @@ export const hobbies = [
 
 export const profile = {
   name: "Titus LaCzek",
+};
+  name: "Titus LaCzek",
   brand: "LACZEK",
   born: "30 October 2007",
   age: 18,
