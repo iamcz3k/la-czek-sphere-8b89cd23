@@ -85,10 +85,10 @@ export const hobbies = [
     title: "Hacking",
     image: IMAGES.hacker,
     blurb:
-      "Security work and hacking courses. Private lessons and jobs are handled on Telegram only.",
+      "Security work and hacking courses. Lessons and jobs are booked on WhatsApp.",
     cta: {
-      label: "Contact on Telegram",
-      href: tg("Hello LaCzek, I am interested in your hacking courses."),
+      label: "Book on WhatsApp",
+      href: wa("Hello LaCzek, I am interested in your hacking courses."),
     },
   },
   {
@@ -105,7 +105,7 @@ export const hobbies = [
     image: IMAGES.spy,
     blurb:
       "Information, observation and discretion. Eyes open, mouth shut, suit on.",
-    cta: { label: "Discreet enquiry", href: tg("Hello LaCzek, I have a discreet enquiry.") },
+    cta: { label: "Discreet enquiry", href: wa("Hello LaCzek, I have a discreet enquiry.") },
   },
 ];
 
