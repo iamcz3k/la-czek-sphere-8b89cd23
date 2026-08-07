@@ -4,6 +4,7 @@ import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { BrandIcon } from "@/components/brand-icons";
 import { IMAGES, hobbies, profile, socials, wa } from "@/lib/site-data";
+import { HackBooking } from "@/components/hack-booking";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -97,18 +98,21 @@ const process = [
 function Index() {
   return (
     <SiteLayout>
-      {/* Editorial hero */}
+      {/* Hero */}
       <section className="relative">
         <div className="aura-hero relative overflow-hidden">
-          {/* Mobile: stacked masthead. Desktop: title overlapping portrait. */}
-          <div className="relative px-5 pt-10 md:px-10 md:pt-12">
-            <p className="eyebrow">Portfolio — Est. 2007</p>
+          <div className="relative px-5 pt-12 md:px-10 md:pt-16">
+            <p className="eyebrow">Kampala, Uganda — Est. 2007</p>
 
-            <h1 className="editorial-title mt-4 text-[24vw] leading-[0.8] text-foreground md:text-[13.5vw]">
-              <span className="block md:relative md:z-20">Portfolio</span>
+            <h1 className="editorial-title mt-4 text-[17vw] leading-[0.82] text-foreground md:text-[9vw]">
+              <span className="block">Titus</span>
+              <span className="block text-aura">LaCzek</span>
             </h1>
+            <p className="mt-4 max-w-md text-sm uppercase tracking-[0.2em] text-muted-foreground">
+              Music · Code · Security · Mind
+            </p>
 
-            <div className="relative md:-mt-[7vw]">
+            <div className="relative mt-6">
               <div className="ink-blot pointer-events-none absolute left-1/2 top-1/4 h-64 w-64 -translate-x-1/2 md:h-[26rem] md:w-[26rem]" />
               <div className="relative grid gap-8 md:grid-cols-[1fr_minmax(0,34%)] md:items-end">
                 <div className="relative z-10 flex justify-center md:justify-start">
@@ -121,7 +125,7 @@ function Index() {
 
                 <div className="relative z-20 pb-10 md:pb-16">
                   <h2 className="text-3xl tracking-wide md:text-4xl">
-                    {profile.name} <span className="text-primary">✦</span>
+                    Built in the dark <span className="text-primary">✦</span>
                   </h2>
                   <p className="mt-4 max-w-sm text-sm leading-relaxed text-foreground/70">
                     I make music, build websites and teach security. 18, born in Uganda
@@ -134,7 +138,7 @@ function Index() {
                       to="/projects"
                       className="rounded-full bg-foreground px-6 py-3 text-xs font-bold uppercase tracking-[0.18em] text-background transition-transform duration-300 hover:-translate-y-0.5"
                     >
-                      Selected work
+                      My work
                     </Link>
                     <a
                       href={wa("Hello LaCzek")}
@@ -170,7 +174,7 @@ function Index() {
       <section className="px-5 py-12 md:px-8 md:py-16">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 className="text-4xl md:text-5xl">
-            Selected Work <span className="text-primary">↘</span>
+            The Work <span className="text-primary">↘</span>
           </h2>
           <p className="eyebrow max-w-[16rem] text-right">Things I built and bring to life</p>
         </div>
