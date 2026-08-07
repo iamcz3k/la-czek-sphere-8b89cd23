@@ -111,7 +111,7 @@ const work = [
   {
     title: "Security & Hacking Courses",
     image: IMAGES.hacker,
-    tag: "Private — Telegram only",
+    tag: "Private — WhatsApp only",
     text: "Courses and private jobs. Everything is arranged on WhatsApp.",
     cta: {
       label: "Book on WhatsApp",
