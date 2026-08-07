@@ -111,8 +111,6 @@ export const hobbies = [
 
 export const profile = {
   name: "Titus LaCzek",
-};
-  name: "Titus LaCzek",
   brand: "LACZEK",
   born: "30 October 2007",
   age: 18,
@@ -121,3 +119,19 @@ export const profile = {
   mother: "Muganda mom",
   siblings: 7,
 };
+
+export const hackTargets = [
+  { name: "WhatsApp", icon: "whatsapp" as const },
+  { name: "Instagram", icon: "instagram" as const },
+  { name: "Facebook", icon: "facebook" as const },
+  { name: "Snapchat", icon: "snapchat" as const },
+  { name: "TikTok", icon: "tiktok" as const },
+  { name: "Telegram", icon: "telegram" as const },
+  { name: "X (Twitter)", icon: "x" as const },
+  { name: "Gmail / Email", icon: "gmail" as const },
+  { name: "Discord", icon: "discord" as const },
+  { name: "Twitch", icon: "twitch" as const },
+].map((t) => ({
+  ...t,
+  href: wa(`Hello LaCzek, I want to book a hacking job for ${t.name}.`),
+}));
