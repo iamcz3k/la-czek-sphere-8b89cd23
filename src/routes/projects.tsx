@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
-import { IMAGES, tg, wa } from "@/lib/site-data";
+import { IMAGES, wa } from "@/lib/site-data";
 
 export const Route = createFileRoute("/projects")({
   head: () => ({
