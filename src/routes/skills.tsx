@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { hobbies } from "@/lib/site-data";
+import { HackBooking } from "@/components/hack-booking";
 
 export const Route = createFileRoute("/skills")({
   head: () => ({
@@ -31,7 +32,7 @@ function Skills() {
   return (
     <SiteLayout>
       <section className="px-5 py-16 md:px-8">
-        <p className="font-display text-lg font-bold text-primary">Hobbies & Craft</p>
+        <p className="eyebrow">Hobbies & Craft</p>
         <h1 className="mt-3 text-5xl md:text-6xl">What I Do</h1>
         <p className="mt-6 max-w-2xl text-muted-foreground">
           Five disciplines, one standard. Pick the one you need and reach me on the channel
@@ -41,7 +42,7 @@ function Skills() {
         <div className="mt-12 space-y-6">
           {hobbies.map((h, i) => (
             <Reveal key={h.slug} delay={i * 60}>
-              <article className="grid items-center gap-6 rounded-2xl bg-card p-6 md:grid-cols-[auto_1fr_auto] md:p-8">
+              <article className="mag-tile grid items-center gap-6 rounded-2xl p-6 md:grid-cols-[auto_1fr_auto] md:p-8">
                 <img
                   src={h.image}
                   alt={`${h.title} emblem`}
@@ -65,6 +66,8 @@ function Skills() {
           ))}
         </div>
       </section>
+
+      <HackBooking />
     </SiteLayout>
   );
 }
