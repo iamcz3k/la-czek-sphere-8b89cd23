@@ -109,15 +109,31 @@ export const hobbies = [
   },
 ];
 
+const BIRTH_DATE = new Date("2007-10-30T00:00:00Z");
+
+export function currentAge(now: Date = new Date()) {
+  let age = now.getUTCFullYear() - BIRTH_DATE.getUTCFullYear();
+  const beforeBirthday =
+    now.getUTCMonth() < BIRTH_DATE.getUTCMonth() ||
+    (now.getUTCMonth() === BIRTH_DATE.getUTCMonth() &&
+      now.getUTCDate() < BIRTH_DATE.getUTCDate());
+  if (beforeBirthday) age -= 1;
+  return age;
+}
+
 export const profile = {
   name: "Titus LaCzek",
   brand: "LACZEK",
   born: "30 October 2007",
-  age: 18,
+  birthDate: "2007-10-30",
+  get age() {
+    return currentAge();
+  },
   nationality: "South African & Ugandan — born in Uganda",
   father: "South African dad",
   mother: "Ugandan mom",
   siblings: 7,
+  beliefs: "Atheist",
 };
 
 export const hackTargets = [
