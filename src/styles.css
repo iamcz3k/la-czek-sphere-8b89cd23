@@ -175,7 +175,7 @@
 }
 
 @utility page-shell {
-  background-color: oklch(0.07 0 0);
+  background-color: transparent;
 }
 
 @utility reveal-on-scroll {

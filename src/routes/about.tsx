@@ -10,7 +10,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Who Titus LaCzek is: born 30 October 2007 in Uganda to a South African father and a Ugandan mother, one of 8 children, and the mind behind LACZEK.",
+          "Who Titus LaCzek is: born 30 October 2007 in Uganda to a South African father and a Ugandan mother, one of 8 children, psychologist and atheist, and the mind behind LACZEK.",
       },
       { property: "og:title", content: "About Titus LaCzek — LACZEK" },
       {
@@ -51,6 +51,7 @@ const facts = [
   { label: "Father", value: profile.father },
   { label: "Mother", value: profile.mother },
   { label: "Siblings", value: `${profile.siblings} siblings` },
+  { label: "Beliefs", value: "Atheist" },
 ];
 
 function About() {
@@ -67,8 +68,9 @@ function About() {
         </p>
         <p className="mt-4 max-w-2xl text-muted-foreground">
           Today I split my time between the studio, the code editor and security work.
-          Music production and software development pay the bills, psychology keeps me
-          sharp, and the quieter work stays quiet.
+          Music production and software development pay the bills, psychology is my other
+          craft, and the quieter work stays quiet. I'm an atheist — I trust evidence,
+          people and patterns.
         </p>
 
         <div className="mt-12 grid gap-5 md:grid-cols-[1.4fr_1fr]">

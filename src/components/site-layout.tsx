@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { BrandIcon } from "./brand-icons";
+import { BackgroundVideo } from "./background-video";
 import { IMAGES, profile, socials } from "@/lib/site-data";
 
 const nav = [
@@ -25,7 +26,8 @@ export function SiteLayout({ children }: { children: ReactNode }) {
 
   return (
     <div className="page-shell min-h-screen px-2 py-2 md:px-4 md:py-4">
-      <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl bg-background">
+      <BackgroundVideo />
+      <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl bg-background/85 backdrop-blur-xl">
       <header className="sticky top-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4 md:flex md:justify-between md:px-8">
           <Link to="/" className="flex min-w-0 items-center gap-2.5">

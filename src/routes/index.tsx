@@ -13,13 +13,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "LACZEK is the portfolio of Titus LaCzek — music production, web development, security courses, psychology and intel work. See projects and contact him directly.",
+          "LACZEK is the official site of Titus LaCzek — music production, web development, security courses, psychology and intel work. Psychologist and atheist. See projects and contact him directly.",
       },
       { property: "og:title", content: "LACZEK — Titus LaCzek" },
       {
         property: "og:description",
         content:
-          "Portfolio of Titus LaCzek: music production, web development, security courses and psychology.",
+          "Titus LaCzek: music production, web development, security courses and psychology. Psychologist and atheist.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://laczek.dpdns.org/" },
@@ -125,8 +125,9 @@ function Index() {
 
                 <div className="relative z-20 pb-10 md:pb-16">
                   <p className="max-w-sm text-sm leading-relaxed text-foreground/70">
-                    I make music, build websites and teach security. 18, born in Uganda
-                    to a South African dad and a Ugandan mom.
+                    I make music, build websites, teach security and read people.{" "}
+                    {profile.age}, born in Uganda to a South African dad and a Ugandan
+                    mom. Atheist.
                   </p>
                   <p className="eyebrow mt-6">Based in Kampala, Uganda</p>
                   <div className="mt-6 flex flex-wrap gap-3">

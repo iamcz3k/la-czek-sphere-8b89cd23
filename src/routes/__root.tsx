@@ -81,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "LACZEK — the official portfolio of Titus LaCzek: music production, web development, security courses, psychology and intel. Projects, socials and direct contact.",
+          "LACZEK — the official site of Titus LaCzek: music producer, software developer, security trainer, psychologist and atheist. Projects, socials and direct contact.",
       },
       {
         name: "google-site-verification",
@@ -92,14 +92,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "LACZEK — portfolio of Titus LaCzek: music production, web development, security courses, psychology and intel.",
+          "LACZEK — Titus LaCzek: music production, web development, security courses, psychology. Psychologist and atheist.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "LACZEK" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@iam_czek" },
       { name: "twitter:title", content: "LACZEK — Titus LaCzek" },
-      { name: "twitter:description", content: "LACZEK — portfolio of Titus LaCzek: music, code, security and psychology." },
+      { name: "twitter:description", content: "LACZEK — Titus LaCzek: music, code, security and psychology. Psychologist and atheist." },
       { property: "og:image", content: "https://laczek.dpdns.org/images/hero-portrait.png" },
       { property: "og:image:alt", content: "Titus LaCzek (LACZEK) holding a camcorder" },
       { name: "twitter:image", content: "https://laczek.dpdns.org/images/hero-portrait.png" },
@@ -142,9 +142,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               familyName: "LaCzek",
               gender: "Male",
               description:
-                "Titus LaCzek, known online as LACZEK, is a Ugandan-South African music producer, software developer and security trainer based in Kampala, Uganda. Born 30 October 2007 to a South African father and a Ugandan mother, he produces music, builds websites and teaches cybersecurity.",
+                "Titus LaCzek, known online as LACZEK, is a Ugandan-South African music producer, software developer, security trainer and psychologist based in Kampala, Uganda. Born 30 October 2007 to a South African father and a Ugandan mother, he produces music, builds websites, teaches cybersecurity and studies human behaviour. He is an atheist.",
               disambiguatingDescription:
-                "Music producer, software developer and security trainer from Kampala, Uganda.",
+                "Music producer, software developer, security trainer, psychologist and atheist from Kampala, Uganda.",
               url: "https://laczek.dpdns.org/",
               image: {
                 "@type": "ImageObject",
@@ -178,14 +178,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                 { "@type": "Occupation", name: "Music Producer" },
                 { "@type": "Occupation", name: "Software Developer" },
                 { "@type": "Occupation", name: "Security Trainer" },
+                { "@type": "Occupation", name: "Psychologist" },
               ],
-              jobTitle: "Music Producer, Software Developer & Security Trainer",
+              jobTitle:
+                "Music Producer, Software Developer, Security Trainer & Psychologist",
+              additionalProperty: [
+                {
+                  "@type": "PropertyValue",
+                  name: "Religious belief",
+                  value: "Atheist",
+                },
+              ],
               knowsAbout: [
                 "Music Production",
                 "Software Development",
                 "Web Development",
                 "Cybersecurity",
                 "Psychology",
+                "Atheism",
                 "Open Source Intelligence",
               ],
               sameAs: [
