@@ -22,6 +22,22 @@ export const Route = createFileRoute("/about")({
       { property: "og:url", content: "https://laczek.dpdns.org/about" },
     ],
     links: [{ rel: "canonical", href: "https://laczek.dpdns.org/about" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          "@id": "https://laczek.dpdns.org/about#profilepage",
+          name: "About Titus LaCzek",
+          url: "https://laczek.dpdns.org/about",
+          isPartOf: { "@id": "https://laczek.dpdns.org/#website" },
+          about: { "@id": "https://laczek.dpdns.org/#person" },
+          mainEntity: { "@id": "https://laczek.dpdns.org/#person" },
+          primaryImageOfPage: "https://laczek.dpdns.org/images/hero-portrait.png",
+        }),
+      },
+    ],
   }),
   component: About,
 });
