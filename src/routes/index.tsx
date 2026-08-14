@@ -125,8 +125,9 @@ function Index() {
 
                 <div className="relative z-20 pb-10 md:pb-16">
                   <p className="max-w-sm text-sm leading-relaxed text-foreground/70">
-                    I make music, build websites and teach security. 18, born in Uganda
-                    to a South African dad and a Ugandan mom.
+                    I make music, build websites, teach security and read people.{" "}
+                    {profile.age}, born in Uganda to a South African dad and a Ugandan
+                    mom. Atheist.
                   </p>
                   <p className="eyebrow mt-6">Based in Kampala, Uganda</p>
                   <div className="mt-6 flex flex-wrap gap-3">
