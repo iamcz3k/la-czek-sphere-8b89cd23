@@ -13,13 +13,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "LACZEK is the portfolio of Titus LaCzek — music production, web development, security courses, psychology and intel work. See projects and contact him directly.",
+          "LACZEK is the official site of Titus LaCzek — music production, web development, security courses, psychology and intel work. Psychologist and atheist. See projects and contact him directly.",
       },
       { property: "og:title", content: "LACZEK — Titus LaCzek" },
       {
         property: "og:description",
         content:
-          "Portfolio of Titus LaCzek: music production, web development, security courses and psychology.",
+          "Titus LaCzek: music production, web development, security courses and psychology. Psychologist and atheist.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://laczek.dpdns.org/" },
