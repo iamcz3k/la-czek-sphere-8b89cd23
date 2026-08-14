@@ -114,9 +114,9 @@ export const profile = {
   brand: "LACZEK",
   born: "30 October 2007",
   age: 18,
-  nationality: "South African & Muganda — born in Uganda",
+  nationality: "South African & Ugandan — born in Uganda",
   father: "South African dad",
-  mother: "Muganda mom",
+  mother: "Ugandan mom",
   siblings: 7,
 };
 
