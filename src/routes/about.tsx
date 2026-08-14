@@ -10,7 +10,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Who Titus LaCzek is: born 30 October 2007 in Uganda, South African and Muganda heritage, one of 8 children, and the mind behind LACZEK.",
+          "Who Titus LaCzek is: born 30 October 2007 in Uganda to a South African father and a Ugandan mother, one of 8 children, and the mind behind LACZEK.",
       },
       { property: "og:title", content: "About Titus LaCzek — LACZEK" },
       {
@@ -22,6 +22,22 @@ export const Route = createFileRoute("/about")({
       { property: "og:url", content: "https://laczek.dpdns.org/about" },
     ],
     links: [{ rel: "canonical", href: "https://laczek.dpdns.org/about" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          "@id": "https://laczek.dpdns.org/about#profilepage",
+          name: "About Titus LaCzek",
+          url: "https://laczek.dpdns.org/about",
+          isPartOf: { "@id": "https://laczek.dpdns.org/#website" },
+          about: { "@id": "https://laczek.dpdns.org/#person" },
+          mainEntity: { "@id": "https://laczek.dpdns.org/#person" },
+          primaryImageOfPage: "https://laczek.dpdns.org/images/hero-portrait.png",
+        }),
+      },
+    ],
   }),
   component: About,
 });
@@ -30,7 +46,7 @@ const facts = [
   { label: "Full name", value: profile.name },
   { label: "Date of birth", value: profile.born },
   { label: "Age", value: `${profile.age} years old` },
-  { label: "Nationality", value: "South African & Muganda" },
+  { label: "Nationality", value: "South African & Ugandan" },
   { label: "Born in", value: "Uganda" },
   { label: "Father", value: profile.father },
   { label: "Mother", value: profile.mother },
@@ -45,8 +61,8 @@ function About() {
         <h1 className="mt-3 text-5xl md:text-6xl">Titus LaCzek</h1>
         <p className="mt-6 max-w-2xl text-muted-foreground">
           Known online as LACZEK. I was born on 30 October 2007 in Uganda to a South
-          African father and a Muganda mother, which makes me both South African and
-          Muganda. I grew up in a big house — I have {profile.siblings} siblings — and that
+          African father and a Ugandan mother, which makes me both South African and
+          Ugandan. I grew up in a big house — I have {profile.siblings} siblings — and that
           taught me two things early: how to read people, and how to work when it's loud.
         </p>
         <p className="mt-4 max-w-2xl text-muted-foreground">
