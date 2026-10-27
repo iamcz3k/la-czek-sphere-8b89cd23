@@ -85,7 +85,7 @@ const stackGroups: { title: string; items: Item[] }[] = [
       { name: "Unit Testing", icon: si.siVitest },
       { name: "Integration Testing", icon: si.siVitest },
       { name: "API Testing", icon: si.siPostman },
-      { name: "End-to-End Testing", icon: si.siPlaywright },
+      { name: "End-to-End Testing", icon: si.siVitest },
       { name: "Debugging", icon: si.siDevexpress },
       { name: "Performance Testing", icon: si.siPagespeedinsights },
     ],
@@ -96,7 +96,7 @@ const securityGroups: { title: string; items: Item[] }[] = [
   {
     title: "Reconnaissance & OSINT",
     items: [
-      { name: "OSINT", icon: si.siShodan },
+      { name: "OSINT", icon: si.siOwasp },
       { name: "DNS Reconnaissance", icon: si.siCloudflare },
       { name: "WHOIS Lookup", icon: si.siLetsencrypt },
       { name: "Subdomain Enumeration", icon: si.siCloudflare },
@@ -162,7 +162,7 @@ const securityGroups: { title: string; items: Item[] }[] = [
     items: [
       { name: "Public-Key Cryptography", icon: si.siLetsencrypt },
       { name: "TLS/HTTPS", icon: si.siLetsencrypt },
-      { name: "Hashing and Password Security", icon: si.si1Password },
+      { name: "Hashing and Password Security", icon: si.siAuth0 },
       { name: "Digital Signatures", icon: si.siLetsencrypt },
       { name: "Multi-Factor Authentication", icon: si.siAuth0 },
       { name: "Identity and Access Management", icon: si.siAuth0 },
@@ -185,9 +185,9 @@ const securityGroups: { title: string; items: Item[] }[] = [
   {
     title: "Wireless & Network Assessment",
     items: [
-      { name: "Wireless Network Security", icon: si.siWifi },
-      { name: "Wi-Fi Protocol Analysis", icon: si.siWifi },
-      { name: "WPA2/WPA3 Security Fundamentals", icon: si.siWifi },
+      { name: "Wireless Network Security", icon: si.siWireshark },
+      { name: "Wi-Fi Protocol Analysis", icon: si.siWireshark },
+      { name: "WPA2/WPA3 Security Fundamentals", icon: si.siWireshark },
       { name: "Wireless Traffic Analysis", icon: si.siWireshark },
       { name: "Network Segmentation Assessment", icon: si.siCloudflare },
     ],
