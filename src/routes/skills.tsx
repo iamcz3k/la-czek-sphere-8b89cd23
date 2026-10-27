@@ -3,6 +3,7 @@ import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { hobbies } from "@/lib/site-data";
 import { HackBooking } from "@/components/hack-booking";
+import { TechStack } from "@/components/tech-stack";
 
 export const Route = createFileRoute("/skills")({
   head: () => ({
@@ -66,6 +67,8 @@ function Skills() {
           ))}
         </div>
       </section>
+
+      <TechStack />
 
       <HackBooking />
     </SiteLayout>
