@@ -136,7 +136,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               alt="LACZEK hat logo"
               className="h-8 w-8 object-contain"
             />
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <div className="flex flex-col items-start gap-2">
               <p className="text-sm text-muted-foreground">
                 © {new Date().getFullYear()} {profile.brand} — {profile.name}
               </p>
@@ -144,7 +144,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                 href="https://3oclock.dpdns.org"
                 target="_blank"
                 rel="noreferrer"
-                className="mt-1 inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 aria-label="Visit 3 O’Clock at 3oclock.dpdns.org"
               >
                 <img
