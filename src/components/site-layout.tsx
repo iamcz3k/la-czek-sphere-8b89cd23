@@ -148,7 +148,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                 aria-label="Visit 3 O’Clock at 3oclock.dpdns.org"
               >
                 <img
-                  src="https://raw.githubusercontent.com/iamcz3k/clockwork-app-studio/main/public/media/logo.png"
+                  src="https://3oclock.dpdns.org/media/logo.png"
                   alt="3 O’Clock logo"
                   className="h-8 w-8 shrink-0 object-contain"
                 />
