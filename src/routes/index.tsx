@@ -3,8 +3,9 @@ import { ArrowUpRight } from "lucide-react";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { BrandIcon } from "@/components/brand-icons";
-import { IMAGES, hobbies, profile, socials, wa } from "@/lib/site-data";
+import { IMAGES, hobbies, socials, wa } from "@/lib/site-data";
 import { HackBooking } from "@/components/hack-booking";
+import { TechStack } from "@/components/tech-stack";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -13,13 +14,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "LACZEK is the official site of Titus LaCzek — music production, web development, security courses, psychology and intel work. Psychologist and atheist. See projects and contact him directly.",
+          "LACZEK is the official site of Titus LaCzek — music production, web development, security courses and psychology. See projects, tech stacks and contact him directly.",
       },
       { property: "og:title", content: "LACZEK — Titus LaCzek" },
       {
         property: "og:description",
         content:
-          "Titus LaCzek: music production, web development, security courses and psychology. Psychologist and atheist.",
+          "Titus LaCzek: music production, web development, security courses and psychology.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://laczek.dpdns.org/" },
@@ -102,7 +103,6 @@ function Index() {
       <section className="relative">
         <div className="aura-hero relative overflow-hidden">
           <div className="relative px-5 pt-12 md:px-10 md:pt-16">
-            <p className="eyebrow">Kampala, Uganda — Est. 2007</p>
 
             <h1 className="editorial-title mt-4 text-[17vw] leading-[0.82] text-foreground md:text-[9vw]">
               <span className="block">Titus</span>
@@ -124,12 +124,6 @@ function Index() {
                 </div>
 
                 <div className="relative z-20 pb-10 md:pb-16">
-                  <p className="max-w-sm text-sm leading-relaxed text-foreground/70">
-                    I make music, build websites, teach security and read people.{" "}
-                    {profile.age}, born in Uganda to a South African dad and a Ugandan
-                    mom. Atheist.
-                  </p>
-                  <p className="eyebrow mt-6">Based in Kampala, Uganda</p>
                   <div className="mt-6 flex flex-wrap gap-3">
                     <Link
                       to="/projects"
@@ -166,6 +160,8 @@ function Index() {
           ))}
         </div>
       </div>
+
+      <TechStack />
 
       {/* Selected work — magazine grid */}
       <section className="px-5 py-12 md:px-8 md:py-16">
@@ -324,7 +320,7 @@ function Index() {
                   <span className="text-aura">Me?</span>
                 </h2>
                 <p className="mt-5 max-w-md text-sm text-foreground/70">
-                  Born {profile.born}, {profile.age} years old. {profile.nationality}.
+                  Music, code, security and the mind behind it all.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <a
