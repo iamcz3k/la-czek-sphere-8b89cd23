@@ -136,25 +136,18 @@ export function SiteLayout({ children }: { children: ReactNode }) {
               alt="LACZEK hat logo"
               className="h-8 w-8 object-contain"
             />
-            <div className="flex flex-col gap-2">
-              <p className="text-sm text-muted-foreground">
-                © {new Date().getFullYear()} {profile.brand} — {profile.name}
-              </p>
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
+              <span>© {new Date().getFullYear()} {profile.brand} — {profile.name}</span>
+              <span aria-hidden="true">·</span>
               <a
                 href="https://3oclock.dpdns.org"
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Visit 3 O’Clock at 3oclock.dpdns.org"
-                className="inline-flex w-fit items-center gap-2 rounded-full border border-border/70 px-3 py-1.5 text-xs font-semibold text-foreground/80 transition-colors hover:border-primary hover:text-primary"
+                className="text-inherit transition-colors hover:text-foreground"
               >
-                <img
-                  src="https://raw.githubusercontent.com/iamcz3k/clockwork-app-studio/main/public/media/logo.png"
-                  alt="3 O’Clock logo"
-                  className="h-8 w-8 shrink-0 object-contain"
-                />
-                <span>3 O’Clock · 3oclock.dpdns.org</span>
+                3 O’Clock · 3oclock.dpdns.org
               </a>
-            </div>
+            </p>
           </div>
           <div className="flex flex-wrap gap-3">
             {socials.map((s) => (
