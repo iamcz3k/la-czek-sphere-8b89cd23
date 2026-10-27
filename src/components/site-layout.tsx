@@ -144,7 +144,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                 href="https://3oclock.dpdns.org"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                className="mt-1 inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 aria-label="Visit 3 O’Clock at 3oclock.dpdns.org"
               >
                 <img
