@@ -161,6 +161,8 @@ function Index() {
         </div>
       </div>
 
+      <TechStack />
+
       {/* Selected work — magazine grid */}
       <section className="px-5 py-12 md:px-8 md:py-16">
         <div className="flex flex-wrap items-end justify-between gap-3">
@@ -318,7 +320,7 @@ function Index() {
                   <span className="text-aura">Me?</span>
                 </h2>
                 <p className="mt-5 max-w-md text-sm text-foreground/70">
-                  Born {profile.born}, {profile.age} years old. {profile.nationality}.
+                  Music, code, security and the mind behind it all.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <a
