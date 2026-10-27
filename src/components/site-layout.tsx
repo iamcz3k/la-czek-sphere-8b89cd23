@@ -145,14 +145,14 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Visit 3 O’Clock at 3oclock.dpdns.org"
-                className="ml-11 inline-flex w-fit items-center gap-2 text-xs text-muted-foreground/70 transition-colors hover:text-foreground"
+                className="inline-flex w-fit items-center gap-2 rounded-full border border-border/70 px-3 py-1.5 text-xs font-semibold text-foreground/80 transition-colors hover:border-primary hover:text-primary"
               >
                 <img
                   src="https://raw.githubusercontent.com/iamcz3k/clockwork-app-studio/main/public/media/logo.png"
                   alt="3 O’Clock logo"
                   className="h-8 w-8 shrink-0 object-contain"
                 />
-                <span>3oclock.dpdns.org</span>
+                <span>3 O’Clock · 3oclock.dpdns.org</span>
               </a>
             </div>
           </div>
