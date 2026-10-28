@@ -121,6 +121,7 @@ export interface FileRouteTypes {
     | '/projects'
     | '/sitemap.xml'
     | '/skills'
+    | '/services'
   id:
     | '__root__'
     | '/'
@@ -131,6 +132,7 @@ export interface FileRouteTypes {
     | '/projects'
     | '/sitemap.xml'
     | '/skills'
+    | '/services'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
