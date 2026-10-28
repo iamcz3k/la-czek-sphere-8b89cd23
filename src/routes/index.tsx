@@ -136,14 +136,12 @@ function Index() {
                     >
                       My work
                     </Link>
-                    <a
-                      href={wa("Hello LaCzek")}
-                      target="_blank"
-                      rel="noreferrer"
+                    <Link
+                      to="/services"
                       className="rounded-full border border-white/25 px-6 py-3 text-xs font-bold uppercase tracking-[0.18em] transition-colors hover:border-primary hover:text-primary"
                     >
-                      Hire me
-                    </a>
+                      Work with LaCzek
+                    </Link>
                   </div>
                 </div>
               </div>
