@@ -1,4 +1,6 @@
 ## Tasks
+- [x] Add a Playground button near the top of Home.
+- [ ] Diagnose and verify the Cloudflare Playground 404.
 - [x] Fix navigation menu scrolling and add Playground navigation.
 - [x] Extract the complete PDF app list (OCR; names may contain scan errors).
 - [x] Add searchable MCP directory with 17 documented endpoints, blue links and copy controls.
