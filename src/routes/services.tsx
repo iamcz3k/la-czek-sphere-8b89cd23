@@ -120,14 +120,19 @@ function ServicesPage() {
                     <span className="eyebrow text-right">{service.category}</span>
                   </div>
                   <h3 className="mt-6 text-2xl leading-tight">{service.title}</h3>
-                  <div className="mt-4 flex flex-wrap items-center gap-3" aria-label={service.title + " technologies"}>
-                    {(serviceBrands[service.title] ?? []).map((brand) => (
-                      <span key={brand.name} title={brand.name} className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border/70 bg-background/70 text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">
-                        <svg viewBox="0 0 24 24" className="h-5 w-5" role="img" aria-label={brand.name} fill={parseInt(brand.icon.hex, 16) < 0x303030 ? "currentColor" : "#" + brand.icon.hex}>
-                          <path d={brand.icon.path} />
-                        </svg>
-                      </span>
-                    ))}
+                  <div className="mt-4 flex flex-wrap gap-2" aria-label={service.title + " technologies"}>
+                    {(serviceBrands[service.title] ?? []).map((brand) => {
+                      const n = parseInt(brand.icon.hex, 16);
+                      const dark = (((n >> 16) & 255) * 0.299 + ((n >> 8) & 255) * 0.587 + (n & 255) * 0.114) < 60;
+                      return (
+                        <span key={brand.name} title={brand.name} className="inline-flex items-center gap-2 rounded-full border border-border bg-background/60 px-3 py-1.5 text-sm">
+                          <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill={dark ? "currentColor" : "#" + brand.icon.hex} aria-hidden="true">
+                            <path d={brand.icon.path} />
+                          </svg>
+                          <span>{brand.name}</span>
+                        </span>
+                      );
+                    })}
                   </div>
                   <p className="mt-3 text-sm leading-6 text-muted-foreground">{service.text}</p>
                   <div className="mt-6 border-t border-border/70 pt-5">
