@@ -20,7 +20,7 @@ export const Route = createFileRoute('/playground')({
 
 function Playground() {
   const [query, setQuery] = useState('');
-  const [onlyServers, setOnlyServers] = useState(true);
+  const [onlyServers, setOnlyServers] = useState(false);
   const [page, setPage] = useState(0);
   const [copied, setCopied] = useState('');
   const [error, setError] = useState('');
@@ -43,14 +43,15 @@ function Playground() {
       <p className="mt-2 text-xs text-muted-foreground">Unverified entries have no confirmed endpoint. Missing official logos use name marks.</p>
       <p role="status" className="mt-2 text-sm text-mcp-link">{error || (copied ? 'Link copied' : '')}</p>
       <div className="mt-5 grid gap-3 md:grid-cols-2">
-        {filtered.slice(currentPage * 48, (currentPage + 1) * 48).map(app => <article key={app.name} className="min-w-0 rounded-md border border-border bg-card p-5">
+        {filtered.slice(currentPage * 48, (currentPage + 1) * 48).map(app => <article key={app.id || app.name} className="min-w-0 rounded-md border border-border bg-card p-5">
           <div className="flex items-center gap-3">
             <div className="grid h-10 w-10 shrink-0 place-items-center rounded-md bg-secondary">{app.logo ? <img src={app.logo} alt={`${app.name} logo`} className="h-6 w-6 object-contain" loading="lazy" /> : <span aria-label={`${app.name} name mark`} className="text-xs font-semibold">{app.name.replace(/[^a-zA-Z0-9]/g, '').slice(0, 2).toUpperCase()}</span>}</div>
             <span className="min-w-0 break-words text-lg font-semibold">{app.name}</span>
           </div>
-          {app.endpoint ? <>
-            <div className="mt-4 flex items-start gap-2"><a href={app.endpoint} target="_blank" rel="noreferrer" className="min-w-0 flex-1 select-text break-all text-sm text-mcp-link underline underline-offset-4">{app.endpoint}</a><Button variant="ghost" size="icon" aria-label={`Copy ${app.name} MCP link`} title={`Copy ${app.name} MCP link`} onClick={() => copy(app.endpoint || '')}>{copied === app.endpoint ? <Check /> : <Copy />}</Button></div>
-            <a href={app.docs} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs text-muted-foreground underline underline-offset-4">Official documentation<ExternalLink className="h-3 w-3" /></a>
+          {app.endpoint || app.docs ? <>
+            <p className="mt-4 text-xs text-muted-foreground">{app.endpoint ? 'Hosted MCP endpoint' : app.kind === 'community' ? 'Community MCP setup' : app.kind === 'discovery' ? 'MCP search · not verified' : 'MCP setup documentation'}</p>
+            <div className="mt-2 flex items-start gap-2"><a href={app.endpoint || app.docs} target="_blank" rel="noreferrer" className="min-w-0 flex-1 select-text break-all text-sm text-mcp-link underline underline-offset-4">{app.endpoint || app.docs}</a><Button variant="ghost" size="icon" aria-label={`Copy ${app.name} MCP link`} title={`Copy ${app.name} MCP link`} onClick={() => copy(app.endpoint || app.docs || '')}>{copied === (app.endpoint || app.docs) ? <Check /> : <Copy />}</Button></div>
+            {app.endpoint && app.docs && <a href={app.docs} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs text-muted-foreground underline underline-offset-4">Official documentation<ExternalLink className="h-3 w-3" /></a>}
           </> : <p className="mt-4 text-xs text-muted-foreground">Endpoint not verified</p>}
         </article>)}
       </div>
