@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { BrandIcon } from "./brand-icons";
 import { Button } from "./ui/button";
@@ -79,9 +80,9 @@ export function SiteLayout({ children }: { children: ReactNode }) {
         </div>
       </header>
 
-      {open && (
+      {open && createPortal(
         <div role="dialog" aria-modal="true" aria-label="Navigation menu" className="fixed inset-0 z-[60] h-dvh overflow-y-auto overscroll-contain bg-background pb-8 animate-in fade-in duration-300 lg:hidden">
-          <div className="flex h-16 items-center justify-between px-5">
+          <div className="sticky top-0 z-10 flex h-16 items-center justify-between bg-background px-5">
             <span className="font-display text-2xl tracking-[0.08em]">{profile.brand}</span>
             <Button
               variant="ghost"
@@ -127,7 +128,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             aria-hidden="true"
             className="pointer-events-none ml-auto mr-6 mt-8 w-24 opacity-10 invert"
           />
-        </div>
+        </div>, document.body
       )}
 
       <main>{children}</main>
