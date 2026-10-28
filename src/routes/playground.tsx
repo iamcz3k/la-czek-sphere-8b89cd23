@@ -1,0 +1,61 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { useState } from 'react';
+import { Check, Copy, Search, ChevronLeft, ChevronRight, ExternalLink } from 'lucide-react';
+import { SiteLayout } from '@/components/site-layout';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { playgroundApps } from '@/lib/playground-data';
+
+export const Route = createFileRoute('/playground')({
+  head: () => ({ meta: [
+    { title: 'Playground — MCP Directory | LACZEK' },
+    { name: 'description', content: 'Browse the LACZEK app directory with official MCP server endpoints and provider documentation.' },
+    { property: 'og:title', content: 'LACZEK Playground — MCP Directory' },
+    { property: 'og:description', content: 'App directory, official MCP server links and provider documentation.' },
+    { property: 'og:type', content: 'website' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+  ] }),
+  component: Playground,
+});
+
+function Playground() {
+  const [query, setQuery] = useState('');
+  const [onlyServers, setOnlyServers] = useState(true);
+  const [page, setPage] = useState(0);
+  const [copied, setCopied] = useState('');
+  const [error, setError] = useState('');
+  const filtered = playgroundApps.filter(app => (!onlyServers || app.endpoint) && app.name.toLowerCase().includes(query.toLowerCase()));
+  const pages = Math.max(1, Math.ceil(filtered.length / 48));
+  const currentPage = Math.min(page, pages - 1);
+  async function copy(url: string) {
+    try { await navigator.clipboard.writeText(url); setCopied(url); setError(''); }
+    catch { setError('Copy unavailable. Select the link to copy it.'); }
+  }
+  return <SiteLayout>
+    <section className="px-5 py-14 md:px-8">
+      <p className="eyebrow">LACZEK / Playground</p>
+      <h1 className="mt-4 text-5xl md:text-7xl">MCP directory</h1>
+      <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+        <div className="relative flex-1"><Search className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" /><Input aria-label="Search apps" placeholder="Search apps" className="h-10 pl-10" value={query} onChange={event => { setQuery(event.target.value); setPage(0); }} /></div>
+        <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={onlyServers} onChange={event => { setOnlyServers(event.target.checked); setPage(0); }} />Verified endpoints only</label>
+      </div>
+      <div className="mt-5 flex flex-wrap justify-between gap-2 text-xs text-muted-foreground"><span>{filtered.length.toLocaleString()} apps</span><span>Popular apps first · editorial order, not usage statistics</span></div>
+      <p className="mt-2 text-xs text-muted-foreground">Unverified entries have no confirmed endpoint. Missing official logos use name marks.</p>
+      <p role="status" className="mt-2 text-sm text-mcp-link">{error || (copied ? 'Link copied' : '')}</p>
+      <div className="mt-5 grid gap-3 md:grid-cols-2">
+        {filtered.slice(currentPage * 48, (currentPage + 1) * 48).map(app => <article key={app.name} className="min-w-0 rounded-md border border-border bg-card p-5">
+          <div className="flex items-center gap-3">
+            <div className="grid h-10 w-10 shrink-0 place-items-center rounded-md bg-secondary">{app.logo ? <img src={app.logo} alt={`${app.name} logo`} className="h-6 w-6 object-contain" loading="lazy" /> : <span aria-label={`${app.name} name mark`} className="text-xs font-semibold">{app.name.replace(/[^a-zA-Z0-9]/g, '').slice(0, 2).toUpperCase()}</span>}</div>
+            <span className="min-w-0 break-words text-lg font-semibold">{app.name}</span>
+          </div>
+          {app.endpoint ? <>
+            <div className="mt-4 flex items-start gap-2"><a href={app.endpoint} target="_blank" rel="noreferrer" className="min-w-0 flex-1 select-text break-all text-sm text-mcp-link underline underline-offset-4">{app.endpoint}</a><Button variant="ghost" size="icon" aria-label={`Copy ${app.name} MCP link`} title={`Copy ${app.name} MCP link`} onClick={() => copy(app.endpoint || '')}>{copied === app.endpoint ? <Check /> : <Copy />}</Button></div>
+            <a href={app.docs} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs text-muted-foreground underline underline-offset-4">Official documentation<ExternalLink className="h-3 w-3" /></a>
+          </> : <p className="mt-4 text-xs text-muted-foreground">Endpoint not verified</p>}
+        </article>)}
+      </div>
+      {filtered.length === 0 && <p className="py-12 text-center text-muted-foreground">No matching apps</p>}
+      {pages > 1 && <div className="mt-8 flex items-center justify-center gap-4"><Button variant="outline" size="icon" aria-label="Previous page" disabled={currentPage === 0} onClick={() => setPage(currentPage - 1)}><ChevronLeft /></Button><span className="text-sm">{currentPage + 1} / {pages}</span><Button variant="outline" size="icon" aria-label="Next page" disabled={currentPage + 1 >= pages} onClick={() => setPage(currentPage + 1)}><ChevronRight /></Button></div>}
+    </section>
+  </SiteLayout>;
+}
