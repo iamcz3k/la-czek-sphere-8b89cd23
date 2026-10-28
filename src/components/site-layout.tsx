@@ -134,34 +134,30 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <main>{children}</main>
 
       <footer className="mt-24 border-t border-border/70">
-        <div className="flex flex-col gap-6 px-5 py-10 md:flex-row md:items-center md:justify-between md:px-8">
-          <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-3 px-5 py-8 md:gap-x-6 md:px-8">
+          <img
+            src={IMAGES.logo}
+            alt="LACZEK hat logo"
+            className="h-8 w-8 shrink-0 object-contain"
+          />
+          <p className="text-sm text-muted-foreground">
+            © {new Date().getFullYear()} {profile.brand} — {profile.name}
+          </p>
+          <a
+            href="https://3oclock.dpdns.org"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+            aria-label="Visit 3 O’Clock at 3oclock.dpdns.org"
+          >
             <img
-              src={IMAGES.logo}
-              alt="LACZEK hat logo"
-              className="h-8 w-8 object-contain"
+              src="https://3oclock.dpdns.org/media/logo.png"
+              alt="3 O’Clock logo"
+              className="h-7 w-7 shrink-0 object-contain"
             />
-            <div className="flex flex-col items-start gap-2">
-              <p className="text-sm text-muted-foreground">
-                © {new Date().getFullYear()} {profile.brand} — {profile.name}
-              </p>
-              <a
-                href="https://3oclock.dpdns.org"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
-                aria-label="Visit 3 O’Clock at 3oclock.dpdns.org"
-              >
-                <img
-                  src="https://3oclock.dpdns.org/media/logo.png"
-                  alt="3 O’Clock logo"
-                  className="h-8 w-8 shrink-0 object-contain"
-                />
-                <span>3 O’Clock · 3oclock.dpdns.org</span>
-              </a>
-            </div>
-          </div>
-          <div className="flex flex-wrap gap-3">
+            <span>3 O’Clock · 3oclock.dpdns.org</span>
+          </a>
+          <div className="flex flex-wrap gap-3 md:ml-auto">
             {socials.map((s) => (
               <a
                 key={s.name}

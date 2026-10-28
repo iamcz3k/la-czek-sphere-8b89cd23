@@ -1,4 +1,5 @@
 ## Tasks
+- [x] Put the copyright line and the 3 O'Clock link on the same row as the social icons in the footer.
 - [x] Add a Playground button near the top of Home.
 - [x] Diagnose Cloudflare Playground 404; current page, Home navigation and direct refresh pass locally.
 - [ ] Redeploy current GitHub revision in Cloudflare Pages and verify live Playground; blocked by unavailable Cloudflare deployment access.
