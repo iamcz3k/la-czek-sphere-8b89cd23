@@ -172,8 +172,8 @@
     "id": 24,
     "name": "Unreal Engine",
     "logo": "/images/app-logos/unrealengine.svg",
-    "docs": "https://github.com/search?q=Unreal+Engine+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/runreal/unreal-mcp",
+    "kind": "community"
   },
   {
     "id": 25,
@@ -186,8 +186,8 @@
     "id": 26,
     "name": "Ableton Live",
     "logo": "/images/app-logos/ableton-com.png",
-    "docs": "https://github.com/search?q=Ableton+Live+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/ahujasid/ableton-mcp",
+    "kind": "community"
   },
   {
     "id": 27,
@@ -207,22 +207,22 @@
     "id": 29,
     "name": "PixelLab",
     "logo": "/images/app-logos/pixellab-ai.png",
-    "docs": "https://github.com/search?q=PixelLab+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/pixellab-code/pixellab-mcp",
+    "kind": "setup"
   },
   {
     "id": 30,
     "name": "ComfyUI",
     "logo": "/images/app-logos/comfy-org.png",
-    "docs": "https://github.com/search?q=ComfyUI+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/Comfy-Org/comfy-mcp",
+    "kind": "setup"
   },
   {
     "id": 31,
     "name": "Webstudio",
     "logo": "/images/app-logos/webstudio-is.png",
-    "docs": "https://github.com/search?q=Webstudio+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://docs.webstudio.is/university/mcp",
+    "kind": "setup"
   },
   {
     "id": 32,
@@ -242,15 +242,15 @@
     "id": 34,
     "name": "Strapi",
     "logo": "/images/app-logos/strapi.svg",
-    "docs": "https://github.com/search?q=Strapi+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://docs.strapi.io/cms/features/strapi-mcp-server",
+    "kind": "setup"
   },
   {
     "id": 35,
     "name": "Directus",
     "logo": "/images/app-logos/directus.svg",
-    "docs": "https://github.com/search?q=Directus+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/directus/mcp/",
+    "kind": "setup"
   },
   {
     "id": 36,
@@ -270,15 +270,15 @@
     "id": 38,
     "name": "Penpot",
     "logo": "/images/app-logos/penpot.svg",
-    "docs": "https://github.com/search?q=Penpot+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/penpot/penpot/tree/develop/mcp",
+    "kind": "setup"
   },
   {
     "id": 39,
     "name": "Plasmic",
     "logo": "/images/app-logos/plasmic-app.png",
-    "docs": "https://github.com/search?q=Plasmic+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/plasmicapp/plasmic/tree/master/ai/skills/plasmic-designer",
+    "kind": "client"
   },
   {
     "id": 40,
@@ -399,7 +399,7 @@
     "name": "VS Code",
     "logo": "/images/app-logos/visualstudiocode.svg",
     "docs": "https://code.visualstudio.com/docs/copilot/chat/mcp-servers",
-    "kind": "setup"
+    "kind": "client"
   },
   {
     "id": 57,
@@ -413,14 +413,14 @@
     "name": "Cursor",
     "logo": "/images/app-logos/cursor.svg",
     "docs": "https://docs.cursor.com/context/mcp",
-    "kind": "setup"
+    "kind": "client"
   },
   {
     "id": 59,
     "name": "Windsurf",
     "logo": "/images/app-logos/windsurf.svg",
     "docs": "https://docs.windsurf.com/windsurf/cascade/mcp",
-    "kind": "setup"
+    "kind": "client"
   },
   {
     "id": 60,
@@ -440,8 +440,8 @@
     "id": 62,
     "name": "PyPI",
     "logo": "/images/app-logos/pypi.svg",
-    "docs": "https://github.com/search?q=PyPI+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/loonghao/pypi-query-mcp-server",
+    "kind": "community"
   },
   {
     "id": 63,
@@ -589,8 +589,8 @@
     "id": 83,
     "name": "Groq",
     "logo": "/images/app-logos/groq-com.png",
-    "docs": "https://github.com/search?q=Groq+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/groq/groq-mcp-server",
+    "kind": "setup"
   },
   {
     "id": 84,
@@ -669,14 +669,14 @@
     "name": "LangChain",
     "logo": "/images/app-logos/langchain.svg",
     "docs": "https://github.com/langchain-ai/langchain-mcp-adapters",
-    "kind": "setup"
+    "kind": "client"
   },
   {
     "id": 95,
     "name": "LangGraph",
     "logo": "/images/app-logos/langgraph.svg",
     "docs": "https://github.com/langchain-ai/langchain-mcp-adapters",
-    "kind": "setup"
+    "kind": "client"
   },
   {
     "id": 96,
@@ -704,7 +704,7 @@
     "name": "Ollama",
     "logo": "/images/app-logos/ollama.svg",
     "docs": "https://docs.ollama.com/integrations",
-    "kind": "setup"
+    "kind": "client"
   },
   {
     "id": 100,
@@ -896,28 +896,28 @@
     "name": "Microsoft Outlook",
     "logo": "/images/app-logos/microsoftoutlook.svg",
     "docs": "https://github.com/microsoft/mcp",
-    "kind": "setup"
+    "kind": "directory"
   },
   {
     "id": 127,
     "name": "Microsoft OneDrive",
     "logo": "/images/app-logos/microsoftonedrive.svg",
     "docs": "https://github.com/microsoft/mcp",
-    "kind": "setup"
+    "kind": "directory"
   },
   {
     "id": 128,
     "name": "Microsoft SharePoint",
     "logo": "/images/app-logos/microsoftsharepoint.svg",
     "docs": "https://github.com/microsoft/mcp",
-    "kind": "setup"
+    "kind": "directory"
   },
   {
     "id": 129,
     "name": "Microsoft Teams",
     "logo": "/images/app-logos/microsoftteams.svg",
     "docs": "https://github.com/microsoft/mcp",
-    "kind": "setup"
+    "kind": "directory"
   },
   {
     "id": 130,
@@ -946,7 +946,7 @@
     "name": "OneNote",
     "logo": "/images/app-logos/microsoftonenote.svg",
     "docs": "https://github.com/microsoft/mcp",
-    "kind": "setup"
+    "kind": "directory"
   },
   {
     "id": 134,
@@ -959,8 +959,8 @@
     "id": 135,
     "name": "Raycast",
     "logo": "/images/app-logos/raycast.svg",
-    "docs": "https://github.com/search?q=Raycast+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://manual.raycast.com/ai/model-context-protocol",
+    "kind": "client"
   },
   {
     "id": 136,
@@ -1024,8 +1024,8 @@
     "id": 164,
     "name": "Coinbase",
     "logo": "/images/app-logos/coinbase.svg",
-    "docs": "https://github.com/search?q=Coinbase+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/coinbase/payments-mcp/",
+    "kind": "setup"
   },
   {
     "id": 165,
@@ -1053,8 +1053,8 @@
     "id": 168,
     "name": "Zoho CRM",
     "logo": "/images/app-logos/zoho.svg",
-    "docs": "https://github.com/search?q=Zoho+CRM+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://www.zoho.com/crm/developer/docs/mcp/overview.html",
+    "kind": "setup"
   },
   {
     "id": 169,
@@ -1124,8 +1124,8 @@
     "id": 178,
     "name": "Wise",
     "logo": "/images/app-logos/wise.svg",
-    "docs": "https://github.com/search?q=Wise+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/sergeiledvanov/mcp-wise",
+    "kind": "community"
   },
   {
     "id": 179,
@@ -1251,7 +1251,7 @@
     "name": "Vercel AI SDK",
     "logo": "/images/app-logos/vercel.svg",
     "docs": "https://ai-sdk.dev/docs/ai-sdk-core/mcp-tools",
-    "kind": "setup"
+    "kind": "client"
   },
   {
     "id": 197,
@@ -1271,8 +1271,8 @@
     "id": 199,
     "name": "Apache Kafka",
     "logo": "/images/app-logos/apachekafka.svg",
-    "docs": "https://github.com/search?q=Apache+Kafka+MCP+server&type=repositories",
-    "kind": "discovery"
+    "docs": "https://github.com/tuannvm/kafka-mcp-server/",
+    "kind": "community"
   },
   {
     "id": 200,

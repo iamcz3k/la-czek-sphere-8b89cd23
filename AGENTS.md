@@ -11,4 +11,5 @@
 
 ## App directory
 - Keep the Playground catalog in a browser-safe static data module; never fabricate MCP endpoints or treat app-directory listings as confirmed servers.
+- Preserve each user-listed catalog entry by its original ID, including repeats; distinguish hosted addresses, local setup, client guides and unverified discovery links.
 - Use local brand SVGs where an official logo is available and a neutral name mark otherwise; unidentified brands must not inherit another app's logo.

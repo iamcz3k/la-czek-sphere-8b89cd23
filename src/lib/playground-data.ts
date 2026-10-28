@@ -1,6 +1,7 @@
 import apps from './playground-apps.json';
+import curated from './playground-curated.json';
 
-export interface PlaygroundApp { name: string; logo?: string; endpoint?: string; docs?: string }
+export interface PlaygroundApp { id?: number; name: string; logo?: string; endpoint?: string; docs?: string; kind?: string }
 
 // Editorial prominence order, not measured usage statistics.
 const featured: PlaygroundApp[] = [
@@ -26,6 +27,6 @@ const featured: PlaygroundApp[] = [
 const normalize = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
 const featuredNames = new Set(featured.map(app => normalize(app.name)));
 export const playgroundApps: PlaygroundApp[] = [
-  ...featured.map(app => ({ ...apps.find(row => normalize(row.name) === normalize(app.name)), ...app })),
-  ...apps.filter(app => !featuredNames.has(normalize(app.name))).sort((a,b) => a.name.localeCompare(b.name)),
+  ...curated,
+  ...apps.filter(app => !new Set(curated.map(row => normalize(row.name))).has(normalize(app.name)) && !featuredNames.has(normalize(app.name))).sort((a,b) => a.name.localeCompare(b.name)),
 ];
