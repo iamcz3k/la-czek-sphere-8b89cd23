@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, Code2, Smartphone, Palette, ShieldCheck, Wrench, Server, Braces, CheckCircle2 } from "lucide-react";
+import * as si from "simple-icons";
+import type { SimpleIcon } from "simple-icons";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 
@@ -36,6 +38,49 @@ const services = [
   { icon: Wrench, category: "Support", title: "Debugging and bug fixing", price: 100000, text: "Investigate a specific issue, explain the cause where possible and implement an agreed fix.", includes: ["Issue reproduction", "Root-cause investigation", "Scoped fix", "Verification after changes"] },
   { icon: Server, category: "Delivery & support", title: "Deployment and infrastructure", price: 250000, text: "Configure deployment, domains, environment settings and a practical release handover.", includes: ["Deployment configuration", "Domain / DNS setup", "Environment configuration", "Launch checks"] },
 ];
+
+type Brand = { name: string; icon: SimpleIcon };
+
+const serviceBrands: Record<string, Brand[]> = {
+  "Custom website development": [
+    { name: "HTML5", icon: si.siHtml5 }, { name: "CSS", icon: si.siCss },
+    { name: "JavaScript", icon: si.siJavascript }, { name: "React", icon: si.siReact },
+    { name: "Next.js", icon: si.siNextdotjs },
+  ],
+  "Full-stack web applications": [
+    { name: "TypeScript", icon: si.siTypescript }, { name: "Node.js", icon: si.siNodedotjs },
+    { name: "PostgreSQL", icon: si.siPostgresql }, { name: "MongoDB", icon: si.siMongodb },
+    { name: "GitHub", icon: si.siGithub },
+  ],
+  "Android application development": [
+    { name: "Android", icon: si.siAndroid }, { name: "Android Studio", icon: si.siAndroidstudio },
+    { name: "Kotlin", icon: si.siKotlin }, { name: "Figma", icon: si.siFigma },
+  ],
+  "UI/UX and product design": [
+    { name: "Figma", icon: si.siFigma }, { name: "Adobe", icon: si.siAdobe },
+    { name: "Penpot", icon: si.siPenpot },
+  ],
+  "Website security assessment": [
+    { name: "OWASP", icon: si.siOwasp }, { name: "Burp Suite", icon: si.siBurpsuite },
+    { name: "Kali Linux", icon: si.siKalilinux }, { name: "Cloudflare", icon: si.siCloudflare },
+  ],
+  "Penetration testing": [
+    { name: "Burp Suite", icon: si.siBurpsuite }, { name: "OWASP", icon: si.siOwasp },
+    { name: "Kali Linux", icon: si.siKalilinux }, { name: "HackerOne", icon: si.siHackerone },
+  ],
+  "API development and integration": [
+    { name: "Postman", icon: si.siPostman }, { name: "OpenAPI", icon: si.siOpenapiinitiative },
+    { name: "Node.js", icon: si.siNodedotjs },
+  ],
+  "Debugging and bug fixing": [
+    { name: "GitHub", icon: si.siGithub }, { name: "Sentry", icon: si.siSentry },
+    { name: "JavaScript", icon: si.siJavascript },
+  ],
+  "Deployment and infrastructure": [
+    { name: "Cloudflare", icon: si.siCloudflare }, { name: "GitHub Actions", icon: si.siGithubactions },
+    { name: "Linux", icon: si.siLinux }, { name: "Let's Encrypt", icon: si.siLetsencrypt },
+  ],
+};
 
 function ServicesPage() {
   return (
@@ -75,6 +120,15 @@ function ServicesPage() {
                     <span className="eyebrow text-right">{service.category}</span>
                   </div>
                   <h3 className="mt-6 text-2xl leading-tight">{service.title}</h3>
+                  <div className="mt-4 flex flex-wrap items-center gap-3" aria-label={service.title + " technologies"}>
+                    {(serviceBrands[service.title] ?? []).map((brand) => (
+                      <span key={brand.name} title={brand.name} className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border/70 bg-background/70 text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">
+                        <svg viewBox="0 0 24 24" className="h-5 w-5" role="img" aria-label={brand.name} fill={parseInt(brand.icon.hex, 16) < 0x303030 ? "currentColor" : "#" + brand.icon.hex}>
+                          <path d={brand.icon.path} />
+                        </svg>
+                      </span>
+                    ))}
+                  </div>
                   <p className="mt-3 text-sm leading-6 text-muted-foreground">{service.text}</p>
                   <div className="mt-6 border-t border-border/70 pt-5">
                     <p className="eyebrow">Starting from</p>
