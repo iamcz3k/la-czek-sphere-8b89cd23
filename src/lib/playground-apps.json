@@ -1,0 +1,4994 @@
+[
+  {
+    "name": "Acumen by Talarion"
+  },
+  {
+    "name": "Agent Ready"
+  },
+  {
+    "name": "AI Clarity Method"
+  },
+  {
+    "name": "Alhena AI"
+  },
+  {
+    "name": "Apixel"
+  },
+  {
+    "name": "Asbie"
+  },
+  {
+    "name": "Botpress"
+  },
+  {
+    "name": "BraindAI"
+  },
+  {
+    "name": "Coconut"
+  },
+  {
+    "name": "Fal"
+  },
+  {
+    "name": "Hot100.ai"
+  },
+  {
+    "name": "Hugging Face",
+    "logo": "/images/app-logos/huggingface.svg"
+  },
+  {
+    "name": "Krikey Al Animation"
+  },
+  {
+    "name": "MangaBoom"
+  },
+  {
+    "name": "Manus"
+  },
+  {
+    "name": "Mapify"
+  },
+  {
+    "name": "Mosaiq Labs"
+  },
+  {
+    "name": "MVP Adviser"
+  },
+  {
+    "name": "Neura Relay MCP"
+  },
+  {
+    "name": "o"
+  },
+  {
+    "name": "Neurnav"
+  },
+  {
+    "name": "Parallel Search"
+  },
+  {
+    "name": "PeopleRun Al v.2"
+  },
+  {
+    "name": "PingPrompt"
+  },
+  {
+    "name": "Prompt Perfect"
+  },
+  {
+    "name": "Quicknode"
+  },
+  {
+    "name": "RewriteLy Humanizer"
+  },
+  {
+    "name": "SmartTalks.ai"
+  },
+  {
+    "name": "STORM Brains4Ai"
+  },
+  {
+    "name": "Symbol"
+  },
+  {
+    "name": "Tavily Al"
+  },
+  {
+    "name": "Theia Insights"
+  },
+  {
+    "name": "Unpack Al"
+  },
+  {
+    "name": "Vivin"
+  },
+  {
+    "name": "VSI Al Automation"
+  },
+  {
+    "name": "Wolfram",
+    "logo": "/images/app-logos/wolfram.svg"
+  },
+  {
+    "name": "Aiera"
+  },
+  {
+    "name": "Airbyte Agent Engine"
+  },
+  {
+    "name": "Airtable",
+    "logo": "/images/app-logos/airtable.svg"
+  },
+  {
+    "name": "Alation"
+  },
+  {
+    "name": "Almanac by PassBy"
+  },
+  {
+    "name": "Amplitude"
+  },
+  {
+    "name": "AppReviewBot"
+  },
+  {
+    "name": "Atlan"
+  },
+  {
+    "name": "Automatika Connect"
+  },
+  {
+    "name": "Ballpark"
+  },
+  {
+    "name": "Bigdata.com"
+  },
+  {
+    "name": "BigGeo Al"
+  },
+  {
+    "name": "Blockscout Blockchain Data"
+  },
+  {
+    "name": "BuildBetter.ai"
+  },
+  {
+    "name": "Carbon Arc"
+  },
+  {
+    "name": "CB Insights"
+  },
+  {
+    "name": "CData Connect Al"
+  },
+  {
+    "name": "ChartMogqul"
+  },
+  {
+    "name": "Cleverbridge"
+  },
+  {
+    "name": "Clozd"
+  },
+  {
+    "name": "Connhex"
+  },
+  {
+    "name": "Context Link"
+  },
+  {
+    "name": "Coupler.io"
+  },
+  {
+    "name": "Cube"
+  },
+  {
+    "name": "Data Dolphin"
+  },
+  {
+    "name": "DataAssist-10"
+  },
+  {
+    "name": "Datadog (Preview)"
+  },
+  {
+    "name": "Datarails FinanceOS"
+  },
+  {
+    "name": "Deepnote",
+    "logo": "/images/app-logos/deepnote.svg"
+  },
+  {
+    "name": "Dewey Data"
+  },
+  {
+    "name": "Digits"
+  },
+  {
+    "name": "Dovetail",
+    "logo": "/images/app-logos/dovetail.svg"
+  },
+  {
+    "name": "Enterpret"
+  },
+  {
+    "name": "FactSet Al-Ready Data"
+  },
+  {
+    "name": "Flowlity Co-planner"
+  },
+  {
+    "name": "Fr8Labs Analytics"
+  },
+  {
+    "name": "Fullmetrix"
+  },
+  {
+    "name": "Hex"
+  },
+  {
+    "name": "Improvado Al Agent"
+  },
+  {
+    "name": "JARS LT"
+  },
+  {
+    "name": "Jepto"
+  },
+  {
+    "name": "Klarity"
+  },
+  {
+    "name": "KrystalView"
+  },
+  {
+    "name": "Life Analytics IAS"
+  },
+  {
+    "name": "LSEG"
+  },
+  {
+    "name": "Lytical"
+  },
+  {
+    "name": "MarcoPolo"
+  },
+  {
+    "name": "Master Metrics"
+  },
+  {
+    "name": "Meticulate"
+  },
+  {
+    "name": "Metorik"
+  },
+  {
+    "name": "Mixpanel",
+    "logo": "/images/app-logos/mixpanel.svg"
+  },
+  {
+    "name": "Monask"
+  },
+  {
+    "name": "MotherDuck"
+  },
+  {
+    "name": "MSCI"
+  },
+  {
+    "name": "Omni Analytics"
+  },
+  {
+    "name": "Particl Market Research"
+  },
+  {
+    "name": "Pattern Intelligence"
+  },
+  {
+    "name": "Pendo"
+  },
+  {
+    "name": "Polar Analytics"
+  },
+  {
+    "name": "Porter Metrics"
+  },
+  {
+    "name": "PostHog",
+    "logo": "/images/app-logos/posthog.svg"
+  },
+  {
+    "name": "Powerset Research"
+  },
+  {
+    "name": "Quanti IA"
+  },
+  {
+    "name": "Ramp Data"
+  },
+  {
+    "name": "Real-Time LCA MCP Server"
+  },
+  {
+    "name": "Similarweb",
+    "logo": "/images/app-logos/similarweb.svg"
+  },
+  {
+    "name": "SkyWatch"
+  },
+  {
+    "name": "Sometrend"
+  },
+  {
+    "name": "Statsiq"
+  },
+  {
+    "name": "Steep"
+  },
+  {
+    "name": "Supermetrics"
+  },
+  {
+    "name": "SyncERP for Softone"
+  },
+  {
+    "name": "Talonic"
+  },
+  {
+    "name": "Technis"
+  },
+  {
+    "name": "ThoughtSpot Spotter"
+  },
+  {
+    "name": "Trackunit IrisX"
+  },
+  {
+    "name": "Trendata Market Intelligence"
+  },
+  {
+    "name": "Whatagraph"
+  },
+  {
+    "name": "Windsor.ai"
+  },
+  {
+    "name": "WitCloud"
+  },
+  {
+    "name": "Zite"
+  },
+  {
+    "name": "123 Piano"
+  },
+  {
+    "name": "Amazing Nature Sounds"
+  },
+  {
+    "name": "Apple Music",
+    "logo": "/images/app-logos/applemusic.svg"
+  },
+  {
+    "name": "Awesome Record (voice + sound)"
+  },
+  {
+    "name": "Background Music"
+  },
+  {
+    "name": "Metronome"
+  },
+  {
+    "name": "Midify"
+  },
+  {
+    "name": "Musixmatch"
+  },
+  {
+    "name": "Phish.in"
+  },
+  {
+    "name": "Pocket FM"
+  },
+  {
+    "name": "Podcast App"
+  },
+  {
+    "name": "RadioFM"
+  },
+  {
+    "name": "Shazam",
+    "logo": "/images/app-logos/shazam.svg"
+  },
+  {
+    "name": "Spotify",
+    "logo": "/images/app-logos/spotify.svg"
+  },
+  {
+    "name": "Subdivide"
+  },
+  {
+    "name": "AutolQ"
+  },
+  {
+    "name": "AutoMotion"
+  },
+  {
+    "name": "AutoScout24"
+  },
+  {
+    "name": "Autotrader"
+  },
+  {
+    "name": "Autovit.ro"
+  },
+  {
+    "name": "BencinaMCP"
+  },
+  {
+    "name": "Cara"
+  },
+  {
+    "name": "CarClever"
+  },
+  {
+    "name": "CARFAX"
+  },
+  {
+    "name": "CarGurus"
+  },
+  {
+    "name": "CarMax"
+  },
+  {
+    "name": "Carparts.com"
+  },
+  {
+    "name": "Cars.com"
+  },
+  {
+    "name": "CARS24"
+  },
+  {
+    "name": "CarsGuide"
+  },
+  {
+    "name": "CarWale"
+  },
+  {
+    "name": "coches.net"
+  },
+  {
+    "name": "DoneDeal"
+  },
+  {
+    "name": "Edmunds"
+  },
+  {
+    "name": "FINN"
+  },
+  {
+    "name": "Historial de Vehiculos Espana"
+  },
+  {
+    "name": "Kelley Blue Book"
+  },
+  {
+    "name": "La Centrale"
+  },
+  {
+    "name": "Luxauto"
+  },
+  {
+    "name": "motos.net"
+  },
+  {
+    "name": "MyCarTracks"
+  },
+  {
+    "name": "0TOMOTO"
+  },
+  {
+    "name": "Pearl Auto"
+  },
+  {
+    "name": "Rolf Automobile Showroom"
+  },
+  {
+    "name": "SIXT"
+  },
+  {
+    "name": "Standyvirtual"
+  },
+  {
+    "name": "Tessie"
+  },
+  {
+    "name": "Turo"
+  },
+  {
+    "name": "VroomVroomVroom - Car Hire"
+  },
+  {
+    "name": "VW Sign & Drive"
+  },
+  {
+    "name": "Wialon"
+  },
+  {
+    "name": "Windsock"
+  },
+  {
+    "name": "Calendesk"
+  },
+  {
+    "name": "Calendly",
+    "logo": "/images/app-logos/calendly.svg"
+  },
+  {
+    "name": "OK#E"
+  },
+  {
+    "name": "OnceHub"
+  },
+  {
+    "name": "Qminder"
+  },
+  {
+    "name": "Quick Calendar"
+  },
+  {
+    "name": "Reclaim.ai"
+  },
+  {
+    "name": "RemindMelQ"
+  },
+  {
+    "name": "Shchebitka Al Planner"
+  },
+  {
+    "name": "Structured"
+  },
+  {
+    "name": "Timezone Buddy"
+  },
+  {
+    "name": "Catalyst by Zoho"
+  },
+  {
+    "name": "Convex",
+    "logo": "/images/app-logos/convex.svg"
+  },
+  {
+    "name": "DigitalOcean",
+    "logo": "/images/app-logos/digitalocean.svg"
+  },
+  {
+    "name": "Domotz — Network Monitoring"
+  },
+  {
+    "name": "Neon Postgres"
+  },
+  {
+    "name": "Supabase",
+    "logo": "/images/app-logos/supabase.svg"
+  },
+  {
+    "name": "Vantage"
+  },
+  {
+    "name": "Vercel",
+    "logo": "/images/app-logos/vercel.svg"
+  },
+  {
+    "name": "Adalo"
+  },
+  {
+    "name": "Aris - Digital Consultant"
+  },
+  {
+    "name": "B12 Website Generator"
+  },
+  {
+    "name": "Garchi CMS"
+  },
+  {
+    "name": "Grapes Studio"
+  },
+  {
+    "name": "Hercules"
+  },
+  {
+    "name": "Hostinger",
+    "logo": "/images/app-logos/hostinger.svg"
+  },
+  {
+    "name": "InstantSite"
+  },
+  {
+    "name": "InstaSite Builder"
+  },
+  {
+    "name": "Jimdo"
+  },
+  {
+    "name": "Lovable"
+  },
+  {
+    "name": "MiniUp"
+  },
+  {
+    "name": "Namify"
+  },
+  {
+    "name": "PageShare"
+  },
+  {
+    "name": "Pixelesg"
+  },
+  {
+    "name": "Sticklight"
+  },
+  {
+    "name": "VIXNODE"
+  },
+  {
+    "name": "Webflow",
+    "logo": "/images/app-logos/webflow.svg"
+  },
+  {
+    "name": "WebsitePublisher"
+  },
+  {
+    "name": "Wix",
+    "logo": "/images/app-logos/wix.svg"
+  },
+  {
+    "name": "WordPress.com"
+  },
+  {
+    "name": "WPVibe"
+  },
+  {
+    "name": "WPWriter"
+  },
+  {
+    "name": "Aira"
+  },
+  {
+    "name": "CALL-E"
+  },
+  {
+    "name": "Fathom",
+    "logo": "/images/app-logos/fathom.svg"
+  },
+  {
+    "name": "Fireflies"
+  },
+  {
+    "name": "Fyxer"
+  },
+  {
+    "name": "Hostinger Mail"
+  },
+  {
+    "name": "Klaxoon"
+  },
+  {
+    "name": "Krisp"
+  },
+  {
+    "name": "L Message"
+  },
+  {
+    "name": "LetsBot"
+  },
+  {
+    "name": "Life Analytics Mail"
+  },
+  {
+    "name": "Mailopoly"
+  },
+  {
+    "name": "mydeetz"
+  },
+  {
+    "name": "Nitrosend - Al Native Email"
+  },
+  {
+    "name": "Opera Browser Connector"
+  },
+  {
+    "name": "Primitive"
+  },
+  {
+    "name": "Send Postcard"
+  },
+  {
+    "name": "Slack"
+  },
+  {
+    "name": "Superhuman Mail"
+  },
+  {
+    "name": "tldv"
+  },
+  {
+    "name": "Wolfee"
+  },
+  {
+    "name": "Zocks"
+  },
+  {
+    "name": "Zoom",
+    "logo": "/images/app-logos/zoom.svg"
+  },
+  {
+    "name": "BigQuery"
+  },
+  {
+    "name": "ChatGPT Ads Manager"
+  },
+  {
+    "name": "Finances"
+  },
+  {
+    "name": "GitHub",
+    "logo": "/images/app-logos/github.svg"
+  },
+  {
+    "name": "Gmail",
+    "logo": "/images/app-logos/gmail.svg"
+  },
+  {
+    "name": "Google Calendar",
+    "logo": "/images/app-logos/googlecalendar.svg"
+  },
+  {
+    "name": "Google Contacts"
+  },
+  {
+    "name": "Google Drive",
+    "logo": "/images/app-logos/googledrive.svg"
+  },
+  {
+    "name": "Intercom",
+    "logo": "/images/app-logos/intercom.svg"
+  },
+  {
+    "name": "OpenAl Platform"
+  },
+  {
+    "name": "Outlook Calendar"
+  },
+  {
+    "name": "Outlook Email"
+  },
+  {
+    "name": "SharePoint"
+  },
+  {
+    "name": "Teams"
+  },
+  {
+    "name": "4Degrees"
+  },
+  {
+    "name": "Actively"
+  },
+  {
+    "name": "Affinity"
+  },
+  {
+    "name": "Agentforce Sales"
+  },
+  {
+    "name": "Amplemarket"
+  },
+  {
+    "name": "Apollo.io"
+  },
+  {
+    "name": "Attio"
+  },
+  {
+    "name": "Caretta"
+  },
+  {
+    "name": "Carta CRM"
+  },
+  {
+    "name": "Cirra Al"
+  },
+  {
+    "name": "Clarify"
+  },
+  {
+    "name": "Clay"
+  },
+  {
+    "name": "Close"
+  },
+  {
+    "name": "Clutch.co"
+  },
+  {
+    "name": "Common Room"
+  },
+  {
+    "name": "Crossbeam"
+  },
+  {
+    "name": "Dakota Platform"
+  },
+  {
+    "name": "Demodesk"
+  },
+  {
+    "name": "Dex"
+  },
+  {
+    "name": "Every Al"
+  },
+  {
+    "name": "Grain"
+  },
+  {
+    "name": "Happenstance"
+  },
+  {
+    "name": "HG Insights - RGI"
+  },
+  {
+    "name": "HighLevel"
+  },
+  {
+    "name": "Highspot"
+  },
+  {
+    "name": "HubSpot",
+    "logo": "/images/app-logos/hubspot.svg"
+  },
+  {
+    "name": "Hunter"
+  },
+  {
+    "name": "Ignition"
+  },
+  {
+    "name": "Lusha"
+  },
+  {
+    "name": "Magnetly"
+  },
+  {
+    "name": "Mixmax"
+  },
+  {
+    "name": "OnePageCRM"
+  },
+  {
+    "name": "Outreach"
+  },
+  {
+    "name": "QuoteCraft Al"
+  },
+  {
+    "name": "Rox"
+  },
+  {
+    "name": "SalesBreaker GTM"
+  },
+  {
+    "name": "SaleskEQ"
+  },
+  {
+    "name": "Salesflare"
+  },
+  {
+    "name": "Seismic"
+  },
+  {
+    "name": "Skylar"
+  },
+  {
+    "name": "Spinify"
+  },
+  {
+    "name": "Streak"
+  },
+  {
+    "name": "Sumble"
+  },
+  {
+    "name": "Sunwise"
+  },
+  {
+    "name": "Super Carl"
+  },
+  {
+    "name": "trumpet.app"
+  },
+  {
+    "name": "Twenty",
+    "logo": "/images/app-logos/twenty.svg"
+  },
+  {
+    "name": "webfaCeMEdia"
+  },
+  {
+    "name": "YouEx.ai"
+  },
+  {
+    "name": "ZINT"
+  },
+  {
+    "name": "Zoho CRM"
+  },
+  {
+    "name": "Zoomlinfo"
+  },
+  {
+    "name": "Birdie"
+  },
+  {
+    "name": "BubblaV Al Chatbot"
+  },
+  {
+    "name": "Contact Center Al Association"
+  },
+  {
+    "name": "MuninX"
+  },
+  {
+    "name": "Neria"
+  },
+  {
+    "name": "Nexvio Al"
+  },
+  {
+    "name": "Pylon"
+  },
+  {
+    "name": "Support Message Classifier"
+  },
+  {
+    "name": "Support Ticket Extractor"
+  },
+  {
+    "name": "Userback"
+  },
+  {
+    "name": "Adobe Express"
+  },
+  {
+    "name": "Adobe Photoshop"
+  },
+  {
+    "name": "All The Colors"
+  },
+  {
+    "name": "Alpix"
+  },
+  {
+    "name": "Amazing Drawing"
+  },
+  {
+    "name": "Annstracts"
+  },
+  {
+    "name": "artue"
+  },
+  {
+    "name": "B&A: Sketch"
+  },
+  {
+    "name": "Background Changer"
+  },
+  {
+    "name": "Blocks and Arrows"
+  },
+  {
+    "name": "Canva"
+  },
+  {
+    "name": "Canvs.io whiteboard"
+  },
+  {
+    "name": "ClI HUB"
+  },
+  {
+    "name": "Cloudinary",
+    "logo": "/images/app-logos/cloudinary.svg"
+  },
+  {
+    "name": "Color Designer"
+  },
+  {
+    "name": "CreativeClaw"
+  },
+  {
+    "name": "DepositPhotos",
+    "logo": "/images/app-logos/depositphotos.svg"
+  },
+  {
+    "name": "Design Zone"
+  },
+  {
+    "name": "Figma",
+    "logo": "/images/app-logos/figma.svg"
+  },
+  {
+    "name": "Flipsnack"
+  },
+  {
+    "name": "GetMeDesign"
+  },
+  {
+    "name": "Heywa"
+  },
+  {
+    "name": "HZplan"
+  },
+  {
+    "name": "Kyiv Gallery"
+  },
+  {
+    "name": "LogoGenic Image Generator"
+  },
+  {
+    "name": "Lucid",
+    "logo": "/images/app-logos/lucid.svg"
+  },
+  {
+    "name": "Magnific"
+  },
+  {
+    "name": "Make A Viz"
+  },
+  {
+    "name": "Map Maker"
+  },
+  {
+    "name": "Mermaid Chart"
+  },
+  {
+    "name": "Mobbin"
+  },
+  {
+    "name": "Mondoir.art"
+  },
+  {
+    "name": "MyFonts"
+  },
+  {
+    "name": "Photo9"
+  },
+  {
+    "name": "Picsart Gen.Al"
+  },
+  {
+    "name": "Pixelixe"
+  },
+  {
+    "name": "Shutterstock"
+  },
+  {
+    "name": "Skylit Studio"
+  },
+  {
+    "name": "Supericons"
+  },
+  {
+    "name": "to3D"
+  },
+  {
+    "name": "Vulca"
+  },
+  {
+    "name": "Wallector"
+  },
+  {
+    "name": "Whimsical"
+  },
+  {
+    "name": "Whiteboard by Athena Al"
+  },
+  {
+    "name": "YouCam Al Agent (beta)"
+  },
+  {
+    "name": "zeroheight"
+  },
+  {
+    "name": "3Min API"
+  },
+  {
+    "name": "Alchemy",
+    "logo": "/images/app-logos/alchemy.svg"
+  },
+  {
+    "name": "API Response Cleaner"
+  },
+  {
+    "name": "AppDeploy"
+  },
+  {
+    "name": "BlazeSQL"
+  },
+  {
+    "name": "Buildfire"
+  },
+  {
+    "name": "Buildy"
+  },
+  {
+    "name": "Context7"
+  },
+  {
+    "name": "Create State"
+  },
+  {
+    "name": "Enum Value Normalizer"
+  },
+  {
+    "name": "Error Log Parser"
+  },
+  {
+    "name": "Exa"
+  },
+  {
+    "name": "Git Diff Patcher Bridge"
+  },
+  {
+    "name": "HAPI MCP Registry"
+  },
+  {
+    "name": "IcePanel"
+  },
+  {
+    "name": "Idea To Prototype Beta"
+  },
+  {
+    "name": "Jordi Spoki"
+  },
+  {
+    "name": "Manufact"
+  },
+  {
+    "name": "Metaplay SDK Docs"
+  },
+  {
+    "name": "Netlify",
+    "logo": "/images/app-logos/netlify.svg"
+  },
+  {
+    "name": "Noodle Seed"
+  },
+  {
+    "name": "OrangePro"
+  },
+  {
+    "name": "Payload Completeness Checker"
+  },
+  {
+    "name": "Remote Desktop Commander"
+  },
+  {
+    "name": "Replay.io"
+  },
+  {
+    "name": "Replit",
+    "logo": "/images/app-logos/replit.svg"
+  },
+  {
+    "name": "ShipStatic"
+  },
+  {
+    "name": "Sleuth Skills"
+  },
+  {
+    "name": "TRIGGERcmd"
+  },
+  {
+    "name": "YepCode"
+  },
+  {
+    "name": "Adobe Acrobat"
+  },
+  {
+    "name": "AnyPDF - Your PDF Converter"
+  },
+  {
+    "name": "BluTranslate"
+  },
+  {
+    "name": "Box",
+    "logo": "/images/app-logos/box.svg"
+  },
+  {
+    "name": "CamScanner"
+  },
+  {
+    "name": "ConvertAPI"
+  },
+  {
+    "name": "CorpuslQ"
+  },
+  {
+    "name": "Coveo"
+  },
+  {
+    "name": "Datasite"
+  },
+  {
+    "name": "DocuSeal"
+  },
+  {
+    "name": "Docusign"
+  },
+  {
+    "name": "draftmend"
+  },
+  {
+    "name": "Dropbox",
+    "logo": "/images/app-logos/dropbox.svg"
+  },
+  {
+    "name": "Dropbox Dash"
+  },
+  {
+    "name": "Edito-Pdf"
+  },
+  {
+    "name": "FilesAnywhere"
+  },
+  {
+    "name": "Flipbook - Publuu"
+  },
+  {
+    "name": "Foxit PDF Editor"
+  },
+  {
+    "name": "Ideals"
+  },
+  {
+    "name": "iScanner"
+  },
+  {
+    "name": "PandaDoc"
+  },
+  {
+    "name": "PDF Editor PRO by Playgram"
+  },
+  {
+    "name": "PDF net"
+  },
+  {
+    "name": "PDF4me"
+  },
+  {
+    "name": "Sign.com"
+  },
+  {
+    "name": "SignNow"
+  },
+  {
+    "name": "Smallpdf"
+  },
+  {
+    "name": "SourceFlag"
+  },
+  {
+    "name": "Stable Baseline"
+  },
+  {
+    "name": "Strive PDF Generator"
+  },
+  {
+    "name": "Youtrust"
+  },
+  {
+    "name": "A-Z Dictionary"
+  },
+  {
+    "name": "AbS"
+  },
+  {
+    "name": "Academic Writing Toolkit"
+  },
+  {
+    "name": "Ace Knowledge Graph"
+  },
+  {
+    "name": "Ace Quiz Maker"
+  },
+  {
+    "name": "ADTraining"
+  },
+  {
+    "name": "AnswerBack"
+  },
+  {
+    "name": "AnyLessonPlan"
+  },
+  {
+    "name": "API Lessons"
+  },
+  {
+    "name": "ApplyBoard"
+  },
+  {
+    "name": "Assessment Generator"
+  },
+  {
+    "name": "Beast Academy - All Ten"
+  },
+  {
+    "name": "Bee Spelling"
+  },
+  {
+    "name": "BestColleges.com"
+  },
+  {
+    "name": "Blossom"
+  },
+  {
+    "name": "Certifier"
+  },
+  {
+    "name": "Chegg Study"
+  },
+  {
+    "name": "Chymia"
+  },
+  {
+    "name": "Code Tytor: Python"
+  },
+  {
+    "name": "Cody Reading"
+  },
+  {
+    "name": "College Vidya"
+  },
+  {
+    "name": "CoreStepPrep"
+  },
+  {
+    "name": "Course Studio"
+  },
+  {
+    "name": "Coursera",
+    "logo": "/images/app-logos/coursera.svg"
+  },
+  {
+    "name": "DataCamp",
+    "logo": "/images/app-logos/datacamp.svg"
+  },
+  {
+    "name": "Drill"
+  },
+  {
+    "name": "Edvoy"
+  },
+  {
+    "name": "edX",
+    "logo": "/images/app-logos/edx.svg"
+  },
+  {
+    "name": "Emona"
+  },
+  {
+    "name": "S"
+  },
+  {
+    "name": "Flashcards Space"
+  },
+  {
+    "name": "Glossarize"
+  },
+  {
+    "name": "Good with Words"
+  },
+  {
+    "name": "How To Student"
+  },
+  {
+    "name": "Internshala"
+  },
+  {
+    "name": "Italian Word of the Day"
+  },
+  {
+    "name": "italki language learning"
+  },
+  {
+    "name": "Kahoot!",
+    "logo": "/images/app-logos/kahoot.svg"
+  },
+  {
+    "name": "Khan Academy",
+    "logo": "/images/app-logos/khanacademy.svg"
+  },
+  {
+    "name": "KMath.app"
+  },
+  {
+    "name": "Kuliko"
+  },
+  {
+    "name": "LangCoach"
+  },
+  {
+    "name": "LeapScholar"
+  },
+  {
+    "name": "Learn to invest with AJ Bell"
+  },
+  {
+    "name": "LingoStar"
+  },
+  {
+    "name": "OpenAl Certified"
+  },
+  {
+    "name": "Pencil Spaces"
+  },
+  {
+    "name": "Powers Index"
+  },
+  {
+    "name": "Preply Language Tutor Finder"
+  },
+  {
+    "name": "Promova"
+  },
+  {
+    "name": "ProSchool360"
+  },
+  {
+    "name": "Qu Review"
+  },
+  {
+    "name": "Quizlet",
+    "logo": "/images/app-logos/quizlet.svg"
+  },
+  {
+    "name": "Ray Arceneaux"
+  },
+  {
+    "name": "ScholarshipOwl"
+  },
+  {
+    "name": "SFT Brain"
+  },
+  {
+    "name": "Skillshare",
+    "logo": "/images/app-logos/skillshare.svg"
+  },
+  {
+    "name": "SRS (Spaced Repitation System)"
+  },
+  {
+    "name": "StepCue"
+  },
+  {
+    "name": "StraighterLine Degree Planner"
+  },
+  {
+    "name": "Studocu"
+  },
+  {
+    "name": "StudyMe.ai"
+  },
+  {
+    "name": "Talents Kids"
+  },
+  {
+    "name": "The Princeton Review"
+  },
+  {
+    "name": "Udemy",
+    "logo": "/images/app-logos/udemy.svg"
+  },
+  {
+    "name": "Vocabulary Trainer Shchebitka"
+  },
+  {
+    "name": "Wayground"
+  },
+  {
+    "name": "ZZAIM"
+  },
+  {
+    "name": "789 Sudoku"
+  },
+  {
+    "name": "ABC Crossword"
+  },
+  {
+    "name": "ABC Word Search"
+  },
+  {
+    "name": "Accelerator Checkers(Draughts)"
+  },
+  {
+    "name": "Accelerator Chess"
+  },
+  {
+    "name": "Achriom"
+  },
+  {
+    "name": "Backstage",
+    "logo": "/images/app-logos/backstage_casting.svg"
+  },
+  {
+    "name": "Bandsintown",
+    "logo": "/images/app-logos/bandsintown.svg"
+  },
+  {
+    "name": "Bites"
+  },
+  {
+    "name": "Boxoffice"
+  },
+  {
+    "name": "CardChain Al"
+  },
+  {
+    "name": "Cheat-Database"
+  },
+  {
+    "name": "Chess by Max Health"
+  },
+  {
+    "name": "Chess Position Analyzer"
+  },
+  {
+    "name": "Chessvia Openings"
+  },
+  {
+    "name": "Chessy"
+  },
+  {
+    "name": "Cinemé"
+  },
+  {
+    "name": "DraftKings"
+  },
+  {
+    "name": "emaqi"
+  },
+  {
+    "name": "Fandango",
+    "logo": "/images/app-logos/fandango.svg"
+  },
+  {
+    "name": "Flixor"
+  },
+  {
+    "name": "GameFinder"
+  },
+  {
+    "name": "Leyware"
+  },
+  {
+    "name": "Lissiland"
+  },
+  {
+    "name": "Movie Pick"
+  },
+  {
+    "name": "MovieFind"
+  },
+  {
+    "name": "PocketMind: Texas Hold'em"
+  },
+  {
+    "name": "QuizFlight"
+  },
+  {
+    "name": "QuizStage"
+  },
+  {
+    "name": "Regal"
+  },
+  {
+    "name": "Snake Retro: Neon Arcade"
+  },
+  {
+    "name": "Trivana"
+  },
+  {
+    "name": "TriviaQuiz"
+  },
+  {
+    "name": "Tubi",
+    "logo": "/images/app-logos/tubi.svg"
+  },
+  {
+    "name": "ACE Money Transfer"
+  },
+  {
+    "name": "Advance America"
+  },
+  {
+    "name": "Affirm"
+  },
+  {
+    "name": "AgentCollect"
+  },
+  {
+    "name": "AIR Credit Intelligence"
+  },
+  {
+    "name": "airpay"
+  },
+  {
+    "name": "Akaunting",
+    "logo": "/images/app-logos/akaunting.svg"
+  },
+  {
+    "name": "Aleph"
+  },
+  {
+    "name": "Alpaca"
+  },
+  {
+    "name": "AlphaStocks"
+  },
+  {
+    "name": "AmazingPensions"
+  },
+  {
+    "name": "Autumn"
+  },
+  {
+    "name": "Bankrate"
+  },
+  {
+    "name": "Bill Splitter"
+  },
+  {
+    "name": "Billabex"
+  },
+  {
+    "name": "Binance",
+    "logo": "/images/app-logos/binance.svg"
+  },
+  {
+    "name": "Brex",
+    "logo": "/images/app-logos/brex.svg"
+  },
+  {
+    "name": "Capycash"
+  },
+  {
+    "name": "Chronograph GP"
+  },
+  {
+    "name": "Chronograph LP"
+  },
+  {
+    "name": "Clarity Al"
+  },
+  {
+    "name": "ClearCash"
+  },
+  {
+    "name": "CloFin"
+  },
+  {
+    "name": "Co-Invest"
+  },
+  {
+    "name": "CryptoAudit"
+  },
+  {
+    "name": "Cryptoworth"
+  },
+  {
+    "name": "D&B Finance Analytics"
+  },
+  {
+    "name": "Dakota Marketplace"
+  },
+  {
+    "name": "Daloopa"
+  },
+  {
+    "name": "Dospay"
+  },
+  {
+    "name": "Double"
+  },
+  {
+    "name": "Elevate Invoices"
+  },
+  {
+    "name": "Experian Loans"
+  },
+  {
+    "name": "Fakturoid"
+  },
+  {
+    "name": "Fattura24"
+  },
+  {
+    "name": "Financial Datasets"
+  },
+  {
+    "name": "Financial Summarizer Pro"
+  },
+  {
+    "name": "FinancialReports"
+  },
+  {
+    "name": "Findash"
+  },
+  {
+    "name": "FinRank Shiver"
+  },
+  {
+    "name": "Fintoc"
+  },
+  {
+    "name": "Fiscal.ai"
+  },
+  {
+    "name": "Forlnvest"
+  },
+  {
+    "name": "Found"
+  },
+  {
+    "name": "Fugle-Stock"
+  },
+  {
+    "name": "Gainium"
+  },
+  {
+    "name": "Granatum Financeiro"
+  },
+  {
+    "name": "H&R Block"
+  },
+  {
+    "name": "Harmonic"
+  },
+  {
+    "name": "Hebbia"
+  },
+  {
+    "name": "Hyperline"
+  },
+  {
+    "name": "Inkle"
+  },
+  {
+    "name": "Intelligo"
+  },
+  {
+    "name": "Interactive Brokers (IBKR)"
+  },
+  {
+    "name": "Intuit Credit Karma"
+  },
+  {
+    "name": "Intuit QuickBooks"
+  },
+  {
+    "name": "Intuit TurboTax"
+  },
+  {
+    "name": "InvestmentlQ"
+  },
+  {
+    "name": "Jaz Accounting"
+  },
+  {
+    "name": "Juspay Genius"
+  },
+  {
+    "name": "Kova"
+  },
+  {
+    "name": "Kraken"
+  },
+  {
+    "name": "Kredit"
+  },
+  {
+    "name": "Kubera"
+  },
+  {
+    "name": "Ledgy"
+  },
+  {
+    "name": "Links Connect"
+  },
+  {
+    "name": "LONA Trading Assistant"
+  },
+  {
+    "name": "Mamble Calculators"
+  },
+  {
+    "name": "Mckenzie Adams Credit Repair"
+  },
+  {
+    "name": "Mckenzie Adams Debt Relief"
+  },
+  {
+    "name": "Monito"
+  },
+  {
+    "name": "Moody's"
+  },
+  {
+    "name": "Moody's Credit MCP"
+  },
+  {
+    "name": "MoonPay"
+  },
+  {
+    "name": "Morningstar"
+  },
+  {
+    "name": "Mortgage I1Q"
+  },
+  {
+    "name": "MutuiOnline.it"
+  },
+  {
+    "name": "NestPilot"
+  },
+  {
+    "name": "NP Ledger"
+  },
+  {
+    "name": "OakbrookOne"
+  },
+  {
+    "name": "Obolus"
+  },
+  {
+    "name": "Octus"
+  },
+  {
+    "name": "OKX",
+    "logo": "/images/app-logos/okx.svg"
+  },
+  {
+    "name": "Options Analysis Suite"
+  },
+  {
+    "name": "OptionsCalc"
+  },
+  {
+    "name": "Pane"
+  },
+  {
+    "name": "Parget"
+  },
+  {
+    "name": "PayPal",
+    "logo": "/images/app-logos/paypal.svg"
+  },
+  {
+    "name": "Per Diem"
+  },
+  {
+    "name": "PicPay",
+    "logo": "/images/app-logos/picpay.svg"
+  },
+  {
+    "name": "PitchBook"
+  },
+  {
+    "name": "Pocket Ledger Expense Tracker"
+  },
+  {
+    "name": "PortfoliolQ"
+  },
+  {
+    "name": "Presuo"
+  },
+  {
+    "name": "Pretto"
+  },
+  {
+    "name": "Primary"
+  },
+  {
+    "name": "Quartr"
+  },
+  {
+    "name": "REES"
+  },
+  {
+    "name": "Ramp"
+  },
+  {
+    "name": "Razorpay",
+    "logo": "/images/app-logos/razorpay.svg"
+  },
+  {
+    "name": "RealOpen"
+  },
+  {
+    "name": "Remitly"
+  },
+  {
+    "name": "RetirementlQ"
+  },
+  {
+    "name": "Ria Money Transfer"
+  },
+  {
+    "name": "S&P Global"
+  },
+  {
+    "name": "SaaSFlow"
+  },
+  {
+    "name": "Sacra"
+  },
+  {
+    "name": "SecurelLend"
+  },
+  {
+    "name": "Shinhan Securities Assistant"
+  },
+  {
+    "name": "Simply Family Budget"
+  },
+  {
+    "name": "Solo 401k Calculator"
+  },
+  {
+    "name": "Sovera"
+  },
+  {
+    "name": "SpecterSystems.io"
+  },
+  {
+    "name": "Sponge"
+  },
+  {
+    "name": "Stripe",
+    "logo": "/images/app-logos/stripe.svg"
+  },
+  {
+    "name": "SueldoNeto"
+  },
+  {
+    "name": "TaxHeaven"
+  },
+  {
+    "name": "TaxMadeEazy: Rideshare Ded"
+  },
+  {
+    "name": "The Tim Smith Team"
+  },
+  {
+    "name": "Third Bridge"
+  },
+  {
+    "name": "TickerSage"
+  },
+  {
+    "name": "Tinman Al"
+  },
+  {
+    "name": "TipRanks"
+  },
+  {
+    "name": "Token Terminal"
+  },
+  {
+    "name": "TrueProfit"
+  },
+  {
+    "name": "U.S. Gold Bureau Metal Spots"
+  },
+  {
+    "name": "Vantixs"
+  },
+  {
+    "name": "Venturu"
+  },
+  {
+    "name": "Voder"
+  },
+  {
+    "name": "VUHL VA Loan Calculator"
+  },
+  {
+    "name": "WealthCheck Financial Planner"
+  },
+  {
+    "name": "Western Union Self Service"
+  },
+  {
+    "name": "XE Currency Converter"
+  },
+  {
+    "name": "Xflow"
+  },
+  {
+    "name": "YNAB: Get Good At Money"
+  },
+  {
+    "name": "Yoshi"
+  },
+  {
+    "name": "% Arabica UAE"
+  },
+  {
+    "name": "1-2-3-Cook!"
+  },
+  {
+    "name": "Al Booker"
+  },
+  {
+    "name": "Botala by dyskute"
+  },
+  {
+    "name": "Braai BBQ Planner"
+  },
+  {
+    "name": "Buffalo Wild Wings"
+  },
+  {
+    "name": "Burger King",
+    "logo": "/images/app-logos/burgerking.svg"
+  },
+  {
+    "name": "Calorie Tracker Guide"
+  },
+  {
+    "name": "CalorieCam"
+  },
+  {
+    "name": "ChefJoJo"
+  },
+  {
+    "name": "DoorDash",
+    "logo": "/images/app-logos/doordash.svg"
+  },
+  {
+    "name": "Duce's Wild BBQ"
+  },
+  {
+    "name": "Firehouse Subs"
+  },
+  {
+    "name": "Getir"
+  },
+  {
+    "name": "Grubhub"
+  },
+  {
+    "name": "Instacart",
+    "logo": "/images/app-logos/instacart.svg"
+  },
+  {
+    "name": "Kitchen Os"
+  },
+  {
+    "name": "Little Caesars Concierge"
+  },
+  {
+    "name": "Loop Al"
+  },
+  {
+    "name": "Love and Lemons"
+  },
+  {
+    "name": "NA Drink Finder"
+  },
+  {
+    "name": "Order by Cash App"
+  },
+  {
+    "name": "Popeyes"
+  },
+  {
+    "name": "Purely Snacks"
+  },
+  {
+    "name": "Raptive Food"
+  },
+  {
+    "name": "Shipt"
+  },
+  {
+    "name": "Spaartje"
+  },
+  {
+    "name": "Square",
+    "logo": "/images/app-logos/square.svg"
+  },
+  {
+    "name": "Starbucks",
+    "logo": "/images/app-logos/starbucks.svg"
+  },
+  {
+    "name": "The Herdsman Market"
+  },
+  {
+    "name": "Tim Hortons"
+  },
+  {
+    "name": "Uber Eats",
+    "logo": "/images/app-logos/ubereats.svg"
+  },
+  {
+    "name": "VoiceBit"
+  },
+  {
+    "name": "Centiment"
+  },
+  {
+    "name": "Cognito Forms"
+  },
+  {
+    "name": "Form Field Extractor"
+  },
+  {
+    "name": "Formbyte"
+  },
+  {
+    "name": "Formester"
+  },
+  {
+    "name": "Formfacade"
+  },
+  {
+    "name": "FormHug"
+  },
+  {
+    "name": "Jotform"
+  },
+  {
+    "name": "Neartail"
+  },
+  {
+    "name": "Pheedback"
+  },
+  {
+    "name": "Refiner"
+  },
+  {
+    "name": "Weavely Forms & Surveys"
+  },
+  {
+    "name": "BidPrime"
+  },
+  {
+    "name": "Change.org: Start a Petition"
+  },
+  {
+    "name": "CLEATUS"
+  },
+  {
+    "name": "COLA Cloud"
+  },
+  {
+    "name": "DC PASS Contracts"
+  },
+  {
+    "name": "GovTribe"
+  },
+  {
+    "name": "LicitaLAB"
+  },
+  {
+    "name": "Medeloop Grants"
+  },
+  {
+    "name": "Municibid"
+  },
+  {
+    "name": "PolicyNote"
+  },
+  {
+    "name": "Recreation.gov"
+  },
+  {
+    "name": "SCOUT for Federal Contracting"
+  },
+  {
+    "name": "Sweetspot"
+  },
+  {
+    "name": "Znajdz Przetargi"
+  },
+  {
+    "name": "Acal Calorie Tracker"
+  },
+  {
+    "name": "Achieve Harmony"
+  },
+  {
+    "name": "Al Endurance"
+  },
+  {
+    "name": "BODi"
+  },
+  {
+    "name": "Caliber"
+  },
+  {
+    "name": "Calorie Tracker"
+  },
+  {
+    "name": "ChefPlan"
+  },
+  {
+    "name": "DrugBank"
+  },
+  {
+    "name": "Face Yoga"
+  },
+  {
+    "name": "FitAl Pro"
+  },
+  {
+    "name": "Fitbod"
+  },
+  {
+    "name": "Fitness Al Connector"
+  },
+  {
+    "name": "freddy"
+  },
+  {
+    "name": "Habitify"
+  },
+  {
+    "name": "instingo - Schritte Challenge"
+  },
+  {
+    "name": "Kenso"
+  },
+  {
+    "name": "LiftTrack"
+  },
+  {
+    "name": "Mental Health Tools"
+  },
+  {
+    "name": "Motra"
+  },
+  {
+    "name": "MyFitnessPal"
+  },
+  {
+    "name": "Pacing: Run Coach & Tracker"
+  },
+  {
+    "name": "Parenting Hub"
+  },
+  {
+    "name": "Pearl Pet Care"
+  },
+  {
+    "name": "Peloton",
+    "logo": "/images/app-logos/peloton.svg"
+  },
+  {
+    "name": "Pregnancy Progress"
+  },
+  {
+    "name": "Private MD Labs"
+  },
+  {
+    "name": "SaveHealth"
+  },
+  {
+    "name": "Sensitive Skin"
+  },
+  {
+    "name": "SkinKnowledgeBase"
+  },
+  {
+    "name": "Sleep Cycle"
+  },
+  {
+    "name": "Trash Panda - Food Scanner"
+  },
+  {
+    "name": "Unni"
+  },
+  {
+    "name": "WeightWatchers"
+  },
+  {
+    "name": "WeightWise"
+  },
+  {
+    "name": "Zumba"
+  },
+  {
+    "name": "Asanify"
+  },
+  {
+    "name": "Corporate Weather"
+  },
+  {
+    "name": "Deel"
+  },
+  {
+    "name": "Fritto Time Tracker"
+  },
+  {
+    "name": "Gusto",
+    "logo": "/images/app-logos/gusto.svg"
+  },
+  {
+    "name": "Metaview"
+  },
+  {
+    "name": "Pulcify"
+  },
+  {
+    "name": "Teamspective"
+  },
+  {
+    "name": "Workleap Al"
+  },
+  {
+    "name": "AlS Insurance"
+  },
+  {
+    "name": "Albsig"
+  },
+  {
+    "name": "Allianz Direct Espana"
+  },
+  {
+    "name": "ALPS Insurance"
+  },
+  {
+    "name": "Autoinsurance.net"
+  },
+  {
+    "name": "BestMoney - Car Insurance"
+  },
+  {
+    "name": "BizCover AU"
+  },
+  {
+    "name": "EMPLOYERS"
+  },
+  {
+    "name": "Ethos"
+  },
+  {
+    "name": "Europea Seguros"
+  },
+  {
+    "name": "EverQuote"
+  },
+  {
+    "name": "Experian Insurance"
+  },
+  {
+    "name": "HelloSafe Travel Insurance"
+  },
+  {
+    "name": "Insurance GPT"
+  },
+  {
+    "name": "Insurify"
+  },
+  {
+    "name": "Jerry.ai Car Insurance & Care"
+  },
+  {
+    "name": "Leocare"
+  },
+  {
+    "name": "Liberty Mutual"
+  },
+  {
+    "name": "Meshed Cover"
+  },
+  {
+    "name": "MyChoice Insurance"
+  },
+  {
+    "name": "Neptune Flood"
+  },
+  {
+    "name": "Nsure Insurance Quotes"
+  },
+  {
+    "name": "OptimalCover"
+  },
+  {
+    "name": "Pazy"
+  },
+  {
+    "name": "PetGPT - Dog & Cat Insurance"
+  },
+  {
+    "name": "Seguro Match"
+  },
+  {
+    "name": "Simply Business"
+  },
+  {
+    "name": "SkyWatch.ai"
+  },
+  {
+    "name": "Steadily"
+  },
+  {
+    "name": "Thimble Insurance"
+  },
+  {
+    "name": "Trucordia Go"
+  },
+  {
+    "name": "Tuio"
+  },
+  {
+    "name": "VisitorsCoverage"
+  },
+  {
+    "name": "WeatherPromise"
+  },
+  {
+    "name": "100Hires ATS"
+  },
+  {
+    "name": "AmbitionBox"
+  },
+  {
+    "name": "Banana Bee"
+  },
+  {
+    "name": "BrightHire"
+  },
+  {
+    "name": "Candidate Time Extractor"
+  },
+  {
+    "name": "ChristianaCare Careers"
+  },
+  {
+    "name": "Consultant.dev"
+  },
+  {
+    "name": "CVpop"
+  },
+  {
+    "name": "Disney Careers"
+  },
+  {
+    "name": "DriveTime Careers"
+  },
+  {
+    "name": "Experteer"
+  },
+  {
+    "name": "Find Your Great"
+  },
+  {
+    "name": "FoundRole"
+  },
+  {
+    "name": "Fresenius Medical Care Careers"
+  },
+  {
+    "name": "Hellowork"
+  },
+  {
+    "name": "Indeed",
+    "logo": "/images/app-logos/indeed.svg"
+  },
+  {
+    "name": "Infojobs Brasil"
+  },
+  {
+    "name": "Intevie"
+  },
+  {
+    "name": "Job Search by Jobtome"
+  },
+  {
+    "name": "Jobicy"
+  },
+  {
+    "name": "Jobs by Wizehire"
+  },
+  {
+    "name": "Johns Hopkins Careers"
+  },
+  {
+    "name": "Jooble"
+  },
+  {
+    "name": "Kickresume"
+  },
+  {
+    "name": "LinkedIn"
+  },
+  {
+    "name": "Nejo"
+  },
+  {
+    "name": "Resume Builder"
+  },
+  {
+    "name": "Resume.io"
+  },
+  {
+    "name": "ResumeBoost"
+  },
+  {
+    "name": "Ribbon"
+  },
+  {
+    "name": "RivetPoint Careers"
+  },
+  {
+    "name": "SeekOut"
+  },
+  {
+    "name": "Simera"
+  },
+  {
+    "name": "SonicJobs"
+  },
+  {
+    "name": "Spectrum Careers"
+  },
+  {
+    "name": "Testlify"
+  },
+  {
+    "name": "The Career Spot"
+  },
+  {
+    "name": "Thumbtack",
+    "logo": "/images/app-logos/thumbtack.svg"
+  },
+  {
+    "name": "U.S. Secret Service Careers"
+  },
+  {
+    "name": "Umamy"
+  },
+  {
+    "name": "Upplai"
+  },
+  {
+    "name": "Upwork",
+    "logo": "/images/app-logos/upwork.svg"
+  },
+  {
+    "name": "Workopia"
+  },
+  {
+    "name": "ZipRecruiter"
+  },
+  {
+    "name": "Aurora"
+  },
+  {
+    "name": "Best Lawyers"
+  },
+  {
+    "name": "BoardWise"
+  },
+  {
+    "name": "Daniel L. Nelson & Associates"
+  },
+  {
+    "name": "doola"
+  },
+  {
+    "name": "ElevenFlo"
+  },
+  {
+    "name": "Fszk"
+  },
+  {
+    "name": "GoVeda Patent"
+  },
+  {
+    "name": "LegalZoom"
+  },
+  {
+    "name": "LegisRatio"
+  },
+  {
+    "name": "Lloyd by The L Suite"
+  },
+  {
+    "name": "Midlyr"
+  },
+  {
+    "name": "Midpage Legal Research"
+  },
+  {
+    "name": "neimo."
+  },
+  {
+    "name": "Northwest Registered Agent"
+  },
+  {
+    "name": "Patent Connector"
+  },
+  {
+    "name": "Remedy Legal"
+  },
+  {
+    "name": "Safe2Sign: Contract Risk Check"
+  },
+  {
+    "name": "Spanish Law Research"
+  },
+  {
+    "name": "Swyft Filings"
+  },
+  {
+    "name": "TopCounsel"
+  },
+  {
+    "name": "Trademark Dashboard"
+  },
+  {
+    "name": "Trademark Engine"
+  },
+  {
+    "name": "3byggetilbud.dk"
+  },
+  {
+    "name": "A-Z Dog Breeds"
+  },
+  {
+    "name": "Able.Style"
+  },
+  {
+    "name": "Airtasker"
+  },
+  {
+    "name": "Angi"
+  },
+  {
+    "name": "AnyVan"
+  },
+  {
+    "name": "Avito.ma"
+  },
+  {
+    "name": "Bathhouse"
+  },
+  {
+    "name": "Bella Noor Skin Concierge"
+  },
+  {
+    "name": "BlueSuite"
+  },
+  {
+    "name": "DEWA"
+  },
+  {
+    "name": "drawnames"
+  },
+  {
+    "name": "Fresha"
+  },
+  {
+    "name": "FreshBlooms"
+  },
+  {
+    "name": "Frip"
+  },
+  {
+    "name": "Fryd"
+  },
+  {
+    "name": "Glinded for Memorial Videos"
+  },
+  {
+    "name": "Glow"
+  },
+  {
+    "name": "GS Plantfoods"
+  },
+  {
+    "name": "Hatch Renovations"
+  },
+  {
+    "name": "Here Comes The Guide"
+  },
+  {
+    "name": "HoneyBook"
+  },
+  {
+    "name": "Humbug Holiday Lighting"
+  },
+  {
+    "name": "Justlife"
+  },
+  {
+    "name": "Kactus"
+  },
+  {
+    "name": "LandscaperNow"
+  },
+  {
+    "name": "Laundryheap"
+  },
+  {
+    "name": "Lifestyle Helper"
+  },
+  {
+    "name": "Lots of Lotteries"
+  },
+  {
+    "name": "Lugg"
+  },
+  {
+    "name": "Montreat Heating and Cooling"
+  },
+  {
+    "name": "MopMob"
+  },
+  {
+    "name": "Mosquito Hunters St. Aug"
+  },
+  {
+    "name": "Mosquito Hunters-Southlake"
+  },
+  {
+    "name": "Myo"
+  },
+  {
+    "name": "Nailie Beauty"
+  },
+  {
+    "name": "Oi"
+  },
+  {
+    "name": "Paardplaats Horse Finder"
+  },
+  {
+    "name": "Portland Movers Ready"
+  },
+  {
+    "name": "SAMRUM"
+  },
+  {
+    "name": "SecretBox"
+  },
+  {
+    "name": "Simply-Wedding"
+  },
+  {
+    "name": "SparkSpot"
+  },
+  {
+    "name": "The Knot"
+  },
+  {
+    "name": "Yelp",
+    "logo": "/images/app-logos/yelp.svg"
+  },
+  {
+    "name": "42A"
+  },
+  {
+    "name": "AccuRanker Search Intelligence"
+  },
+  {
+    "name": "AdAnalyze"
+  },
+  {
+    "name": "Adobe Marketing Agent"
+  },
+  {
+    "name": "AdPage"
+  },
+  {
+    "name": "Adspirer"
+  },
+  {
+    "name": "Advanced Web Ranking"
+  },
+  {
+    "name": "Adzviser"
+  },
+  {
+    "name": "Ahrefs"
+  },
+  {
+    "name": "Al Business Plan by PrometAl"
+  },
+  {
+    "name": "Al Proposal Maker"
+  },
+  {
+    "name": "Amplifyr"
+  },
+  {
+    "name": "Asva Al"
+  },
+  {
+    "name": "Atria"
+  },
+  {
+    "name": "Audiense Insights"
+  },
+  {
+    "name": "AWeber"
+  },
+  {
+    "name": "BlueConic Solutions Finder"
+  },
+  {
+    "name": "Brand24"
+  },
+  {
+    "name": "BrightEdge"
+  },
+  {
+    "name": "Campaign Requirement Extractor"
+  },
+  {
+    "name": "Catchr"
+  },
+  {
+    "name": "Channel99"
+  },
+  {
+    "name": "CloudX"
+  },
+  {
+    "name": "Conductor"
+  },
+  {
+    "name": "Constant Contact"
+  },
+  {
+    "name": "Crayon",
+    "logo": "/images/app-logos/crayon.svg"
+  },
+  {
+    "name": "DataGlass"
+  },
+  {
+    "name": "Demandbase"
+  },
+  {
+    "name": "Dobby Ads"
+  },
+  {
+    "name": "Docket"
+  },
+  {
+    "name": "Dynamoi"
+  },
+  {
+    "name": "eCommerce Studio - CBE ItEL"
+  },
+  {
+    "name": "Endlss"
+  },
+  {
+    "name": "Extole"
+  },
+  {
+    "name": "FeedClaw"
+  },
+  {
+    "name": "G2 MCP"
+  },
+  {
+    "name": "GrowPilot"
+  },
+  {
+    "name": "Heatseeker"
+  },
+  {
+    "name": "Heepsy Influencer Search"
+  },
+  {
+    "name": "Helium 10"
+  },
+  {
+    "name": "Hera Digital"
+  },
+  {
+    "name": "HubProsper"
+  },
+  {
+    "name": "Intuit Mailchimp"
+  },
+  {
+    "name": "Keyword.com"
+  },
+  {
+    "name": "Klaviyo"
+  },
+  {
+    "name": "Knak"
+  },
+  {
+    "name": "KODE.link"
+  },
+  {
+    "name": "Kopi - Shopify Email Creator"
+  },
+  {
+    "name": "Levanta"
+  },
+  {
+    "name": "Lightmeter"
+  },
+  {
+    "name": "LinkedIn Ads"
+  },
+  {
+    "name": "Linkly URL Shortener"
+  },
+  {
+    "name": "Linktree",
+    "logo": "/images/app-logos/linktree.svg"
+  },
+  {
+    "name": "Listen Labs"
+  },
+  {
+    "name": "Lnk.Bio"
+  },
+  {
+    "name": "Mapfry"
+  },
+  {
+    "name": "Markifact"
+  },
+  {
+    "name": "Metricool for Social Media"
+  },
+  {
+    "name": "Needle"
+  },
+  {
+    "name": "Nesha"
+  },
+  {
+    "name": "Nexoya"
+  },
+  {
+    "name": "Notifly"
+  },
+  {
+    "name": "Omnisend"
+  },
+  {
+    "name": "PagePulse"
+  },
+  {
+    "name": "Pet Project Co-Founder Al"
+  },
+  {
+    "name": "Planable"
+  },
+  {
+    "name": "PSCopywriting"
+  },
+  {
+    "name": "Ranked Al"
+  },
+  {
+    "name": "Rapid Wombat"
+  },
+  {
+    "name": "SE Ranking"
+  },
+  {
+    "name": "Semrush",
+    "logo": "/images/app-logos/semrush.svg"
+  },
+  {
+    "name": "seoClarity ArcAl"
+  },
+  {
+    "name": "Sequel.io"
+  },
+  {
+    "name": "Serpstat"
+  },
+  {
+    "name": "ShareThis Al"
+  },
+  {
+    "name": "SmartCustomer"
+  },
+  {
+    "name": "SmartMarketingSuites"
+  },
+  {
+    "name": "SocialHub"
+  },
+  {
+    "name": "Sociality.io"
+  },
+  {
+    "name": "SparkToro"
+  },
+  {
+    "name": "Sponja"
+  },
+  {
+    "name": "SubscriptionFlow"
+  },
+  {
+    "name": "the brand id"
+  },
+  {
+    "name": "Tracer Franchising"
+  },
+  {
+    "name": "Tropic"
+  },
+  {
+    "name": "Ubersuggest"
+  },
+  {
+    "name": "upword"
+  },
+  {
+    "name": "Vibe Prospecting"
+  },
+  {
+    "name": "VibeSEO"
+  },
+  {
+    "name": "vidlQ"
+  },
+  {
+    "name": "Waldo"
+  },
+  {
+    "name": "Wednesday.app"
+  },
+  {
+    "name": "Wingify"
+  },
+  {
+    "name": "Youanai Social"
+  },
+  {
+    "name": "ZeroBounce"
+  },
+  {
+    "name": "Acik Silivri Havadis"
+  },
+  {
+    "name": "Dow Jones Factiva"
+  },
+  {
+    "name": "Enzo Reader for RSS Feeds"
+  },
+  {
+    "name": "Haaretz"
+  },
+  {
+    "name": "Hungarian Fintech Explainer"
+  },
+  {
+    "name": "La Dépéche du Midi"
+  },
+  {
+    "name": "Le Parisien"
+  },
+  {
+    "name": "Midi Libre"
+  },
+  {
+    "name": "MT Newswires"
+  },
+  {
+    "name": "Newsify"
+  },
+  {
+    "name": "Product Hunt",
+    "logo": "/images/app-logos/producthunt.svg"
+  },
+  {
+    "name": "The Economist - Graphs"
+  },
+  {
+    "name": "1to1 Mate"
+  },
+  {
+    "name": "Abacor"
+  },
+  {
+    "name": "AccurateScribe.ai — Transcribe"
+  },
+  {
+    "name": "Al Wisebase"
+  },
+  {
+    "name": "Alf Rehn"
+  },
+  {
+    "name": "Any Fact Widget"
+  },
+  {
+    "name": "Business Helper"
+  },
+  {
+    "name": "ButlerBrain"
+  },
+  {
+    "name": "C-com"
+  },
+  {
+    "name": "Capacities"
+  },
+  {
+    "name": "Circleback"
+  },
+  {
+    "name": "Closai"
+  },
+  {
+    "name": "Coda",
+    "logo": "/images/app-logos/coda.svg"
+  },
+  {
+    "name": "Contextli"
+  },
+  {
+    "name": "Document360"
+  },
+  {
+    "name": "Dunzo - Task Assistant"
+  },
+  {
+    "name": "Empirical"
+  },
+  {
+    "name": "Formula Genius"
+  },
+  {
+    "name": "getMindmap"
+  },
+  {
+    "name": "Goodnotes"
+  },
+  {
+    "name": "GoSearch"
+  },
+  {
+    "name": "Granola"
+  },
+  {
+    "name": "Guides"
+  },
+  {
+    "name": "Hjarni"
+  },
+  {
+    "name": "Hypha"
+  },
+  {
+    "name": "Kepler"
+  },
+  {
+    "name": "Kiuwo"
+  },
+  {
+    "name": "Linko"
+  },
+  {
+    "name": "MeetGeek"
+  },
+  {
+    "name": "Meeting Mate"
+  },
+  {
+    "name": "Meeting Notes Organizer"
+  },
+  {
+    "name": "Mem"
+  },
+  {
+    "name": "memorystore.in"
+  },
+  {
+    "name": "Memova.ai"
+  },
+  {
+    "name": "MindMap"
+  },
+  {
+    "name": "NoteltHub"
+  },
+  {
+    "name": "Notion",
+    "logo": "/images/app-logos/notion.svg"
+  },
+  {
+    "name": "Nuwa"
+  },
+  {
+    "name": "Otter.ai"
+  },
+  {
+    "name": "Outliner"
+  },
+  {
+    "name": "Plaud"
+  },
+  {
+    "name": "Quoted"
+  },
+  {
+    "name": "Read Al"
+  },
+  {
+    "name": "Readwise"
+  },
+  {
+    "name": "Recordo"
+  },
+  {
+    "name": "Responsive"
+  },
+  {
+    "name": "Sally Al"
+  },
+  {
+    "name": "Sider Recorder & Transcriber"
+  },
+  {
+    "name": "Spinach Al"
+  },
+  {
+    "name": "Truffle Journal"
+  },
+  {
+    "name": "Voicenotes"
+  },
+  {
+    "name": "XMemo"
+  },
+  {
+    "name": "Xmind"
+  },
+  {
+    "name": "Agentic Slides by SlidesGPT"
+  },
+  {
+    "name": "Awesome Slides"
+  },
+  {
+    "name": "Beautiful.ai"
+  },
+  {
+    "name": "Brief Slides"
+  },
+  {
+    "name": "Brightdeck"
+  },
+  {
+    "name": "DeckCraft Slides"
+  },
+  {
+    "name": "Gamma"
+  },
+  {
+    "name": "Genspark Al Slides"
+  },
+  {
+    "name": "Presentations.Al"
+  },
+  {
+    "name": "Swoop"
+  },
+  {
+    "name": "A4B CMMS"
+  },
+  {
+    "name": "AB Projects"
+  },
+  {
+    "name": "Agiflow"
+  },
+  {
+    "name": "Asana",
+    "logo": "/images/app-logos/asana.svg"
+  },
+  {
+    "name": "Atlassian Rovo"
+  },
+  {
+    "name": "awork"
+  },
+  {
+    "name": "Business Strategy Builder"
+  },
+  {
+    "name": "Caipi"
+  },
+  {
+    "name": "Canny"
+  },
+  {
+    "name": "ClickUp",
+    "logo": "/images/app-logos/clickup.svg"
+  },
+  {
+    "name": "Concept Workspace"
+  },
+  {
+    "name": "Constructable"
+  },
+  {
+    "name": "EquipDash"
+  },
+  {
+    "name": "Field Control"
+  },
+  {
+    "name": "Inistate"
+  },
+  {
+    "name": "Itcons.app Work Reports"
+  },
+  {
+    "name": "Linear",
+    "logo": "/images/app-logos/linear.svg"
+  },
+  {
+    "name": "Load Nova"
+  },
+  {
+    "name": "MGS Agile Toolkit"
+  },
+  {
+    "name": "Miro",
+    "logo": "/images/app-logos/miro.svg"
+  },
+  {
+    "name": "Monday.com"
+  },
+  {
+    "name": "MotionHub"
+  },
+  {
+    "name": "Namp"
+  },
+  {
+    "name": "Onplana"
+  },
+  {
+    "name": "Perdoo"
+  },
+  {
+    "name": "Planning Center"
+  },
+  {
+    "name": "Plate"
+  },
+  {
+    "name": "PracticPro"
+  },
+  {
+    "name": "Priority Guardian"
+  },
+  {
+    "name": "Process Documentation Al"
+  },
+  {
+    "name": "Productive"
+  },
+  {
+    "name": "Profit.co"
+  },
+  {
+    "name": "Quo"
+  },
+  {
+    "name": "Resource Allocation"
+  },
+  {
+    "name": "Rhythms"
+  },
+  {
+    "name": "RoadOps"
+  },
+  {
+    "name": "ROCKEYE TMS"
+  },
+  {
+    "name": "Service 1Q"
+  },
+  {
+    "name": "Sitemate"
+  },
+  {
+    "name": "Smartsheet"
+  },
+  {
+    "name": "Steady"
+  },
+  {
+    "name": "Success.co"
+  },
+  {
+    "name": "Tallyfy Workflow Automation"
+  },
+  {
+    "name": "Taskaid Al"
+  },
+  {
+    "name": "Timebook"
+  },
+  {
+    "name": "Todoist: To Do List & Calendar"
+  },
+  {
+    "name": "Wrike"
+  },
+  {
+    "name": "Addy Al"
+  },
+  {
+    "name": "Agree Zone"
+  },
+  {
+    "name": "AnyMortgageCalculator"
+  },
+  {
+    "name": "Apartment List"
+  },
+  {
+    "name": "atHome"
+  },
+  {
+    "name": "Barfoot & Thompson Homes"
+  },
+  {
+    "name": "Bayut"
+  },
+  {
+    "name": "Buy Or Rent Simulator"
+  },
+  {
+    "name": "Cottages"
+  },
+  {
+    "name": "Daft.ie"
+  },
+  {
+    "name": "Deal Analyzer MCP"
+  },
+  {
+    "name": "Din Bostad"
+  },
+  {
+    "name": "DXB Interact"
+  },
+  {
+    "name": "Emlakjet",
+    "logo": "/images/app-logos/emlakjet.svg"
+  },
+  {
+    "name": "Figaro Immobilier"
+  },
+  {
+    "name": "Flameco Group"
+  },
+  {
+    "name": "Flatre"
+  },
+  {
+    "name": "Fotocasa"
+  },
+  {
+    "name": "GoToAppraiser"
+  },
+  {
+    "name": "GREI"
+  },
+  {
+    "name": "Greystar Apartment Scout"
+  },
+  {
+    "name": "hepsiemlak",
+    "logo": "/images/app-logos/hepsiemlak.svg"
+  },
+  {
+    "name": "HouseToSpot Immobilien"
+  },
+  {
+    "name": "Housing.com"
+  },
+  {
+    "name": "idealista"
+  },
+  {
+    "name": "Immobilien Franzen"
+  },
+  {
+    "name": "Immobilien immoprofessional"
+  },
+  {
+    "name": "Imovirtual"
+  },
+  {
+    "name": "Jana Concierge"
+  },
+  {
+    "name": "Jitty Property Search"
+  },
+  {
+    "name": "KeyBid Puls"
+  },
+  {
+    "name": "Klinger-Vogt Immobilien"
+  },
+  {
+    "name": "Kostner Immobilien"
+  },
+  {
+    "name": "Landstack"
+  },
+  {
+    "name": "Lee & Associates"
+  },
+  {
+    "name": "Lev"
+  },
+  {
+    "name": "Loft"
+  },
+  {
+    "name": "Mashvisor"
+  },
+  {
+    "name": "MiMove"
+  },
+  {
+    "name": "[\\Y/134%"
+  },
+  {
+    "name": "MyAreaReport"
+  },
+  {
+    "name": "MYCOlive"
+  },
+  {
+    "name": "Nashville Real Estate Al"
+  },
+  {
+    "name": "Neighbor"
+  },
+  {
+    "name": "ProEigentum Immobilien"
+  },
+  {
+    "name": "Propalt"
+  },
+  {
+    "name": "Public Storage"
+  },
+  {
+    "name": "QuintoAndar"
+  },
+  {
+    "name": "Rabbu"
+  },
+  {
+    "name": "realestate.com.au"
+  },
+  {
+    "name": "RealEstatelQ"
+  },
+  {
+    "name": "Realtor.com"
+  },
+  {
+    "name": "Redfin"
+  },
+  {
+    "name": "Rentals.ca Rental Search"
+  },
+  {
+    "name": "RentCafe"
+  },
+  {
+    "name": "Resimplifi Agent"
+  },
+  {
+    "name": "RIFO Home"
+  },
+  {
+    "name": "robin"
+  },
+  {
+    "name": "SmartphoneKey"
+  },
+  {
+    "name": "SpaceCloud Global"
+  },
+  {
+    "name": "Spotahome"
+  },
+  {
+    "name": "Square Yards"
+  },
+  {
+    "name": "Tessun Immobilien"
+  },
+  {
+    "name": "TuEspacioPR"
+  },
+  {
+    "name": "uhomes.com"
+  },
+  {
+    "name": "UK Property Valuation"
+  },
+  {
+    "name": "Whoovia"
+  },
+  {
+    "name": "Zillow",
+    "logo": "/images/app-logos/zillow.svg"
+  },
+  {
+    "name": "Zola",
+    "logo": "/images/app-logos/zola.svg"
+  },
+  {
+    "name": "Zumper"
+  },
+  {
+    "name": "Agora",
+    "logo": "/images/app-logos/agora.svg"
+  },
+  {
+    "name": "Amass"
+  },
+  {
+    "name": "BioRender"
+  },
+  {
+    "name": "Consensus"
+  },
+  {
+    "name": "Elicit"
+  },
+  {
+    "name": "Guidepoint"
+  },
+  {
+    "name": "Innovist"
+  },
+  {
+    "name": "NYCU Library"
+  },
+  {
+    "name": "NyquistAl"
+  },
+  {
+    "name": "OriginalVoices"
+  },
+  {
+    "name": "Protplex"
+  },
+  {
+    "name": "Scholar Gateway"
+  },
+  {
+    "name": "Scholar Sidekick"
+  },
+  {
+    "name": "SciSpace"
+  },
+  {
+    "name": "Scite"
+  },
+  {
+    "name": "Sider Scholar"
+  },
+  {
+    "name": "Tailo Lens"
+  },
+  {
+    "name": "Trata"
+  },
+  {
+    "name": "1800Flowers"
+  },
+  {
+    "name": "20Tabs"
+  },
+  {
+    "name": "Access Yami"
+  },
+  {
+    "name": "AIMS360"
+  },
+  {
+    "name": "Appy Coupons"
+  },
+  {
+    "name": "ASOS Stylist"
+  },
+  {
+    "name": "Bark Al"
+  },
+  {
+    "name": "Basbas"
+  },
+  {
+    "name": "Bonfire"
+  },
+  {
+    "name": "Boulanger - Achat en ligne"
+  },
+  {
+    "name": "BuyWise"
+  },
+  {
+    "name": "C.FLIP"
+  },
+  {
+    "name": "Cashback Hive: Deals & Coupons"
+  },
+  {
+    "name": "CellFusion C"
+  },
+  {
+    "name": "CJRAEIY"
+  },
+  {
+    "name": "College Nation"
+  },
+  {
+    "name": "Cowboy Model Finder"
+  },
+  {
+    "name": "DealPilot"
+  },
+  {
+    "name": "Dupe"
+  },
+  {
+    "name": "elfai: Fashion Stylist"
+  },
+  {
+    "name": "Etsy",
+    "logo": "/images/app-logos/etsy.svg"
+  },
+  {
+    "name": "Faire Wholesale"
+  },
+  {
+    "name": "Gaanneesh Craft"
+  },
+  {
+    "name": "Gathrd"
+  },
+  {
+    "name": "Getepik"
+  },
+  {
+    "name": "Gumtree",
+    "logo": "/images/app-logos/gumtree.svg"
+  },
+  {
+    "name": "Guyal"
+  },
+  {
+    "name": "Hibbett"
+  },
+  {
+    "name": "InnoSupps"
+  },
+  {
+    "name": "JapanBox.kz"
+  },
+  {
+    "name": "Kingpin Market"
+  },
+  {
+    "name": "Klarna Shopping Search"
+  },
+  {
+    "name": "Kleinanzeigen",
+    "logo": "/images/app-logos/kleinanzeigen.svg"
+  },
+  {
+    "name": "Kokiko"
+  },
+  {
+    "name": "Landwirt.com"
+  },
+  {
+    "name": "LFmall"
+  },
+  {
+    "name": "LG Electronics"
+  },
+  {
+    "name": "ListingForgeAl"
+  },
+  {
+    "name": "Lowe’s"
+  },
+  {
+    "name": "Mando Armory"
+  },
+  {
+    "name": "Maryam Ahmed Official"
+  },
+  {
+    "name": "Milanuncios"
+  },
+  {
+    "name": "Minty"
+  },
+  {
+    "name": "Monnier Paris"
+  },
+  {
+    "name": "Nash Agent"
+  },
+  {
+    "name": "Newegg",
+    "logo": "/images/app-logos/newegg.svg"
+  },
+  {
+    "name": "Octopart Component Finder"
+  },
+  {
+    "name": "OLX India"
+  },
+  {
+    "name": "Ovios Home"
+  },
+  {
+    "name": "PandaFind"
+  },
+  {
+    "name": "Penny",
+    "logo": "/images/app-logos/penny.svg"
+  },
+  {
+    "name": "Petlume"
+  },
+  {
+    "name": "PetPals"
+  },
+  {
+    "name": "Prada"
+  },
+  {
+    "name": "Pricey"
+  },
+  {
+    "name": "Print Beam"
+  },
+  {
+    "name": "PrintA"
+  },
+  {
+    "name": "Printify"
+  },
+  {
+    "name": "Promocodes.com"
+  },
+  {
+    "name": "Rakhys"
+  },
+  {
+    "name": "Rawan"
+  },
+  {
+    "name": "Redo"
+  },
+  {
+    "name": "Salt Gypsy"
+  },
+  {
+    "name": "SEPHORA"
+  },
+  {
+    "name": "Share"
+  },
+  {
+    "name": "Shop"
+  },
+  {
+    "name": "ShopBack"
+  },
+  {
+    "name": "Shopify",
+    "logo": "/images/app-logos/shopify.svg"
+  },
+  {
+    "name": "Slotted"
+  },
+  {
+    "name": "Stars In Hands Gift Studio"
+  },
+  {
+    "name": "Syncee Al Dropship & Wholesale"
+  },
+  {
+    "name": "Systembolaget"
+  },
+  {
+    "name": "Target",
+    "logo": "/images/app-logos/target.svg"
+  },
+  {
+    "name": "TechSource Marketplace"
+  },
+  {
+    "name": "The Derma Co"
+  },
+  {
+    "name": "Tillys"
+  },
+  {
+    "name": "Tonita"
+  },
+  {
+    "name": "Toutou Vert"
+  },
+  {
+    "name": "Trocafone"
+  },
+  {
+    "name": "United Rentals"
+  },
+  {
+    "name": "Veronica Hecht Joyas"
+  },
+  {
+    "name": "Veto Pro Pac"
+  },
+  {
+    "name": "Walmart"
+  },
+  {
+    "name": "WareMatch"
+  },
+  {
+    "name": "Who What Wear"
+  },
+  {
+    "name": "Yapay Zeka'nin Boyner'i"
+  },
+  {
+    "name": "Zen Shopping"
+  },
+  {
+    "name": "Zendrop"
+  },
+  {
+    "name": "AccessOwl"
+  },
+  {
+    "name": "Bastion"
+  },
+  {
+    "name": "Bitdefender",
+    "logo": "/images/app-logos/bitdefender.svg"
+  },
+  {
+    "name": "Is It Legit by M8ven"
+  },
+  {
+    "name": "Malwarebytes",
+    "logo": "/images/app-logos/malwarebytes.svg"
+  },
+  {
+    "name": "McAfee",
+    "logo": "/images/app-logos/mcafee.svg"
+  },
+  {
+    "name": "Norton",
+    "logo": "/images/app-logos/norton.svg"
+  },
+  {
+    "name": "PrivacyHawk"
+  },
+  {
+    "name": "ProofX"
+  },
+  {
+    "name": "PureVPN Privacy Assistant"
+  },
+  {
+    "name": "Radar Lite"
+  },
+  {
+    "name": "Rebound Scam Assistant"
+  },
+  {
+    "name": "Scorechain"
+  },
+  {
+    "name": "Soluvery"
+  },
+  {
+    "name": "Sprinto"
+  },
+  {
+    "name": "Sumsub"
+  },
+  {
+    "name": "ToolCheck by M8ven"
+  },
+  {
+    "name": "Vanta"
+  },
+  {
+    "name": "12andus Astrology"
+  },
+  {
+    "name": "A-Z Holy Bible"
+  },
+  {
+    "name": "All My Affirmations"
+  },
+  {
+    "name": "All your Horoscopes"
+  },
+  {
+    "name": "Ask Tarot Cards"
+  },
+  {
+    "name": "Astro Scope: Astrology"
+  },
+  {
+    "name": "Astro Scope: Tarot"
+  },
+  {
+    "name": "Astrologic"
+  },
+  {
+    "name": "Breethe Meditations Made 4 You"
+  },
+  {
+    "name": "Catholic Index"
+  },
+  {
+    "name": "Gail O'Halloran"
+  },
+  {
+    "name": "Insight Timer"
+  },
+  {
+    "name": "Journaling with Medome"
+  },
+  {
+    "name": "K-Fortune (At3/Saju)"
+  },
+  {
+    "name": "Miracle Of Mind"
+  },
+  {
+    "name": "quran.ai"
+  },
+  {
+    "name": "Selah - Bible stories"
+  },
+  {
+    "name": "Soul Family Al"
+  },
+  {
+    "name": "Steer Astro"
+  },
+  {
+    "name": "Tarot"
+  },
+  {
+    "name": "Tarteel"
+  },
+  {
+    "name": "True Sky"
+  },
+  {
+    "name": "Vaktim"
+  },
+  {
+    "name": "S MI2fA"
+  },
+  {
+    "name": "All Tide Times"
+  },
+  {
+    "name": "AllTrails",
+    "logo": "/images/app-logos/alltrails.svg"
+  },
+  {
+    "name": "Angler Adventures: Lure Guide"
+  },
+  {
+    "name": "Champfy"
+  },
+  {
+    "name": "Endurance Planner"
+  },
+  {
+    "name": "FantasyBot Sports"
+  },
+  {
+    "name": "FlagStat"
+  },
+  {
+    "name": "Flaim Fantasy"
+  },
+  {
+    "name": "Flow State"
+  },
+  {
+    "name": "FootChatBall"
+  },
+  {
+    "name": "Freediver"
+  },
+  {
+    "name": "komoot",
+    "logo": "/images/app-logos/komoot.svg"
+  },
+  {
+    "name": "onX Offroad"
+  },
+  {
+    "name": "PGA - Play Golf"
+  },
+  {
+    "name": "Run The Day"
+  },
+  {
+    "name": "RunReady"
+  },
+  {
+    "name": "Savecraft"
+  },
+  {
+    "name": "Specialized Bicycle Components"
+  },
+  {
+    "name": "Sportily"
+  },
+  {
+    "name": "TrailVerse"
+  },
+  {
+    "name": "Tredict"
+  },
+  {
+    "name": "U.S. Open Golf Companion"
+  },
+  {
+    "name": "Wikiloc"
+  },
+  {
+    "name": "AT&T",
+    "logo": "/images/app-logos/atandt.svg"
+  },
+  {
+    "name": "BNESIM"
+  },
+  {
+    "name": "broadbandnow.com"
+  },
+  {
+    "name": "doctorSIM Mobile Topups"
+  },
+  {
+    "name": "eSIM Copilot"
+  },
+  {
+    "name": "IbiPoint — prepaid data eSIMs"
+  },
+  {
+    "name": "Simbye"
+  },
+  {
+    "name": "Texas Electricity Plans"
+  },
+  {
+    "name": "TIM Brasil"
+  },
+  {
+    "name": "Updater Internet Store"
+  },
+  {
+    "name": "Alton Towers Tickets"
+  },
+  {
+    "name": "Anvaya"
+  },
+  {
+    "name": "Denon & Doyle Event Planner"
+  },
+  {
+    "name": "Eventbrite"
+  },
+  {
+    "name": "Fever Event Discovery"
+  },
+  {
+    "name": "FinOpps"
+  },
+  {
+    "name": "Gametime - Last Minute Tickets"
+  },
+  {
+    "name": "Inviton"
+  },
+  {
+    "name": "JamBase"
+  },
+  {
+    "name": "Lalso RSVP — Invites"
+  },
+  {
+    "name": "Meetup",
+    "logo": "/images/app-logos/meetup.svg"
+  },
+  {
+    "name": "Paloma"
+  },
+  {
+    "name": "Seat Unique"
+  },
+  {
+    "name": "SeatGeek",
+    "logo": "/images/app-logos/seatgeek.svg"
+  },
+  {
+    "name": "Seatpin"
+  },
+  {
+    "name": "StubHub",
+    "logo": "/images/app-logos/stubhub.svg"
+  },
+  {
+    "name": "tickadoo"
+  },
+  {
+    "name": "Ticketmaster",
+    "logo": "/images/app-logos/ticketmaster.svg"
+  },
+  {
+    "name": "Tixel"
+  },
+  {
+    "name": "Tyra"
+  },
+  {
+    "name": "Vivid Seats"
+  },
+  {
+    "name": "Zentix"
+  },
+  {
+    "name": "12Go"
+  },
+  {
+    "name": "A-Z London Transport"
+  },
+  {
+    "name": "Abandoned World App"
+  },
+  {
+    "name": "AbhiBus"
+  },
+  {
+    "name": "ADAC Mietwagen"
+  },
+  {
+    "name": "Adin Flights"
+  },
+  {
+    "name": "Airport Pickups London"
+  },
+  {
+    "name": "Akasa Air",
+    "logo": "/images/app-logos/akasaair.svg"
+  },
+  {
+    "name": "ALL Accor"
+  },
+  {
+    "name": "Almosafer.com"
+  },
+  {
+    "name": "Alpy.com"
+  },
+  {
+    "name": "Amapas Vacation Rental"
+  },
+  {
+    "name": "Atlys"
+  },
+  {
+    "name": "Barcel6 Hotel Group"
+  },
+  {
+    "name": "BE-A"
+  },
+  {
+    "name": "Bed-and-Breakfast.it"
+  },
+  {
+    "name": "Bellhopt Concierge"
+  },
+  {
+    "name": "Book Direct"
+  },
+  {
+    "name": "Booking.com",
+    "logo": "/images/app-logos/bookingdotcom.svg"
+  },
+  {
+    "name": "Busbud"
+  },
+  {
+    "name": "Buson"
+  },
+  {
+    "name": "Bytetravel"
+  },
+  {
+    "name": "Campiri"
+  },
+  {
+    "name": "ChecklistlQ"
+  },
+  {
+    "name": "Cleartrip"
+  },
+  {
+    "name": "Cortenoi"
+  },
+  {
+    "name": "Cruise Critic"
+  },
+  {
+    "name": "Cruisebound"
+  },
+  {
+    "name": "Direct Book Al"
+  },
+  {
+    "name": "Direct Ferries"
+  },
+  {
+    "name": "Direct Host"
+  },
+  {
+    "name": "DirectBooker"
+  },
+  {
+    "name": "DiscoverCars.com"
+  },
+  {
+    "name": "Drury Hotels"
+  },
+  {
+    "name": "EaseMyTrip"
+  },
+  {
+    "name": "EconomyBookings"
+  },
+  {
+    "name": "eDreams"
+  },
+  {
+    "name": "EF Ultimate Break"
+  },
+  {
+    "name": "Eurostar"
+  },
+  {
+    "name": "Eurostars Hotel Company"
+  },
+  {
+    "name": "EVT Hotels & Resorts"
+  },
+  {
+    "name": "Expedia",
+    "logo": "/images/app-logos/expedia.svg"
+  },
+  {
+    "name": "Extra Holidays"
+  },
+  {
+    "name": "FareFirst"
+  },
+  {
+    "name": "FareHarbor",
+    "logo": "/images/app-logos/fareharbor.svg"
+  },
+  {
+    "name": "Fattal"
+  },
+  {
+    "name": "Ferryhopper"
+  },
+  {
+    "name": "Flight Network"
+  },
+  {
+    "name": "Flightpoint"
+  },
+  {
+    "name": "FlixBus"
+  },
+  {
+    "name": "Flygresor.se"
+  },
+  {
+    "name": "ForeFlight Mobile"
+  },
+  {
+    "name": "GetYourGuide"
+  },
+  {
+    "name": "GoVola"
+  },
+  {
+    "name": "HappyFares"
+  },
+  {
+    "name": "Headout"
+  },
+  {
+    "name": "Hermitage Hotel Prague"
+  },
+  {
+    "name": "Hilton",
+    "logo": "/images/app-logos/hilton.svg"
+  },
+  {
+    "name": "HomeToGo"
+  },
+  {
+    "name": "Hotel Emperador Madrid"
+  },
+  {
+    "name": "Hotel Moderno"
+  },
+  {
+    "name": "HOTEL ROMA MCP"
+  },
+  {
+    "name": "Hotelzify - Book Direct"
+  },
+  {
+    "name": "Hyatt"
+  },
+  {
+    "name": "Iberia",
+    "logo": "/images/app-logos/iberia.svg"
+  },
+  {
+    "name": "IHG Hotels & Resorts"
+  },
+  {
+    "name": "Is It Safe To Travel?"
+  },
+  {
+    "name": "isango!"
+  },
+  {
+    "name": "Israir"
+  },
+  {
+    "name": "ixigo"
+  },
+  {
+    "name": "Jettly"
+  },
+  {
+    "name": "Jinko"
+  },
+  {
+    "name": "Kindred"
+  },
+  {
+    "name": "Klook",
+    "logo": "/images/app-logos/klook.svg"
+  },
+  {
+    "name": "Lambus"
+  },
+  {
+    "name": "lastminute.com"
+  },
+  {
+    "name": "Layla"
+  },
+  {
+    "name": "LDN Travel"
+  },
+  {
+    "name": "Lume"
+  },
+  {
+    "name": "MakeMyTrip"
+  },
+  {
+    "name": "McDreams Hotels"
+  },
+  {
+    "name": "MeranO"
+  },
+  {
+    "name": "MilanMetroStatus.it"
+  },
+  {
+    "name": "Milepoint"
+  },
+  {
+    "name": "Mondial tourisme"
+  },
+  {
+    "name": "MoodTrip.Ai"
+  },
+  {
+    "name": "Motel 6"
+  },
+  {
+    "name": "Mozio"
+  },
+  {
+    "name": "Nowistay"
+  },
+  {
+    "name": "Ognissanti Hotels"
+  },
+  {
+    "name": "Omio"
+  },
+  {
+    "name": "Otto Travel"
+  },
+  {
+    "name": "Ouigo France"
+  },
+  {
+    "name": "OutReserve"
+  },
+  {
+    "name": "Priceline"
+  },
+  {
+    "name": "Radisson Hotels"
+  },
+  {
+    "name": "Rail Monsters - Train Tickets"
+  },
+  {
+    "name": "Reagent Travel"
+  },
+  {
+    "name": "Recorrido"
+  },
+  {
+    "name": "redBus"
+  },
+  {
+    "name": "Rio Las Vegas"
+  },
+  {
+    "name": "Rome2Rio"
+  },
+  {
+    "name": "Ryanair",
+    "logo": "/images/app-logos/ryanair.svg"
+  },
+  {
+    "name": "Seaclub Alcudia"
+  },
+  {
+    "name": "Shilo Inns Suites Hotels"
+  },
+  {
+    "name": "Sigtrip"
+  },
+  {
+    "name": "Simcardo Connectivity Planner"
+  },
+  {
+    "name": "Simsurf"
+  },
+  {
+    "name": "Skyscanner"
+  },
+  {
+    "name": "Sobo Beaches"
+  },
+  {
+    "name": "The Grand Hotel Collection"
+  },
+  {
+    "name": "The Houstonian"
+  },
+  {
+    "name": "TheHotelsNetwork"
+  },
+  {
+    "name": "tiket.com"
+  },
+  {
+    "name": "Total Parks"
+  },
+  {
+    "name": "Tourlane"
+  },
+  {
+    "name": "TourRadar"
+  },
+  {
+    "name": "ToursByLocals"
+  },
+  {
+    "name": "Trainline"
+  },
+  {
+    "name": "TrainPal"
+  },
+  {
+    "name": "Travel 101: Trip Itineraries"
+  },
+  {
+    "name": "Travel Advisory"
+  },
+  {
+    "name": "Travelenie"
+  },
+  {
+    "name": "TravExp"
+  },
+  {
+    "name": "Travomint"
+  },
+  {
+    "name": "Trip.com",
+    "logo": "/images/app-logos/tripdotcom.svg"
+  },
+  {
+    "name": "Tripadvisor",
+    "logo": "/images/app-logos/tripadvisor.svg"
+  },
+  {
+    "name": "Tripbtoz"
+  },
+  {
+    "name": "tripdeal"
+  },
+  {
+    "name": "Tripuck"
+  },
+  {
+    "name": "trivago",
+    "logo": "/images/app-logos/trivago.svg"
+  },
+  {
+    "name": "TUI",
+    "logo": "/images/app-logos/tui.svg"
+  },
+  {
+    "name": "Turkish Airlines",
+    "logo": "/images/app-logos/turkishairlines.svg"
+  },
+  {
+    "name": "Uber",
+    "logo": "/images/app-logos/uber.svg"
+  },
+  {
+    "name": "Valpas Hotels"
+  },
+  {
+    "name": "VELER"
+  },
+  {
+    "name": "Viator"
+  },
+  {
+    "name": "Vio.com"
+  },
+  {
+    "name": "Virgin Atlantic",
+    "logo": "/images/app-logos/virginatlantic.svg"
+  },
+  {
+    "name": "Wanderu"
+  },
+  {
+    "name": "Wanderz"
+  },
+  {
+    "name": "WAUG"
+  },
+  {
+    "name": "Wego"
+  },
+  {
+    "name": "WeRoad"
+  },
+  {
+    "name": "World Airfares"
+  },
+  {
+    "name": "Worldschedule"
+  },
+  {
+    "name": "Wyndham Hotels & Resorts"
+  },
+  {
+    "name": "Yango"
+  },
+  {
+    "name": "Yatra"
+  },
+  {
+    "name": "0-100 WiFi Internet Speed Test"
+  },
+  {
+    "name": "2+2 Calculator"
+  },
+  {
+    "name": "3-2-1 Go Stopwatch"
+  },
+  {
+    "name": "A-Z Links"
+  },
+  {
+    "name": "agentView"
+  },
+  {
+    "name": "Alpco"
+  },
+  {
+    "name": "Alpic"
+  },
+  {
+    "name": "Any Exchange Rate"
+  },
+  {
+    "name": "AnyBarcodeScanner"
+  },
+  {
+    "name": "AnyQR"
+  },
+  {
+    "name": "AnyWhereMap - Navigate+Locate"
+  },
+  {
+    "name": "Apilio"
+  },
+  {
+    "name": "Charge Atlas"
+  },
+  {
+    "name": "ChatData Sync"
+  },
+  {
+    "name": "Content Brief Extractor"
+  },
+  {
+    "name": "Crbonfree"
+  },
+  {
+    "name": "Date Range Validator"
+  },
+  {
+    "name": "decisionpoint.io"
+  },
+  {
+    "name": "Delivery Address Extractor"
+  },
+  {
+    "name": "Dockflow"
+  },
+  {
+    "name": "Facile.it Energia"
+  },
+  {
+    "name": "Faida Load Check"
+  },
+  {
+    "name": "GoDaddy",
+    "logo": "/images/app-logos/godaddy.svg"
+  },
+  {
+    "name": "GolLinks"
+  },
+  {
+    "name": "Home Connect"
+  },
+  {
+    "name": "Homey"
+  },
+  {
+    "name": "Interview Feedback Extractor"
+  },
+  {
+    "name": "Invoice Field Extractor"
+  },
+  {
+    "name": "Key-Value Pair Extractor"
+  },
+  {
+    "name": "Ladder Pick"
+  },
+  {
+    "name": "Maersk"
+  },
+  {
+    "name": "Meu Rastreio"
+  },
+  {
+    "name": "MSDS Chain"
+  },
+  {
+    "name": "Namecheap",
+    "logo": "/images/app-logos/namecheap.svg"
+  },
+  {
+    "name": "Network Solutions"
+  },
+  {
+    "name": "Perseuss"
+  },
+  {
+    "name": "Post Metadata Extractor"
+  },
+  {
+    "name": "Purchase Order Field Extractor"
+  },
+  {
+    "name": "QRCM"
+  },
+  {
+    "name": "Real Random"
+  },
+  {
+    "name": "Refund Request Extractor"
+  },
+  {
+    "name": "Required Fields Validator"
+  },
+  {
+    "name": "Requirements Extractor"
+  },
+  {
+    "name": "Return Reason Normalizer"
+  },
+  {
+    "name": "Shipal"
+  },
+  {
+    "name": "Shipping Delay Extractor"
+  },
+  {
+    "name": "Simple SoapCalc"
+  },
+  {
+    "name": "Simple World Clock"
+  },
+  {
+    "name": "Softonic"
+  },
+  {
+    "name": "Spaceship",
+    "logo": "/images/app-logos/spaceship.svg"
+  },
+  {
+    "name": "TimerTime"
+  },
+  {
+    "name": "TracX Logis"
+  },
+  {
+    "name": "Visualping"
+  },
+  {
+    "name": "Website Launches"
+  },
+  {
+    "name": "Arcade"
+  },
+  {
+    "name": "Bitmovin"
+  },
+  {
+    "name": "Descript"
+  },
+  {
+    "name": "Explain"
+  },
+  {
+    "name": "Glinded for Birthday Videos"
+  },
+  {
+    "name": "HeyGen"
+  },
+  {
+    "name": "invideo"
+  },
+  {
+    "name": "Jam"
+  },
+  {
+    "name": "Martini"
+  },
+  {
+    "name": "Runway"
+  },
+  {
+    "name": "TalkGen"
+  },
+  {
+    "name": "Tolstoy Library"
+  },
+  {
+    "name": "VEED",
+    "logo": "/images/app-logos/veed.svg"
+  },
+  {
+    "name": "VideoZero"
+  },
+  {
+    "name": "Visla Video Maker"
+  },
+  {
+    "name": "Wistia",
+    "logo": "/images/app-logos/wistia.svg"
+  },
+  {
+    "name": "Al Voice Generator"
+  },
+  {
+    "name": "Pathors"
+  },
+  {
+    "name": "Retell Al"
+  },
+  {
+    "name": "Speechify"
+  },
+  {
+    "name": "Transkriptor"
+  },
+  {
+    "name": "AccuWeather®",
+    "logo": "/images/app-logos/accuweather.svg"
+  },
+  {
+    "name": "DMAP Al"
+  },
+  {
+    "name": "Meteomatics Weather"
+  },
+  {
+    "name": "The Wildfire tracker"
+  },
+  {
+    "name": "Tomorrow.io Weather"
+  }
+]
