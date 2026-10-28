@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { BrandIcon } from "./brand-icons";
+import { Button } from "./ui/button";
 import { BackgroundVideo } from "./background-video";
 import { IMAGES, profile, socials } from "@/lib/site-data";
 
@@ -11,6 +12,7 @@ const nav = [
   { to: "/skills", label: "What I Do" },
   { to: "/hacking", label: "Hacking" },
   { to: "/projects", label: "Projects" },
+  { to: "/playground", label: "Playground" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -41,7 +43,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             </span>
           </Link>
 
-          <nav className="hidden items-center gap-7 md:flex">
+          <nav className="hidden items-center gap-4 lg:flex">
             {nav.map((item) => (
               <Link
                 key={item.to}
@@ -64,30 +66,32 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             </Link>
           </nav>
 
-          <button
+          <Button
+            variant="ghost"
             type="button"
             aria-label="Open menu"
             aria-expanded={open}
             onClick={() => setOpen(true)}
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:border-primary hover:text-primary md:hidden"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:border-primary hover:text-primary lg:hidden"
           >
             <Menu className="h-5 w-5" />
-          </button>
+          </Button>
         </div>
       </header>
 
       {open && (
-        <div className="fixed inset-0 z-[60] aura-hero animate-in fade-in duration-300 md:hidden">
+        <div role="dialog" aria-modal="true" aria-label="Navigation menu" className="fixed inset-0 z-[60] h-dvh overflow-y-auto overscroll-contain bg-background pb-8 animate-in fade-in duration-300 lg:hidden">
           <div className="flex h-16 items-center justify-between px-5">
             <span className="font-display text-2xl tracking-[0.08em]">{profile.brand}</span>
-            <button
+            <Button
+              variant="ghost"
               type="button"
               aria-label="Close menu"
               onClick={() => setOpen(false)}
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border"
             >
               <X className="h-5 w-5" />
-            </button>
+            </Button>
           </div>
           <nav className="flex flex-col gap-1 px-5 pt-6">
             {nav.map((item) => (
@@ -121,7 +125,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             src={IMAGES.logo}
             alt=""
             aria-hidden="true"
-            className="pointer-events-none absolute bottom-6 right-6 w-40 opacity-10 invert"
+            className="pointer-events-none ml-auto mr-6 mt-8 w-24 opacity-10 invert"
           />
         </div>
       )}
