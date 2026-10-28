@@ -121,7 +121,7 @@ function ServicesPage() {
                   </div>
                   <h3 className="mt-6 text-2xl leading-tight">{service.title}</h3>
                   <div className="mt-4 flex flex-wrap gap-2" aria-label={service.title + " technologies"}>
-                    {(serviceBrands[service.title] ?? []).map((brand) => {
+                    {(serviceBrands[service.title] ?? []).filter((brand) => brand?.icon?.hex && brand?.icon?.path).map((brand) => {
                       const n = parseInt(brand.icon.hex, 16);
                       const dark = (((n >> 16) & 255) * 0.299 + ((n >> 8) & 255) * 0.587 + (n & 255) * 0.114) < 60;
                       return (
