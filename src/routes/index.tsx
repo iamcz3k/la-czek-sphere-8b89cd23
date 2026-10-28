@@ -6,6 +6,7 @@ import { BrandIcon } from "@/components/brand-icons";
 import { IMAGES, hobbies, socials, wa } from "@/lib/site-data";
 import { HackBooking } from "@/components/hack-booking";
 import { TechStack } from "@/components/tech-stack";
+import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -103,7 +104,11 @@ function Index() {
       <section className="relative">
         <div className="aura-hero relative overflow-hidden">
           <div className="relative px-5 pt-12 md:px-10 md:pt-16">
-
+            <div className="flex justify-end">
+              <Button asChild variant="outline" className="rounded-full border-primary/40 bg-background/70 text-foreground">
+                <Link to="/playground">Playground <ArrowUpRight aria-hidden="true" /></Link>
+              </Button>
+            </div>
             <h1 className="editorial-title mt-4 text-[17vw] leading-[0.82] text-foreground md:text-[9vw]">
               <span className="block">Titus</span>
               <span className="block text-aura">LaCzek</span>

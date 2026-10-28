@@ -1,4 +1,7 @@
 ## Tasks
+- [x] Add a Playground button near the top of Home.
+- [x] Diagnose Cloudflare Playground 404; current page, Home navigation and direct refresh pass locally.
+- [ ] Redeploy current GitHub revision in Cloudflare Pages and verify live Playground; blocked by unavailable Cloudflare deployment access.
 - [x] Fix navigation menu scrolling and add Playground navigation.
 - [x] Extract the complete PDF app list (OCR; names may contain scan errors).
 - [x] Add searchable MCP directory with 17 documented endpoints, blue links and copy controls.
