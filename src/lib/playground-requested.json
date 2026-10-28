@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "name": "Lovable"
+  },
+  {
+    "id": 2,
+    "name": "Replit"
+  },
+  {
+    "id": 3,
+    "name": "Webflow"
+  },
+  {
+    "id": 4,
+    "name": "Figma"
+  },
+  {
+    "id": 5,
+    "name": "Canva"
+  },
+  {
+    "id": 6,
+    "name": "Framer"
+  },
+  {
+    "id": 7,
+    "name": "Wix"
+  },
+  {
+    "id": 8,
+    "name": "Squarespace"
+  },
+  {
+    "id": 9,
+    "name": "Hostinger"
+  },
+  {
+    "id": 10,
+    "name": "Builder.io"
+  },
+  {
+    "id": 11,
+    "name": "WordPress"
+  },
+  {
+    "id": 12,
+    "name": "Shopify"
+  },
+  {
+    "id": 13,
+    "name": "Bubble"
+  },
+  {
+    "id": 14,
+    "name": "Softr"
+  },
+  {
+    "id": 15,
+    "name": "Base44"
+  },
+  {
+    "id": 16,
+    "name": "Vercel"
+  },
+  {
+    "id": 17,
+    "name": "Netlify"
+  },
+  {
+    "id": 18,
+    "name": "Cloudflare"
+  },
+  {
+    "id": 19,
+    "name": "21st.dev"
+  },
+  {
+    "id": 20,
+    "name": "Excalidraw"
+  },
+  {
+    "id": 21,
+    "name": "Miro"
+  },
+  {
+    "id": 22,
+    "name": "Blender"
+  },
+  {
+    "id": 23,
+    "name": "Unity"
+  },
+  {
+    "id": 24,
+    "name": "Unreal Engine"
+  },
+  {
+    "id": 25,
+    "name": "Godot"
+  },
+  {
+    "id": 26,
+    "name": "Ableton Live"
+  },
+  {
+    "id": 27,
+    "name": "ElevenLabs"
+  },
+  {
+    "id": 28,
+    "name": "Cloudinary"
+  },
+  {
+    "id": 29,
+    "name": "PixelLab"
+  },
+  {
+    "id": 30,
+    "name": "ComfyUI"
+  },
+  {
+    "id": 31,
+    "name": "Webstudio"
+  },
+  {
+    "id": 32,
+    "name": "Contentful"
+  },
+  {
+    "id": 33,
+    "name": "Sanity"
+  },
+  {
+    "id": 34,
+    "name": "Strapi"
+  },
+  {
+    "id": 35,
+    "name": "Directus"
+  },
+  {
+    "id": 36,
+    "name": "Ghost"
+  },
+  {
+    "id": 37,
+    "name": "Buildertrend"
+  },
+  {
+    "id": 38,
+    "name": "Penpot"
+  },
+  {
+    "id": 39,
+    "name": "Plasmic"
+  },
+  {
+    "id": 40,
+    "name": "Gamma"
+  },
+  {
+    "id": 41,
+    "name": "GitHub"
+  },
+  {
+    "id": 42,
+    "name": "GitLab"
+  },
+  {
+    "id": 43,
+    "name": "Bitbucket"
+  },
+  {
+    "id": 44,
+    "name": "Linear"
+  },
+  {
+    "id": 45,
+    "name": "Jira"
+  },
+  {
+    "id": 46,
+    "name": "Confluence"
+  },
+  {
+    "id": 47,
+    "name": "Sentry"
+  },
+  {
+    "id": 48,
+    "name": "PostHog"
+  },
+  {
+    "id": 49,
+    "name": "Docker"
+  },
+  {
+    "id": 50,
+    "name": "Kubernetes"
+  },
+  {
+    "id": 51,
+    "name": "Terraform"
+  },
+  {
+    "id": 52,
+    "name": "Pulumi"
+  },
+  {
+    "id": 53,
+    "name": "Playwright"
+  },
+  {
+    "id": 54,
+    "name": "Puppeteer"
+  },
+  {
+    "id": 55,
+    "name": "Chrome DevTools"
+  },
+  {
+    "id": 56,
+    "name": "VS Code"
+  },
+  {
+    "id": 57,
+    "name": "JetBrains"
+  },
+  {
+    "id": 58,
+    "name": "Cursor"
+  },
+  {
+    "id": 59,
+    "name": "Windsurf"
+  },
+  {
+    "id": 60,
+    "name": "Sourcegraph"
+  },
+  {
+    "id": 61,
+    "name": "npm"
+  },
+  {
+    "id": 62,
+    "name": "PyPI"
+  },
+  {
+    "id": 63,
+    "name": "Context7"
+  },
+  {
+    "id": 64,
+    "name": "Semgrep"
+  },
+  {
+    "id": 65,
+    "name": "Git"
+  },
+  {
+    "id": 66,
+    "name": "GitHub Actions"
+  },
+  {
+    "id": 67,
+    "name": "AWS"
+  },
+  {
+    "id": 68,
+    "name": "Microsoft Azure"
+  },
+  {
+    "id": 69,
+    "name": "Google Cloud"
+  },
+  {
+    "id": 70,
+    "name": "DigitalOcean"
+  },
+  {
+    "id": 71,
+    "name": "Railway"
+  },
+  {
+    "id": 72,
+    "name": "Render"
+  },
+  {
+    "id": 73,
+    "name": "Fly.io"
+  },
+  {
+    "id": 74,
+    "name": "Supabase"
+  },
+  {
+    "id": 75,
+    "name": "Firebase"
+  },
+  {
+    "id": 76,
+    "name": "Neon"
+  },
+  {
+    "id": 77,
+    "name": "MongoDB"
+  },
+  {
+    "id": 78,
+    "name": "PostgreSQL"
+  },
+  {
+    "id": 79,
+    "name": "MySQL"
+  },
+  {
+    "id": 80,
+    "name": "Redis"
+  },
+  {
+    "id": 81,
+    "name": "Hugging Face"
+  },
+  {
+    "id": 82,
+    "name": "Replicate"
+  },
+  {
+    "id": 83,
+    "name": "Groq"
+  },
+  {
+    "id": 84,
+    "name": "OpenRouter"
+  },
+  {
+    "id": 85,
+    "name": "Perplexity"
+  },
+  {
+    "id": 86,
+    "name": "Exa"
+  },
+  {
+    "id": 87,
+    "name": "Tavily"
+  },
+  {
+    "id": 88,
+    "name": "Firecrawl"
+  },
+  {
+    "id": 89,
+    "name": "Brave Search"
+  },
+  {
+    "id": 90,
+    "name": "Apify"
+  },
+  {
+    "id": 91,
+    "name": "Browserbase"
+  },
+  {
+    "id": 92,
+    "name": "Hyperbrowser"
+  },
+  {
+    "id": 93,
+    "name": "E2B"
+  },
+  {
+    "id": 94,
+    "name": "LangChain"
+  },
+  {
+    "id": 95,
+    "name": "LangGraph"
+  },
+  {
+    "id": 96,
+    "name": "LangSmith"
+  },
+  {
+    "id": 97,
+    "name": "Langfuse"
+  },
+  {
+    "id": 98,
+    "name": "Weights & Biases"
+  },
+  {
+    "id": 99,
+    "name": "Ollama"
+  },
+  {
+    "id": 100,
+    "name": "LM Studio"
+  },
+  {
+    "id": 101,
+    "name": "Cohere"
+  },
+  {
+    "id": 102,
+    "name": "Together AI"
+  },
+  {
+    "id": 103,
+    "name": "Chroma"
+  },
+  {
+    "id": 104,
+    "name": "Qdrant"
+  },
+  {
+    "id": 105,
+    "name": "Pinecone"
+  },
+  {
+    "id": 106,
+    "name": "Weaviate"
+  },
+  {
+    "id": 107,
+    "name": "Milvus"
+  },
+  {
+    "id": 108,
+    "name": "Elasticsearch"
+  },
+  {
+    "id": 109,
+    "name": "ClickHouse"
+  },
+  {
+    "id": 110,
+    "name": "Snowflake"
+  },
+  {
+    "id": 111,
+    "name": "Notion"
+  },
+  {
+    "id": 112,
+    "name": "Airtable"
+  },
+  {
+    "id": 113,
+    "name": "Asana"
+  },
+  {
+    "id": 114,
+    "name": "Trello"
+  },
+  {
+    "id": 115,
+    "name": "ClickUp"
+  },
+  {
+    "id": 116,
+    "name": "Monday.com"
+  },
+  {
+    "id": 117,
+    "name": "Todoist"
+  },
+  {
+    "id": 118,
+    "name": "Obsidian"
+  },
+  {
+    "id": 119,
+    "name": "Evernote"
+  },
+  {
+    "id": 120,
+    "name": "Coda"
+  },
+  {
+    "id": 121,
+    "name": "Google Drive"
+  },
+  {
+    "id": 122,
+    "name": "Google Docs"
+  },
+  {
+    "id": 123,
+    "name": "Google Sheets"
+  },
+  {
+    "id": 124,
+    "name": "Google Calendar"
+  },
+  {
+    "id": 125,
+    "name": "Gmail"
+  },
+  {
+    "id": 126,
+    "name": "Microsoft Outlook"
+  },
+  {
+    "id": 127,
+    "name": "Microsoft OneDrive"
+  },
+  {
+    "id": 128,
+    "name": "Microsoft SharePoint"
+  },
+  {
+    "id": 129,
+    "name": "Microsoft Teams"
+  },
+  {
+    "id": 130,
+    "name": "Slack"
+  },
+  {
+    "id": 131,
+    "name": "Dropbox"
+  },
+  {
+    "id": 132,
+    "name": "Box"
+  },
+  {
+    "id": 133,
+    "name": "OneNote"
+  },
+  {
+    "id": 134,
+    "name": "Google Maps"
+  },
+  {
+    "id": 135,
+    "name": "Raycast"
+  },
+  {
+    "id": 136,
+    "name": "Filesystem"
+  },
+  {
+    "id": 137,
+    "name": "Memory"
+  },
+  {
+    "id": 138,
+    "name": "SQLite"
+  },
+  {
+    "id": 139,
+    "name": "DuckDB"
+  },
+  {
+    "id": 140,
+    "name": "BigQuery"
+  },
+  {
+    "id": 161,
+    "name": "Stripe"
+  },
+  {
+    "id": 162,
+    "name": "PayPal"
+  },
+  {
+    "id": 163,
+    "name": "Square"
+  },
+  {
+    "id": 164,
+    "name": "Coinbase"
+  },
+  {
+    "id": 165,
+    "name": "HubSpot"
+  },
+  {
+    "id": 166,
+    "name": "Salesforce"
+  },
+  {
+    "id": 167,
+    "name": "Pipedrive"
+  },
+  {
+    "id": 168,
+    "name": "Zoho CRM"
+  },
+  {
+    "id": 169,
+    "name": "Intercom"
+  },
+  {
+    "id": 170,
+    "name": "Zendesk"
+  },
+  {
+    "id": 171,
+    "name": "Freshdesk"
+  },
+  {
+    "id": 172,
+    "name": "Mailchimp"
+  },
+  {
+    "id": 173,
+    "name": "SendGrid"
+  },
+  {
+    "id": 174,
+    "name": "Brevo"
+  },
+  {
+    "id": 175,
+    "name": "QuickBooks"
+  },
+  {
+    "id": 176,
+    "name": "Xero"
+  },
+  {
+    "id": 177,
+    "name": "Plaid"
+  },
+  {
+    "id": 178,
+    "name": "Wise"
+  },
+  {
+    "id": 179,
+    "name": "Zapier"
+  },
+  {
+    "id": 180,
+    "name": "Make"
+  },
+  {
+    "id": 181,
+    "name": "n8n"
+  },
+  {
+    "id": 182,
+    "name": "IFTTT"
+  },
+  {
+    "id": 183,
+    "name": "Grafana"
+  },
+  {
+    "id": 184,
+    "name": "Datadog"
+  },
+  {
+    "id": 185,
+    "name": "New Relic"
+  },
+  {
+    "id": 186,
+    "name": "Prometheus"
+  },
+  {
+    "id": 187,
+    "name": "AWS Lambda"
+  },
+  {
+    "id": 188,
+    "name": "Amazon S3"
+  },
+  {
+    "id": 189,
+    "name": "Amazon Redshift"
+  },
+  {
+    "id": 190,
+    "name": "Google Cloud Storage"
+  },
+  {
+    "id": 191,
+    "name": "Google BigQuery"
+  },
+  {
+    "id": 192,
+    "name": "Cloudflare Workers"
+  },
+  {
+    "id": 193,
+    "name": "Cloudflare D1"
+  },
+  {
+    "id": 194,
+    "name": "Cloudflare R2"
+  },
+  {
+    "id": 195,
+    "name": "Cloudflare KV"
+  },
+  {
+    "id": 196,
+    "name": "Vercel AI SDK"
+  },
+  {
+    "id": 197,
+    "name": "Redis"
+  },
+  {
+    "id": 198,
+    "name": "Apache Airflow"
+  },
+  {
+    "id": 199,
+    "name": "Apache Kafka"
+  },
+  {
+    "id": 200,
+    "name": "Temporal"
+  }
+]

@@ -1,0 +1,1284 @@
+[
+  {
+    "id": 1,
+    "name": "Lovable",
+    "logo": "/images/app-logos/lovable-dev.png",
+    "docs": "https://docs.lovable.dev/integrations/lovable-mcp-server",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.lovable.dev"
+  },
+  {
+    "id": 2,
+    "name": "Replit",
+    "logo": "/images/app-logos/replit.svg",
+    "docs": "https://docs.replit.com/platforms/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 3,
+    "name": "Webflow",
+    "logo": "/images/app-logos/webflow.svg",
+    "docs": "https://help.webflow.com/hc/en-us/articles/52536616701971-Connect-your-AI-tools-to-the-Webflow-MCP-server",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.webflow.com/mcp"
+  },
+  {
+    "id": 4,
+    "name": "Figma",
+    "logo": "/images/app-logos/figma.svg",
+    "docs": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.figma.com/mcp"
+  },
+  {
+    "id": 5,
+    "name": "Canva",
+    "logo": "/images/app-logos/canva.svg",
+    "docs": "https://www.canva.dev/docs/mcp/verify-integration/",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.canva.com/mcp"
+  },
+  {
+    "id": 6,
+    "name": "Framer",
+    "logo": "/images/app-logos/framer.svg",
+    "docs": "https://www.framer.com/mcp/",
+    "kind": "setup"
+  },
+  {
+    "id": 7,
+    "name": "Wix",
+    "logo": "/images/app-logos/wix.svg",
+    "docs": "https://www.wix.com/studio/developers/mcp-server",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.wix.com/mcp"
+  },
+  {
+    "id": 8,
+    "name": "Squarespace",
+    "logo": "/images/app-logos/squarespace.svg",
+    "docs": "https://developers.squarespace.com/mcp/overview",
+    "kind": "setup"
+  },
+  {
+    "id": 9,
+    "name": "Hostinger",
+    "logo": "/images/app-logos/hostinger.svg",
+    "docs": "https://github.com/hostinger/api-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 10,
+    "name": "Builder.io",
+    "logo": "/images/app-logos/builder-io.png",
+    "docs": "https://www.builder.io/c/docs/mcp-builder-server",
+    "kind": "setup"
+  },
+  {
+    "id": 11,
+    "name": "WordPress",
+    "logo": "/images/app-logos/wordpress.svg",
+    "docs": "https://developer.wordpress.com/docs/mcp/",
+    "kind": "endpoint",
+    "endpoint": "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+  },
+  {
+    "id": 12,
+    "name": "Shopify",
+    "logo": "/images/app-logos/shopify.svg",
+    "docs": "https://shopify.dev/docs/apps/build/devmcp",
+    "kind": "setup"
+  },
+  {
+    "id": 13,
+    "name": "Bubble",
+    "logo": "/images/app-logos/bubble-io.png",
+    "docs": "https://manual.bubble.io/help-guides/ai/bubble-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 14,
+    "name": "Softr",
+    "logo": "/images/app-logos/softr-io.png",
+    "docs": "https://docs.softr.io/mcp/connect",
+    "kind": "setup"
+  },
+  {
+    "id": 15,
+    "name": "Base44",
+    "logo": "/images/app-logos/base44-com.png",
+    "docs": "https://docs.base44.com/developers/backend/overview/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 16,
+    "name": "Vercel",
+    "logo": "/images/app-logos/vercel.svg",
+    "docs": "https://vercel.com/docs/agent-resources/vercel-mcp",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.vercel.com"
+  },
+  {
+    "id": 17,
+    "name": "Netlify",
+    "logo": "/images/app-logos/netlify.svg",
+    "docs": "https://docs.netlify.com/build/build-with-ai/netlify-mcp-server",
+    "kind": "endpoint",
+    "endpoint": "https://netlify-mcp.netlify.app/mcp"
+  },
+  {
+    "id": 18,
+    "name": "Cloudflare",
+    "logo": "/images/app-logos/cloudflare.svg",
+    "docs": "https://github.com/cloudflare/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 19,
+    "name": "21st.dev",
+    "logo": "/images/app-logos/21st-dev.png",
+    "docs": "https://github.com/21st-dev/magic-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 20,
+    "name": "Excalidraw",
+    "logo": "/images/app-logos/excalidraw.svg",
+    "docs": "https://github.com/excalidraw/excalidraw-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 21,
+    "name": "Miro",
+    "logo": "/images/app-logos/miro.svg",
+    "docs": "https://claude.com/marketplace/connectors/miro",
+    "kind": "setup"
+  },
+  {
+    "id": 22,
+    "name": "Blender",
+    "logo": "/images/app-logos/blender.svg",
+    "docs": "https://github.com/ahujasid/blender-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 23,
+    "name": "Unity",
+    "logo": "/images/app-logos/unity.svg",
+    "docs": "https://github.com/CoderGamester/mcp-unity",
+    "kind": "community"
+  },
+  {
+    "id": 24,
+    "name": "Unreal Engine",
+    "logo": "/images/app-logos/unrealengine.svg",
+    "docs": "https://github.com/search?q=Unreal+Engine+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 25,
+    "name": "Godot",
+    "logo": "/images/app-logos/godotengine.svg",
+    "docs": "https://github.com/Coding-Solo/godot-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 26,
+    "name": "Ableton Live",
+    "logo": "/images/app-logos/ableton-com.png",
+    "docs": "https://github.com/search?q=Ableton+Live+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 27,
+    "name": "ElevenLabs",
+    "logo": "/images/app-logos/elevenlabs.svg",
+    "docs": "https://github.com/elevenlabs/elevenlabs-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 28,
+    "name": "Cloudinary",
+    "logo": "/images/app-logos/cloudinary.svg",
+    "docs": "https://github.com/cloudinary/mcp-servers",
+    "kind": "setup"
+  },
+  {
+    "id": 29,
+    "name": "PixelLab",
+    "logo": "/images/app-logos/pixellab-ai.png",
+    "docs": "https://github.com/search?q=PixelLab+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 30,
+    "name": "ComfyUI",
+    "logo": "/images/app-logos/comfy-org.png",
+    "docs": "https://github.com/search?q=ComfyUI+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 31,
+    "name": "Webstudio",
+    "logo": "/images/app-logos/webstudio-is.png",
+    "docs": "https://github.com/search?q=Webstudio+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 32,
+    "name": "Contentful",
+    "logo": "/images/app-logos/contentful.svg",
+    "docs": "https://github.com/ivo-toby/contentful-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 33,
+    "name": "Sanity",
+    "logo": "/images/app-logos/sanity.svg",
+    "docs": "https://www.sanity.io/docs/ai/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 34,
+    "name": "Strapi",
+    "logo": "/images/app-logos/strapi.svg",
+    "docs": "https://github.com/search?q=Strapi+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 35,
+    "name": "Directus",
+    "logo": "/images/app-logos/directus.svg",
+    "docs": "https://github.com/search?q=Directus+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 36,
+    "name": "Ghost",
+    "logo": "/images/app-logos/ghost.svg",
+    "docs": "https://github.com/autokeren/ghostfox",
+    "kind": "community"
+  },
+  {
+    "id": 37,
+    "name": "Buildertrend",
+    "logo": "/images/app-logos/buildertrend-com.png",
+    "docs": "https://github.com/search?q=Buildertrend+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 38,
+    "name": "Penpot",
+    "logo": "/images/app-logos/penpot.svg",
+    "docs": "https://github.com/search?q=Penpot+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 39,
+    "name": "Plasmic",
+    "logo": "/images/app-logos/plasmic-app.png",
+    "docs": "https://github.com/search?q=Plasmic+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 40,
+    "name": "Gamma",
+    "logo": "/images/app-logos/gamma-app.png",
+    "docs": "https://developers.gamma.app/",
+    "kind": "setup"
+  },
+  {
+    "id": 41,
+    "name": "GitHub",
+    "logo": "/images/app-logos/github.svg",
+    "docs": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md",
+    "kind": "endpoint",
+    "endpoint": "https://api.githubcopilot.com/mcp/"
+  },
+  {
+    "id": 42,
+    "name": "GitLab",
+    "logo": "/images/app-logos/gitlab.svg",
+    "docs": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+    "kind": "setup"
+  },
+  {
+    "id": 43,
+    "name": "Bitbucket",
+    "logo": "/images/app-logos/bitbucket.svg",
+    "docs": "https://github.com/daniloneto/bitbucket-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 44,
+    "name": "Linear",
+    "logo": "/images/app-logos/linear.svg",
+    "docs": "https://linear.app/docs/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 45,
+    "name": "Jira",
+    "logo": "/images/app-logos/jira.svg",
+    "docs": "https://www.atlassian.com/platform/rovo-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 46,
+    "name": "Confluence",
+    "logo": "/images/app-logos/confluence.svg",
+    "docs": "https://www.atlassian.com/platform/rovo-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 47,
+    "name": "Sentry",
+    "logo": "/images/app-logos/sentry.svg",
+    "docs": "https://mcp.sentry.dev/",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.sentry.dev/mcp"
+  },
+  {
+    "id": 48,
+    "name": "PostHog",
+    "logo": "/images/app-logos/posthog.svg",
+    "docs": "https://github.com/PostHog/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 49,
+    "name": "Docker",
+    "logo": "/images/app-logos/docker.svg",
+    "docs": "https://github.com/docker/hub-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 50,
+    "name": "Kubernetes",
+    "logo": "/images/app-logos/kubernetes.svg",
+    "docs": "https://github.com/dockndevai/mcp-kubernetes",
+    "kind": "community"
+  },
+  {
+    "id": 51,
+    "name": "Terraform",
+    "logo": "/images/app-logos/terraform.svg",
+    "docs": "https://github.com/hashicorp/terraform-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 52,
+    "name": "Pulumi",
+    "logo": "/images/app-logos/pulumi.svg",
+    "docs": "https://www.pulumi.com/docs/ai/mcp-server/",
+    "kind": "setup"
+  },
+  {
+    "id": 53,
+    "name": "Playwright",
+    "logo": "/images/app-logos/playwright.svg",
+    "docs": "https://github.com/microsoft/playwright-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 54,
+    "name": "Puppeteer",
+    "logo": "/images/app-logos/puppeteer.svg",
+    "docs": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
+    "kind": "community"
+  },
+  {
+    "id": 55,
+    "name": "Chrome DevTools",
+    "logo": "/images/app-logos/googlechrome.svg",
+    "docs": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 56,
+    "name": "VS Code",
+    "logo": "/images/app-logos/visualstudiocode.svg",
+    "docs": "https://code.visualstudio.com/docs/copilot/chat/mcp-servers",
+    "kind": "setup"
+  },
+  {
+    "id": 57,
+    "name": "JetBrains",
+    "logo": "/images/app-logos/jetbrains.svg",
+    "docs": "https://github.com/JetBrains/mcp-jetbrains",
+    "kind": "setup"
+  },
+  {
+    "id": 58,
+    "name": "Cursor",
+    "logo": "/images/app-logos/cursor.svg",
+    "docs": "https://docs.cursor.com/context/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 59,
+    "name": "Windsurf",
+    "logo": "/images/app-logos/windsurf.svg",
+    "docs": "https://docs.windsurf.com/windsurf/cascade/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 60,
+    "name": "Sourcegraph",
+    "logo": "/images/app-logos/sourcegraph-com.png",
+    "docs": "https://sourcegraph.com/docs/cody/clients/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 61,
+    "name": "npm",
+    "logo": "/images/app-logos/npm.svg",
+    "docs": "https://github.com/mikusnuz/npm-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 62,
+    "name": "PyPI",
+    "logo": "/images/app-logos/pypi.svg",
+    "docs": "https://github.com/search?q=PyPI+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 63,
+    "name": "Context7",
+    "logo": "/images/app-logos/upstash.svg",
+    "docs": "https://github.com/upstash/context7/blob/master/docs/resources/all-clients.mdx",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.context7.com/mcp"
+  },
+  {
+    "id": 64,
+    "name": "Semgrep",
+    "logo": "/images/app-logos/semgrep-dev.png",
+    "docs": "https://github.com/semgrep/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 65,
+    "name": "Git",
+    "logo": "/images/app-logos/git.svg",
+    "docs": "https://github.com/idosal/git-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 66,
+    "name": "GitHub Actions",
+    "logo": "/images/app-logos/githubactions.svg",
+    "docs": "https://github.com/ofershap/mcp-server-github-actions",
+    "kind": "community"
+  },
+  {
+    "id": 67,
+    "name": "AWS",
+    "logo": "/images/app-logos/amazonaws.svg",
+    "docs": "https://github.com/awslabs/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 68,
+    "name": "Microsoft Azure",
+    "logo": "/images/app-logos/microsoftazure.svg",
+    "docs": "https://github.com/Azure/azure-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 69,
+    "name": "Google Cloud",
+    "logo": "/images/app-logos/googlecloud.svg",
+    "docs": "https://docs.cloud.google.com/mcp/supported-products",
+    "kind": "setup"
+  },
+  {
+    "id": 70,
+    "name": "DigitalOcean",
+    "logo": "/images/app-logos/digitalocean.svg",
+    "docs": "https://github.com/digitalocean-labs/mcp-digitalocean",
+    "kind": "setup"
+  },
+  {
+    "id": 71,
+    "name": "Railway",
+    "logo": "/images/app-logos/railway.svg",
+    "docs": "https://docs.railway.com/ai/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 72,
+    "name": "Render",
+    "logo": "/images/app-logos/render.svg",
+    "docs": "https://render.com/docs/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 73,
+    "name": "Fly.io",
+    "logo": "/images/app-logos/flydotio.svg",
+    "docs": "https://github.com/aparajithn/agent-deploy-dashboard-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 74,
+    "name": "Supabase",
+    "logo": "/images/app-logos/supabase.svg",
+    "docs": "https://supabase.com/docs/guides/ai-tools/mcp",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.supabase.com/mcp"
+  },
+  {
+    "id": 75,
+    "name": "Firebase",
+    "logo": "/images/app-logos/firebase.svg",
+    "docs": "https://firebase.google.com/docs/ai-assistance/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 76,
+    "name": "Neon",
+    "logo": "/images/app-logos/neon.svg",
+    "docs": "https://github.com/neondatabase/mcp-server-neon",
+    "kind": "setup"
+  },
+  {
+    "id": 77,
+    "name": "MongoDB",
+    "logo": "/images/app-logos/mongodb.svg",
+    "docs": "https://github.com/mongodb-js/mongodb-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 78,
+    "name": "PostgreSQL",
+    "logo": "/images/app-logos/postgresql.svg",
+    "docs": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
+    "kind": "community"
+  },
+  {
+    "id": 79,
+    "name": "MySQL",
+    "logo": "/images/app-logos/mysql.svg",
+    "docs": "https://github.com/Zhwt/go-mcp-mysql",
+    "kind": "community"
+  },
+  {
+    "id": 80,
+    "name": "Redis",
+    "logo": "/images/app-logos/redis.svg",
+    "docs": "https://github.com/redis/mcp-redis",
+    "kind": "setup"
+  },
+  {
+    "id": 81,
+    "name": "Hugging Face",
+    "logo": "/images/app-logos/huggingface.svg",
+    "docs": "https://github.com/huggingface/hf-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 82,
+    "name": "Replicate",
+    "logo": "/images/app-logos/replicate.svg",
+    "docs": "https://github.com/awkoy/replicate-flux-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 83,
+    "name": "Groq",
+    "logo": "/images/app-logos/groq-com.png",
+    "docs": "https://github.com/search?q=Groq+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 84,
+    "name": "OpenRouter",
+    "logo": "/images/app-logos/openrouter.svg",
+    "docs": "https://openrouter.ai/docs/guides/overview/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 85,
+    "name": "Perplexity",
+    "logo": "/images/app-logos/perplexity.svg",
+    "docs": "https://github.com/perplexityai/modelcontextprotocol",
+    "kind": "setup"
+  },
+  {
+    "id": 86,
+    "name": "Exa",
+    "logo": "/images/app-logos/exa-ai.png",
+    "docs": "https://exa.ai/docs/get-started/exa-mcp",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.exa.ai/mcp"
+  },
+  {
+    "id": 87,
+    "name": "Tavily",
+    "logo": "/images/app-logos/tavily-com.png",
+    "docs": "https://docs.tavily.com/documentation/mcp",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.tavily.com/mcp/"
+  },
+  {
+    "id": 88,
+    "name": "Firecrawl",
+    "logo": "/images/app-logos/firecrawl-dev.png",
+    "docs": "https://github.com/firecrawl/firecrawl-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 89,
+    "name": "Brave Search",
+    "logo": "/images/app-logos/brave.svg",
+    "docs": "https://github.com/brave/brave-search-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 90,
+    "name": "Apify",
+    "logo": "/images/app-logos/apify-com.png",
+    "docs": "https://github.com/apify/apify-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 91,
+    "name": "Browserbase",
+    "logo": "/images/app-logos/browserbase-com.png",
+    "docs": "https://github.com/browserbase/mcp-server-browserbase",
+    "kind": "setup"
+  },
+  {
+    "id": 92,
+    "name": "Hyperbrowser",
+    "logo": "/images/app-logos/hyperbrowser-ai.png",
+    "docs": "https://github.com/hyperbrowserai/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 93,
+    "name": "E2B",
+    "logo": "/images/app-logos/e2b-dev.png",
+    "docs": "https://github.com/e2b-dev/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 94,
+    "name": "LangChain",
+    "logo": "/images/app-logos/langchain.svg",
+    "docs": "https://github.com/langchain-ai/langchain-mcp-adapters",
+    "kind": "setup"
+  },
+  {
+    "id": 95,
+    "name": "LangGraph",
+    "logo": "/images/app-logos/langgraph.svg",
+    "docs": "https://github.com/langchain-ai/langchain-mcp-adapters",
+    "kind": "setup"
+  },
+  {
+    "id": 96,
+    "name": "LangSmith",
+    "logo": "/images/app-logos/langchain.svg",
+    "docs": "https://docs.smith.langchain.com/observability/how_to_guides/monitoring/mcp_server",
+    "kind": "setup"
+  },
+  {
+    "id": 97,
+    "name": "Langfuse",
+    "logo": "/images/app-logos/langfuse-com.png",
+    "docs": "https://github.com/langfuse/mcp-server-langfuse",
+    "kind": "setup"
+  },
+  {
+    "id": 98,
+    "name": "Weights & Biases",
+    "logo": "/images/app-logos/weightsandbiases.svg",
+    "docs": "https://github.com/wandb/wandb-mcp-server",
+    "kind": "community"
+  },
+  {
+    "id": 99,
+    "name": "Ollama",
+    "logo": "/images/app-logos/ollama.svg",
+    "docs": "https://docs.ollama.com/integrations",
+    "kind": "setup"
+  },
+  {
+    "id": 100,
+    "name": "LM Studio",
+    "logo": "/images/app-logos/lmstudio.svg",
+    "docs": "https://lmstudio.ai/docs/app/plugins/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 101,
+    "name": "Cohere",
+    "logo": "/images/app-logos/cohere-com.png",
+    "docs": "https://github.com/search?q=Cohere+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 102,
+    "name": "Together AI",
+    "logo": "/images/app-logos/together-ai.png",
+    "docs": "https://github.com/search?q=Together+AI+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 103,
+    "name": "Chroma",
+    "logo": "/images/app-logos/trychroma-com.png",
+    "docs": "https://github.com/chroma-core/chroma-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 104,
+    "name": "Qdrant",
+    "logo": "/images/app-logos/qdrant.svg",
+    "docs": "https://github.com/qdrant/mcp-server-qdrant",
+    "kind": "setup"
+  },
+  {
+    "id": 105,
+    "name": "Pinecone",
+    "logo": "/images/app-logos/pinecone-io.png",
+    "docs": "https://github.com/pinecone-io/assistant-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 106,
+    "name": "Weaviate",
+    "logo": "/images/app-logos/weaviate-io.png",
+    "docs": "https://github.com/weaviate/mcp-server-weaviate",
+    "kind": "community"
+  },
+  {
+    "id": 107,
+    "name": "Milvus",
+    "logo": "/images/app-logos/milvus.svg",
+    "docs": "https://github.com/zilliztech/mcp-server-milvus",
+    "kind": "setup"
+  },
+  {
+    "id": 108,
+    "name": "Elasticsearch",
+    "logo": "/images/app-logos/elasticsearch.svg",
+    "docs": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 109,
+    "name": "ClickHouse",
+    "logo": "/images/app-logos/clickhouse.svg",
+    "docs": "https://github.com/ClickHouse/mcp-clickhouse",
+    "kind": "setup"
+  },
+  {
+    "id": 110,
+    "name": "Snowflake",
+    "logo": "/images/app-logos/snowflake.svg",
+    "docs": "https://github.com/Snowflake-Labs/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 111,
+    "name": "Notion",
+    "logo": "/images/app-logos/notion.svg",
+    "docs": "https://developers.notion.com/guides/mcp/build-mcp-client",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.notion.com/mcp"
+  },
+  {
+    "id": 112,
+    "name": "Airtable",
+    "logo": "/images/app-logos/airtable.svg",
+    "docs": "https://airtable.com/developers/agents/mcp/other",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.airtable.com/mcp"
+  },
+  {
+    "id": 113,
+    "name": "Asana",
+    "logo": "/images/app-logos/asana.svg",
+    "docs": "https://developers.asana.com/docs/using-asanas-mcp-server",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.asana.com/v2/mcp"
+  },
+  {
+    "id": 114,
+    "name": "Trello",
+    "logo": "/images/app-logos/trello.svg",
+    "docs": "https://github.com/atlassian/trello-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 115,
+    "name": "ClickUp",
+    "logo": "/images/app-logos/clickup.svg",
+    "docs": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+    "kind": "setup"
+  },
+  {
+    "id": 116,
+    "name": "Monday.com",
+    "logo": "/images/app-logos/monday-com.png",
+    "docs": "https://developer.monday.com/apps/docs/mondaycom-mcp-integration",
+    "kind": "setup"
+  },
+  {
+    "id": 117,
+    "name": "Todoist",
+    "logo": "/images/app-logos/todoist.svg",
+    "docs": "https://github.com/Doist/todoist-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 118,
+    "name": "Obsidian",
+    "logo": "/images/app-logos/obsidian.svg",
+    "docs": "https://github.com/bitbonsai/mcp-obsidian",
+    "kind": "community"
+  },
+  {
+    "id": 119,
+    "name": "Evernote",
+    "logo": "/images/app-logos/evernote.svg",
+    "docs": "https://dev.evernote.com/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 120,
+    "name": "Coda",
+    "logo": "/images/app-logos/coda.svg",
+    "docs": "https://github.com/orellazri/coda-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 121,
+    "name": "Google Drive",
+    "logo": "/images/app-logos/googledrive.svg",
+    "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+    "kind": "setup"
+  },
+  {
+    "id": 122,
+    "name": "Google Docs",
+    "logo": "/images/app-logos/googledocs.svg",
+    "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+    "kind": "setup"
+  },
+  {
+    "id": 123,
+    "name": "Google Sheets",
+    "logo": "/images/app-logos/googlesheets.svg",
+    "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+    "kind": "setup"
+  },
+  {
+    "id": 124,
+    "name": "Google Calendar",
+    "logo": "/images/app-logos/googlecalendar.svg",
+    "docs": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+    "kind": "setup"
+  },
+  {
+    "id": 125,
+    "name": "Gmail",
+    "logo": "/images/app-logos/gmail.svg",
+    "docs": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 126,
+    "name": "Microsoft Outlook",
+    "logo": "/images/app-logos/microsoftoutlook.svg",
+    "docs": "https://github.com/microsoft/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 127,
+    "name": "Microsoft OneDrive",
+    "logo": "/images/app-logos/microsoftonedrive.svg",
+    "docs": "https://github.com/microsoft/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 128,
+    "name": "Microsoft SharePoint",
+    "logo": "/images/app-logos/microsoftsharepoint.svg",
+    "docs": "https://github.com/microsoft/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 129,
+    "name": "Microsoft Teams",
+    "logo": "/images/app-logos/microsoftteams.svg",
+    "docs": "https://github.com/microsoft/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 130,
+    "name": "Slack",
+    "logo": "/images/app-logos/slack.svg",
+    "docs": "https://docs.slack.dev/ai/slack-mcp-server/developing/",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.slack.com/mcp"
+  },
+  {
+    "id": 131,
+    "name": "Dropbox",
+    "logo": "/images/app-logos/dropbox.svg",
+    "docs": "https://help.dropbox.com/integrations/connect-dropbox-to-claude",
+    "kind": "setup"
+  },
+  {
+    "id": 132,
+    "name": "Box",
+    "logo": "/images/app-logos/box.svg",
+    "docs": "https://github.com/box-community/mcp-server-box",
+    "kind": "setup"
+  },
+  {
+    "id": 133,
+    "name": "OneNote",
+    "logo": "/images/app-logos/microsoftonenote.svg",
+    "docs": "https://github.com/microsoft/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 134,
+    "name": "Google Maps",
+    "logo": "/images/app-logos/googlemaps.svg",
+    "docs": "https://github.com/HasData/google-maps-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 135,
+    "name": "Raycast",
+    "logo": "/images/app-logos/raycast.svg",
+    "docs": "https://github.com/search?q=Raycast+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 136,
+    "name": "Filesystem",
+    "logo": "/images/app-logos/modelcontextprotocol.svg",
+    "docs": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "kind": "community"
+  },
+  {
+    "id": 137,
+    "name": "Memory",
+    "logo": "/images/app-logos/modelcontextprotocol.svg",
+    "docs": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "kind": "community"
+  },
+  {
+    "id": 138,
+    "name": "SQLite",
+    "logo": "/images/app-logos/sqlite.svg",
+    "docs": "https://github.com/jparkerweb/mcp-sqlite",
+    "kind": "community"
+  },
+  {
+    "id": 139,
+    "name": "DuckDB",
+    "logo": "/images/app-logos/duckdb.svg",
+    "docs": "https://github.com/motherduckdb/mcp-server-motherduck",
+    "kind": "setup"
+  },
+  {
+    "id": 140,
+    "name": "BigQuery",
+    "logo": "/images/app-logos/googlebigquery.svg",
+    "docs": "https://github.com/GoogleCloudPlatform/bigquery-remote-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 161,
+    "name": "Stripe",
+    "logo": "/images/app-logos/stripe.svg",
+    "docs": "https://docs.stripe.com/mcp",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.stripe.com"
+  },
+  {
+    "id": 162,
+    "name": "PayPal",
+    "logo": "/images/app-logos/paypal.svg",
+    "docs": "https://developer.paypal.com/ai-tools/mcp-server",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.paypal.com/http"
+  },
+  {
+    "id": 163,
+    "name": "Square",
+    "logo": "/images/app-logos/square.svg",
+    "docs": "https://github.com/square/square-mcp-server",
+    "kind": "community"
+  },
+  {
+    "id": 164,
+    "name": "Coinbase",
+    "logo": "/images/app-logos/coinbase.svg",
+    "docs": "https://github.com/search?q=Coinbase+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 165,
+    "name": "HubSpot",
+    "logo": "/images/app-logos/hubspot.svg",
+    "docs": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.hubspot.com"
+  },
+  {
+    "id": 166,
+    "name": "Salesforce",
+    "logo": "/images/app-logos/salesforce.svg",
+    "docs": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/headless-360-mcp.html",
+    "kind": "setup"
+  },
+  {
+    "id": 167,
+    "name": "Pipedrive",
+    "logo": "/images/app-logos/pipedrive-com.png",
+    "docs": "https://github.com/ckalima/pipedrive-mcp-server",
+    "kind": "community"
+  },
+  {
+    "id": 168,
+    "name": "Zoho CRM",
+    "logo": "/images/app-logos/zoho.svg",
+    "docs": "https://github.com/search?q=Zoho+CRM+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 169,
+    "name": "Intercom",
+    "logo": "/images/app-logos/intercom.svg",
+    "docs": "https://developers.intercom.com/docs/guides/mcp",
+    "kind": "endpoint",
+    "endpoint": "https://mcp.intercom.com/mcp"
+  },
+  {
+    "id": 170,
+    "name": "Zendesk",
+    "logo": "/images/app-logos/zendesk.svg",
+    "docs": "https://github.com/michaelrice/zendesk-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 171,
+    "name": "Freshdesk",
+    "logo": "/images/app-logos/freshdesk-com.png",
+    "docs": "https://github.com/omnom62/freshdesk-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 172,
+    "name": "Mailchimp",
+    "logo": "/images/app-logos/mailchimp.svg",
+    "docs": "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp/",
+    "kind": "setup"
+  },
+  {
+    "id": 173,
+    "name": "SendGrid",
+    "logo": "/images/app-logos/sendgrid-com.png",
+    "docs": "https://github.com/Choppaaahh/sendgrid-mcp-secure",
+    "kind": "community"
+  },
+  {
+    "id": 174,
+    "name": "Brevo",
+    "logo": "/images/app-logos/brevo.svg",
+    "docs": "https://help.brevo.com/hc/en-us/articles/35030032898194-Brevo-connector-for-Claude-Use-your-Brevo-data-and-campaigns-in-Claude",
+    "kind": "setup"
+  },
+  {
+    "id": 175,
+    "name": "QuickBooks",
+    "logo": "/images/app-logos/quickbooks.svg",
+    "docs": "https://github.com/intuit/quickbooks-online-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 176,
+    "name": "Xero",
+    "logo": "/images/app-logos/xero.svg",
+    "docs": "https://github.com/XeroAPI/xero-mcp-server",
+    "kind": "setup"
+  },
+  {
+    "id": 177,
+    "name": "Plaid",
+    "logo": "/images/app-logos/plaid-com.png",
+    "docs": "https://plaid.com/docs/resources/mcp/",
+    "kind": "setup"
+  },
+  {
+    "id": 178,
+    "name": "Wise",
+    "logo": "/images/app-logos/wise.svg",
+    "docs": "https://github.com/search?q=Wise+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 179,
+    "name": "Zapier",
+    "logo": "/images/app-logos/zapier.svg",
+    "docs": "https://docs.zapier.com/mcp/home",
+    "kind": "setup"
+  },
+  {
+    "id": 180,
+    "name": "Make",
+    "logo": "/images/app-logos/make.svg",
+    "docs": "https://github.com/integromat/make-mcp-server",
+    "kind": "community"
+  },
+  {
+    "id": 181,
+    "name": "n8n",
+    "logo": "/images/app-logos/n8n.svg",
+    "docs": "https://github.com/AutomateLab-tech/n8n-mcp",
+    "kind": "community"
+  },
+  {
+    "id": 182,
+    "name": "IFTTT",
+    "logo": "/images/app-logos/ifttt.svg",
+    "docs": "https://help.ifttt.com/hc/en-us/articles/47690989390619-Using-IFTTT-with-AI-Assistants",
+    "kind": "setup"
+  },
+  {
+    "id": 183,
+    "name": "Grafana",
+    "logo": "/images/app-logos/grafana.svg",
+    "docs": "https://github.com/grafana/mcp-grafana",
+    "kind": "setup"
+  },
+  {
+    "id": 184,
+    "name": "Datadog",
+    "logo": "/images/app-logos/datadog.svg",
+    "docs": "https://docs.datadoghq.com/mcp_server/",
+    "kind": "setup"
+  },
+  {
+    "id": 185,
+    "name": "New Relic",
+    "logo": "/images/app-logos/newrelic.svg",
+    "docs": "https://docs.newrelic.com/docs/agentic-ai/mcp/overview/",
+    "kind": "setup"
+  },
+  {
+    "id": 186,
+    "name": "Prometheus",
+    "logo": "/images/app-logos/prometheus.svg",
+    "docs": "https://github.com/pab1it0/prometheus-mcp-server",
+    "kind": "community"
+  },
+  {
+    "id": 187,
+    "name": "AWS Lambda",
+    "logo": "/images/app-logos/awslambda.svg",
+    "docs": "https://github.com/awslabs/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 188,
+    "name": "Amazon S3",
+    "logo": "/images/app-logos/amazons3.svg",
+    "docs": "https://github.com/awslabs/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 189,
+    "name": "Amazon Redshift",
+    "logo": "/images/app-logos/amazonredshift.svg",
+    "docs": "https://github.com/awslabs/mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 190,
+    "name": "Google Cloud Storage",
+    "logo": "/images/app-logos/googlecloud.svg",
+    "docs": "https://docs.cloud.google.com/mcp/supported-products",
+    "kind": "setup"
+  },
+  {
+    "id": 191,
+    "name": "Google BigQuery",
+    "logo": "/images/app-logos/googlebigquery.svg",
+    "docs": "https://github.com/GoogleCloudPlatform/bigquery-remote-mcp",
+    "kind": "setup"
+  },
+  {
+    "id": 192,
+    "name": "Cloudflare Workers",
+    "logo": "/images/app-logos/cloudflareworkers.svg",
+    "docs": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "kind": "setup"
+  },
+  {
+    "id": 193,
+    "name": "Cloudflare D1",
+    "logo": "/images/app-logos/cloudflare.svg",
+    "docs": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "kind": "setup"
+  },
+  {
+    "id": 194,
+    "name": "Cloudflare R2",
+    "logo": "/images/app-logos/cloudflare.svg",
+    "docs": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "kind": "setup"
+  },
+  {
+    "id": 195,
+    "name": "Cloudflare KV",
+    "logo": "/images/app-logos/cloudflare.svg",
+    "docs": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "kind": "setup"
+  },
+  {
+    "id": 196,
+    "name": "Vercel AI SDK",
+    "logo": "/images/app-logos/vercel.svg",
+    "docs": "https://ai-sdk.dev/docs/ai-sdk-core/mcp-tools",
+    "kind": "setup"
+  },
+  {
+    "id": 197,
+    "name": "Redis",
+    "logo": "/images/app-logos/redis.svg",
+    "docs": "https://github.com/redis/mcp-redis",
+    "kind": "setup"
+  },
+  {
+    "id": 198,
+    "name": "Apache Airflow",
+    "logo": "/images/app-logos/apacheairflow.svg",
+    "docs": "https://github.com/yangkyeongmo/mcp-server-apache-airflow",
+    "kind": "community"
+  },
+  {
+    "id": 199,
+    "name": "Apache Kafka",
+    "logo": "/images/app-logos/apachekafka.svg",
+    "docs": "https://github.com/search?q=Apache+Kafka+MCP+server&type=repositories",
+    "kind": "discovery"
+  },
+  {
+    "id": 200,
+    "name": "Temporal",
+    "logo": "/images/app-logos/temporal.svg",
+    "docs": "https://github.com/temporal-cortex/mcp",
+    "kind": "community"
+  }
+]
