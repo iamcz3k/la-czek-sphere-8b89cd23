@@ -10,8 +10,7 @@ export const Route = createFileRoute("/about")({
       { title: "About Titus LaCzek — LACZEK" },
       {
         name: "description",
-        content:
-          "Who Titus LaCzek is: born 30 October 2007 in Uganda to a South African father and a Ugandan mother, one of 8 children, psychologist and atheist, and the mind behind LACZEK.",
+        content: `Titus LaCzek is ${profile.age} years old. Born 30 October 2007 in Uganda to a South African father and a Ugandan mother, one of 8 children, psychologist and atheist, and the mind behind LACZEK.`,
       },
       { property: "og:title", content: "About Titus LaCzek — LACZEK" },
       {
@@ -62,10 +61,11 @@ function About() {
         <p className="font-display text-lg font-bold text-primary">About</p>
         <h1 className="mt-3 text-5xl md:text-6xl">Titus LaCzek</h1>
         <p className="mt-6 max-w-2xl text-muted-foreground">
-          Known online as LACZEK. I was born on 30 October 2007 in Uganda to a South
-          African father and a Ugandan mother, which makes me both South African and
-          Ugandan. I grew up in a big house — I have {profile.siblings} siblings — and that
-          taught me two things early: how to read people, and how to work when it's loud.
+          Known online as LACZEK. I’m {profile.age} years old. I was born on 30 October
+          2007 in Uganda to a South African father and a Ugandan mother, which makes me
+          both South African and Ugandan. I grew up in a big house — I have {profile.siblings}
+          siblings — and that taught me two things early: how to read people, and how to work
+          when it's loud.
         </p>
         <p className="mt-4 max-w-2xl text-muted-foreground">
           Today I split my time between the studio, the code editor and security work.
