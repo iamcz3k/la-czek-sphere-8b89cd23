@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { BrandIcon } from "@/components/brand-icons";
-import { IMAGES, hobbies, socials, wa } from "@/lib/site-data";
+import { IMAGES, hobbies, profile, socials, wa } from "@/lib/site-data";
 import { HackBooking } from "@/components/hack-booking";
 import { TechStack } from "@/components/tech-stack";
 import { Button } from "@/components/ui/button";
@@ -115,6 +115,8 @@ function Index() {
             </h1>
             <p className="mt-4 max-w-md text-sm uppercase tracking-[0.2em] text-muted-foreground">
               Music · Code · Security · Mind
+            </p>            <p className="mt-3 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+              {profile.age} years old · Born 30 October 2007
             </p>
 
             <div className="relative mt-6">
