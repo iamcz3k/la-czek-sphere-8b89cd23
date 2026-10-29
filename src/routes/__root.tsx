@@ -11,6 +11,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { profile } from "../lib/site-data";
 
 function NotFoundComponent() {
   return (
@@ -141,8 +142,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               givenName: "Titus",
               familyName: "LaCzek",
               gender: "Male",
-              description:
-                "Titus LaCzek, known online as LACZEK, is a Ugandan-South African music producer, software developer, security trainer and psychologist based in Kampala, Uganda. Born 30 October 2007 to a South African father and a Ugandan mother, he produces music, builds websites, teaches cybersecurity and studies human behaviour. He is an atheist.",
+              description: `Titus LaCzek, known online as LACZEK, is ${profile.age} years old and is a Ugandan-South African music producer, software developer, security trainer and psychologist based in Kampala, Uganda. Born 30 October 2007 to a South African father and a Ugandan mother, he produces music, builds websites, teaches cybersecurity and studies human behaviour. He is an atheist.`,
               disambiguatingDescription:
                 "Music producer, software developer, security trainer, psychologist and atheist from Kampala, Uganda.",
               url: "https://laczek.dpdns.org/",
