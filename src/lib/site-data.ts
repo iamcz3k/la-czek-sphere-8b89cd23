@@ -111,12 +111,16 @@ export const hobbies = [
 
 const BIRTH_DATE = new Date("2007-10-30T00:00:00Z");
 
+const EAST_AFRICA_OFFSET_MS = 3 * 60 * 60 * 1000;
+
 export function currentAge(now: Date = new Date()) {
-  let age = now.getUTCFullYear() - BIRTH_DATE.getUTCFullYear();
+  // Use Uganda's calendar date (East Africa Time, UTC+3).
+  const eastAfricaNow = new Date(now.getTime() + EAST_AFRICA_OFFSET_MS);
+  let age = eastAfricaNow.getUTCFullYear() - BIRTH_DATE.getUTCFullYear();
   const beforeBirthday =
-    now.getUTCMonth() < BIRTH_DATE.getUTCMonth() ||
-    (now.getUTCMonth() === BIRTH_DATE.getUTCMonth() &&
-      now.getUTCDate() < BIRTH_DATE.getUTCDate());
+    eastAfricaNow.getUTCMonth() < BIRTH_DATE.getUTCMonth() ||
+    (eastAfricaNow.getUTCMonth() === BIRTH_DATE.getUTCMonth() &&
+      eastAfricaNow.getUTCDate() < BIRTH_DATE.getUTCDate());
   if (beforeBirthday) age -= 1;
   return age;
 }
