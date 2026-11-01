@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { useState } from 'react';
-import { Check, Copy, Search, ChevronLeft, ChevronRight, ExternalLink } from 'lucide-react';
+import { Check, Copy, Search, ChevronLeft, ChevronRight, ExternalLink, Settings } from 'lucide-react';
 import { SiteLayout } from '@/components/site-layout';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -23,6 +23,7 @@ function Playground() {
   const [onlyServers, setOnlyServers] = useState(false);
   const [page, setPage] = useState(0);
   const [copied, setCopied] = useState('');
+  const [dnsCopied, setDnsCopied] = useState(false);
   const [error, setError] = useState('');
   const filtered = playgroundApps.filter(app => (!onlyServers || app.endpoint) && app.name.toLowerCase().includes(query.toLowerCase()));
   const pages = Math.max(1, Math.ceil(filtered.length / 48));
@@ -31,10 +32,37 @@ function Playground() {
     try { await navigator.clipboard.writeText(url); setCopied(url); setError(''); }
     catch { setError('Copy unavailable. Select the link to copy it.'); }
   }
+  async function copyDns() {
+    try {
+      await navigator.clipboard.writeText('dns.adguard-dns.com');
+      setDnsCopied(true);
+      setError('');
+    } catch {
+      setError('Copy unavailable. Select dns.adguard-dns.com and copy it manually.');
+    }
+  }
   return <SiteLayout>
     <section className="px-5 py-14 md:px-8">
       <p className="eyebrow">LACZEK / Playground</p>
       <h1 className="mt-4 text-5xl md:text-7xl">MCP directory</h1>
+      <section aria-labelledby="private-dns-title" className="mt-8 rounded-lg border border-border bg-card p-5 md:p-6">
+        <div className="flex items-start gap-3">
+          <div className="grid h-10 w-10 shrink-0 place-items-center rounded-md bg-secondary"><Settings className="h-5 w-5" /></div>
+          <div className="min-w-0 flex-1">
+            <p className="eyebrow">ANDROID · PRIVATE DNS</p>
+            <h2 id="private-dns-title" className="mt-1 text-xl font-semibold">Set up AdGuard DNS</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Copy this provider hostname first. Then open Android Private DNS settings and paste it under “Private DNS provider hostname”.</p>
+            <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <code className="min-w-0 flex-1 select-all break-all rounded-md border border-border bg-background px-4 py-3 text-sm">dns.adguard-dns.com</code>
+              <Button type="button" variant="outline" className="shrink-0" onClick={copyDns}>{dnsCopied ? <Check className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}{dnsCopied ? 'Copied' : 'Copy DNS'}</Button>
+            </div>
+            <a href="intent:#Intent;action=android.settings.PRIVATE_DNS_SETTINGS;end" className="mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 sm:w-auto">
+              <Settings className="h-4 w-4" /> Open Private DNS Settings
+            </a>
+            <p className="mt-3 text-xs text-muted-foreground">Android may show a confirmation or open the general Settings screen instead. If needed, go to Network &amp; internet → Private DNS. Paste the hostname and save it yourself.</p>
+          </div>
+        </div>
+      </section>
       <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
         <div className="relative flex-1"><Search className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" /><Input aria-label="Search apps" placeholder="Search apps" className="h-10 pl-10" value={query} onChange={event => { setQuery(event.target.value); setPage(0); }} /></div>
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={onlyServers} onChange={event => { setOnlyServers(event.target.checked); setPage(0); }} />Verified endpoints only</label>
