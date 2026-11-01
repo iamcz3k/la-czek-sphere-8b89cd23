@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 import { BrandIcon } from "@/components/brand-icons";
-import { IMAGES, hobbies, profile, socials, wa } from "@/lib/site-data";
+import { IMAGES, hobbies, socials, wa } from "@/lib/site-data";
 import { HackBooking } from "@/components/hack-booking";
 import { TechStack } from "@/components/tech-stack";
 import { Button } from "@/components/ui/button";
