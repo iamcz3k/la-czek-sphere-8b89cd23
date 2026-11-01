@@ -41,6 +41,19 @@ function Playground() {
       setError('Copy unavailable. Select dns.adguard-dns.com and copy it manually.');
     }
   }
+  function openPrivateDnsSettings() {
+    if (!/Android/i.test(navigator.userAgent)) {
+      window.open('https://support.google.com/android/answer/9654714', '_blank', 'noopener,noreferrer');
+      return;
+    }
+
+    window.location.href = 'intent:#Intent;action=android.settings.PRIVATE_DNS_SETTINGS;package=com.android.settings;end';
+    window.setTimeout(() => {
+      if (document.visibilityState === 'visible') {
+        window.location.href = 'intent:#Intent;action=android.settings.SETTINGS;package=com.android.settings;end';
+      }
+    }, 900);
+  }
   return <SiteLayout>
     <section className="px-5 py-14 md:px-8">
       <p className="eyebrow">LACZEK / Playground</p>
@@ -56,9 +69,9 @@ function Playground() {
               <code className="min-w-0 flex-1 select-all break-all rounded-md border border-border bg-background px-4 py-3 text-sm">dns.adguard-dns.com</code>
               <Button type="button" variant="outline" className="shrink-0" onClick={copyDns}>{dnsCopied ? <Check className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}{dnsCopied ? 'Copied' : 'Copy DNS'}</Button>
             </div>
-            <a href="intent:#Intent;action=android.settings.PRIVATE_DNS_SETTINGS;end" className="mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 sm:w-auto">
+            <button type="button" onClick={openPrivateDnsSettings} className="mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 sm:w-auto">
               <Settings className="h-4 w-4" /> Open Private DNS Settings
-            </a>
+            </button>
             <p className="mt-3 text-xs text-muted-foreground">Android may show a confirmation or open the general Settings screen instead. If needed, go to Network &amp; internet → Private DNS. Paste the hostname and save it yourself.</p>
           </div>
         </div>
