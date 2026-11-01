@@ -12,6 +12,8 @@ export const Route = createFileRoute("/services")({
       { name: "description", content: "Custom web development, application engineering, UI/UX, authorized cybersecurity testing, deployment and maintenance by LaCzek." },
       { property: "og:title", content: "Services & Solutions | LaCzek" },
       { property: "og:description", content: "Build something useful with LaCzek. Explore services, starting prices and request a project quote." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "https://laczek.dpdns.org/services" }],
   }),
@@ -57,7 +59,7 @@ const serviceBrands: Record<string, Brand[]> = {
     { name: "Kotlin", icon: si.siKotlin }, { name: "Figma", icon: si.siFigma },
   ],
   "UI/UX and product design": [
-    { name: "Figma", icon: si.siFigma }, { name: "Adobe", icon: si.siAdobe },
+    { name: "Figma", icon: si.siFigma },
     { name: "Penpot", icon: si.siPenpot },
   ],
   "Website security assessment": [

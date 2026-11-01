@@ -7,6 +7,7 @@ import { IMAGES, hobbies, profile, socials, wa } from "@/lib/site-data";
 import { HackBooking } from "@/components/hack-booking";
 import { TechStack } from "@/components/tech-stack";
 import { Button } from "@/components/ui/button";
+import { GtaCountdown } from "@/components/gta-countdown";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -104,8 +105,9 @@ function Index() {
       <section className="relative">
         <div className="aura-hero relative overflow-hidden">
           <div className="relative px-5 pt-12 md:px-10 md:pt-16">
-            <div className="flex justify-end">
-              <Button asChild variant="outline" className="rounded-full border-primary/40 bg-background/70 text-foreground">
+            <div className="flex items-center justify-between gap-2 md:justify-end md:gap-6">
+              <GtaCountdown />
+              <Button asChild variant="outline" className="shrink-0 rounded-full border-primary/40 bg-background/70 px-3 text-xs text-foreground md:px-4 md:text-sm">
                 <Link to="/playground">Playground <ArrowUpRight aria-hidden="true" /></Link>
               </Button>
             </div>
@@ -115,8 +117,6 @@ function Index() {
             </h1>
             <p className="mt-4 max-w-md text-sm uppercase tracking-[0.2em] text-muted-foreground">
               Music · Code · Security · Mind
-            </p>            <p className="mt-3 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-              {profile.age} years old · Born 30 October 2007
             </p>
 
             <div className="relative mt-6">
