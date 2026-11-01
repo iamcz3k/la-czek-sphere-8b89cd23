@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import logo from "@/assets/gta-vi-logo.png.asset.json";
+
 import { gtaCountdown } from "@/lib/gta-countdown";
 
 export function GtaCountdown() {
@@ -20,7 +20,7 @@ export function GtaCountdown() {
       title="Official release date: 19 November 2026. Countdown to 00:00 UTC; regional unlock times may differ."
       className="flex shrink-0 items-center gap-2 rounded-sm text-foreground transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-ring"
     >
-      <img src={logo.url} alt="Grand Theft Auto VI logo" width={104} height={44} className="h-10 w-24 object-contain md:h-11 md:w-28" />
+      <img src="/images/gta-vi-logo.png" alt="Grand Theft Auto VI logo" width={104} height={44} className="h-10 w-24 object-contain md:h-11 md:w-28" />
       <div>
         <p className="text-[9px] leading-4 text-muted-foreground">19 NOV 2026</p>
         {remaining?.reached ? (

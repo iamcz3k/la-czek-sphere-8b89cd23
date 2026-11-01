@@ -7,7 +7,6 @@ import { IMAGES, hobbies, socials, wa } from "@/lib/site-data";
 import { HackBooking } from "@/components/hack-booking";
 import { TechStack } from "@/components/tech-stack";
 import { Button } from "@/components/ui/button";
-import { GtaCountdown } from "@/components/gta-countdown";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -106,7 +105,6 @@ function Index() {
         <div className="aura-hero relative overflow-hidden">
           <div className="relative px-5 pt-12 md:px-10 md:pt-16">
             <div className="flex items-center justify-between gap-2 md:justify-end md:gap-6">
-              <GtaCountdown />
               <Button asChild variant="outline" className="shrink-0 rounded-full border-primary/40 bg-background/70 px-3 text-xs text-foreground md:px-4 md:text-sm">
                 <Link to="/playground">Playground <ArrowUpRight aria-hidden="true" /></Link>
               </Button>
