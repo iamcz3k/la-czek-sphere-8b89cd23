@@ -1,17 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import {
   ArrowDownToLine,
-  ArrowUpRight,
   CalendarDays,
   Check,
-  Github,
-  MonitorPlay,
-  Package,
-  RotateCcw,
   Search,
   ShieldCheck,
   Smartphone,
-  Volume2,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { SiteLayout } from "@/components/site-layout";
@@ -19,8 +13,6 @@ import { Reveal } from "@/components/reveal";
 
 const APK_URL =
   "https://github.com/iamcz3k/zekify/releases/download/v2.0.1/Zekify-v2.0.1.apk";
-const RELEASE_URL = "https://github.com/iamcz3k/zekify/releases/tag/v2.0.1";
-const SOURCE_URL = "https://github.com/iamcz3k/zekify";
 
 export const Route = createFileRoute("/zekify")({
   head: () => ({
@@ -49,32 +41,22 @@ const features = [
   {
     icon: CalendarDays,
     title: "Live & upcoming matches",
-    text: "Switch between live action and upcoming fixtures from one football-focused home screen.",
+    text: "Keep up with live action and upcoming fixtures from one football-focused home screen.",
   },
   {
     icon: Search,
-    title: "Find the match",
-    text: "Search teams, matches and leagues, then narrow the list using the competition filters.",
-  },
-  {
-    icon: MonitorPlay,
-    title: "Choose a source",
-    text: "Open a match and choose from the streaming sources made available for that fixture.",
+    title: "Find matches",
+    text: "Search for teams, matches and competitions.",
   },
   {
     icon: Smartphone,
     title: "Made for Android",
-    text: "A native Android interface with a dedicated landscape player for watching in full screen.",
+    text: "A dedicated Android app with a full-screen landscape player.",
   },
   {
-    icon: Volume2,
-    title: "Player controls",
-    text: "Use the player controls for fit, refresh and volume while watching a stream.",
-  },
-  {
-    icon: RotateCcw,
-    title: "Connection recovery",
-    text: "The app includes network-aware loading and retry handling when a connection drops.",
+    icon: Check,
+    title: "Completely ad-free",
+    text: "Use Zekify without advertising interruptions.",
   },
 ];
 
@@ -112,14 +94,6 @@ function ZekifyPage() {
                   <ArrowDownToLine className="h-5 w-5" />
                   {isAndroid ? "Download for Android" : "Download APK"}
                 </a>
-                <a
-                  href={RELEASE_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex min-h-14 items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-4 text-sm font-bold uppercase tracking-[0.12em] transition-colors hover:border-[#ff8a3d] hover:text-[#ff8a3d]"
-                >
-                  Release details <ArrowUpRight className="h-4 w-4" />
-                </a>
               </div>
               <p className="mt-4 max-w-lg text-xs leading-relaxed text-muted-foreground">
                 {isAndroid
@@ -133,38 +107,12 @@ function ZekifyPage() {
               </div>
             </div>
 
-            <div className="relative mx-auto flex w-full max-w-[390px] items-center justify-center">
-              <div className="absolute inset-8 rounded-full bg-[#ff8a3d]/15 blur-[70px]" />
-              <div className="relative w-full rounded-[2.5rem] border border-white/10 bg-[#101010] p-6 shadow-[0_35px_100px_rgba(0,0,0,0.65)]">
-                <div className="absolute inset-x-12 top-0 h-px bg-gradient-to-r from-transparent via-[#ff8a3d]/70 to-transparent" />
-                <img
-                  src="/images/zekify-logo.svg"
-                  alt="Zekify football logo"
-                  className="mx-auto aspect-square w-44 rounded-[2rem] shadow-[0_18px_55px_rgba(255,138,61,0.12)] md:w-52"
-                />
-                <div className="mt-6 text-center">
-                  <p className="font-display text-5xl tracking-[0.12em]">ZEKIFY</p>
-                  <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.3em] text-[#ff8a3d]">
-                    Football. Without limits.
-                  </p>
-                </div>
-                <div className="mt-7 grid grid-cols-3 gap-2">
-                  {[
-                    ["LIVE", "Matches"],
-                    ["SOURCES", "Choose"],
-                    ["FULL", "Screen"],
-                  ].map(([value, label]) => (
-                    <div key={value} className="rounded-xl border border-white/10 bg-white/[0.035] px-2 py-3 text-center">
-                      <p className="text-xs font-extrabold text-[#ff8a3d]">{value}</p>
-                      <p className="mt-1 text-[9px] uppercase tracking-[0.12em] text-muted-foreground">{label}</p>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
-                  <span>Developed by Titus LaCzek</span>
-                  <span>v2.0.1</span>
-                </div>
-              </div>
+            <div className="mx-auto flex w-full max-w-[260px] items-center justify-center md:justify-end">
+              <img
+                src="/images/zekify-logo.svg"
+                alt="Zekify app logo"
+                className="h-44 w-44 rounded-[2rem] shadow-[0_18px_55px_rgba(255,138,61,0.12)] md:h-56 md:w-56"
+              />
             </div>
           </div>
         </section>
@@ -194,31 +142,6 @@ function ZekifyPage() {
                 </Reveal>
               );
             })}
-          </div>
-        </section>
-
-        <section className="mx-auto max-w-5xl px-5 pb-16 md:px-8 md:pb-20">
-          <div className="aura-plate rounded-2xl p-6 md:p-9">
-            <div className="flex flex-wrap items-start justify-between gap-4">
-              <div>
-                <p className="eyebrow">App preview</p>
-                <h2 className="mt-3 text-4xl md:text-6xl">Real screens. No mockups.</h2>
-              </div>
-              <span className="rounded-full border border-[#ff8a3d]/30 bg-[#ff8a3d]/10 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#ff8a3d]">
-                Screenshots in preparation
-              </span>
-            </div>
-            <div className="mt-7 grid gap-4 rounded-xl border border-dashed border-white/15 bg-black/20 p-6 text-center md:p-10">
-              <div className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-white/[0.05] text-[#ff8a3d]">
-                <Smartphone className="h-7 w-7" />
-              </div>
-              <p className="text-lg font-semibold">Genuine Zekify screenshots are being prepared</p>
-              <p className="mx-auto max-w-xl text-sm leading-relaxed text-muted-foreground">
-                This gallery will use captures from the actual Android app. The repository
-                contains the real app logo and APK, but no existing app screenshots, so
-                we won't fill this section with invented previews.
-              </p>
-            </div>
           </div>
         </section>
 
@@ -256,8 +179,8 @@ function ZekifyPage() {
               <ol className="mt-7 space-y-5">
                 {[
                   ["01", "Download", "Tap the APK button on your Android device."],
-                  ["02", "Allow install", "If prompted, allow your browser or file manager to install apps."],
-                  ["03", "Install", "Open the downloaded Zekify APK and complete installation."],
+                  ["02", "Check the download", "Make sure the APK came from the official Zekify GitHub release."],
+                  ["03", "Install", "Open the APK and follow Android's installation prompts. Keep Google Play Protect enabled."],
                   ["04", "Open Zekify", "Launch the app and browse the available matches."],
                 ].map(([number, title, text]) => (
                   <li key={number} className="flex gap-4">
@@ -269,39 +192,14 @@ function ZekifyPage() {
                   </li>
                 ))}
               </ol>
-              <div className="mt-8 rounded-xl border border-white/10 bg-white/[0.03] p-4">
-                <div className="flex items-center gap-2 text-sm font-semibold">
-                  <ShieldCheck className="h-4 w-4 text-[#ff8a3d]" /> Android installation note
-                </div>
-                <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                  Android may ask you to permit installs from the app used to open the APK.
-                  Only install APKs from sources you trust.
-                </p>
-              </div>
-            </div>
+              <p className="mt-7 text-xs leading-relaxed text-muted-foreground">
+                Android may scan apps installed outside the Play Store. Keep Play Protect
+                enabled. If it raises a warning, verify the APK and its source before
+                proceeding rather than disabling your device's protection.
+              </p>            </div>
           </div>
         </section>
 
-        <section className="mx-auto max-w-5xl px-5 pb-20 md:px-8">
-          <div className="flex flex-col gap-5 rounded-2xl border border-[#ff8a3d]/20 bg-[#ff8a3d]/[0.06] p-6 md:flex-row md:items-center md:justify-between md:p-8">
-            <div>
-              <p className="eyebrow">Open the project</p>
-              <h2 className="mt-3 text-4xl md:text-5xl">Made by LaCzek.</h2>
-              <p className="mt-3 text-sm text-muted-foreground">Source code, release history and app updates.</p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <a href={SOURCE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] hover:border-[#ff8a3d] hover:text-[#ff8a3d]">
-                <Github className="h-4 w-4" /> Source code <ArrowUpRight className="h-3 w-3" />
-              </a>
-              <a href={RELEASE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-xs font-bold uppercase tracking-[0.12em] text-black hover:bg-[#ff8a3d]">
-                <Package className="h-4 w-4" /> Releases <ArrowUpRight className="h-3 w-3" />
-              </a>
-            </div>
-          </div>
-          <p className="mt-5 text-center text-[11px] text-muted-foreground">
-            Zekify is an independent Android app by Titus LaCzek.
-          </p>
-        </section>
       </div>
     </SiteLayout>
   );
