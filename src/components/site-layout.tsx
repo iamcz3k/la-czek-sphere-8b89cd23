@@ -13,6 +13,7 @@ const nav = [
   { to: "/skills", label: "What I Do" },
   { to: "/hacking", label: "Hacking" },
   { to: "/projects", label: "Projects" },
+  { to: "/zekify", label: "Zekify" },
   { to: "/services", label: "Services" },
   { to: "/playground", label: "Playground" },
   { to: "/contact", label: "Contact" },
