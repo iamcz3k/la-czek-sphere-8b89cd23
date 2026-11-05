@@ -4,7 +4,6 @@ import {
   ArrowUpRight,
   CalendarDays,
   Check,
-  CircleHelp,
   Github,
   MonitorPlay,
   Package,
@@ -88,7 +87,7 @@ function ZekifyPage() {
 
   return (
     <SiteLayout>
-      <main className="overflow-hidden">
+      <div className="overflow-hidden">
         <section className="aura-hero relative px-5 pb-16 pt-12 md:px-10 md:pb-24 md:pt-20">
           <div className="pointer-events-none absolute -right-24 top-10 h-80 w-80 rounded-full bg-[#ff8a3d]/10 blur-[100px]" />
           <div className="relative mx-auto grid max-w-5xl items-center gap-12 md:grid-cols-[1.1fr_0.9fr]">
@@ -303,7 +302,7 @@ function ZekifyPage() {
             Zekify is an independent Android app by Titus LaCzek.
           </p>
         </section>
-      </main>
+      </div>
     </SiteLayout>
   );
 }
