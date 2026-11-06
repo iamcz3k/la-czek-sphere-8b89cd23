@@ -65,6 +65,8 @@ function ZekifyPage() {
   const [isAndroid, setIsAndroid] = useState(false);
   const [apkUrl, setApkUrl] = useState(FALLBACK_APK_URL);
   const [latestVersion, setLatestVersion] = useState("Latest");
+  const [releaseDate, setReleaseDate] = useState<string | null>(null);
+  const [releaseAge, setReleaseAge] = useState<string | null>(null);
 
   useEffect(() => {
     setIsAndroid(/Android/i.test(navigator.userAgent));
@@ -88,7 +90,7 @@ function ZekifyPage() {
         );
         if (!apk?.browser_download_url) return;
         setApkUrl(apk.browser_download_url);
-        setLatestVersion(release.tag_name?.replace(/^v/i, "") || "Latest");
+        setLatestVersion(release.tag_name?.replace(/^v/i, "") || "Latest");\n        if (release.published_at) {\n          const published = new Date(release.published_at);\n          setReleaseDate(published.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" }));\n          const updateAge = () => {\n            const seconds = Math.max(0, Math.floor((Date.now() - published.getTime()) / 1000));\n            const minutes = Math.floor(seconds / 60);\n            const hours = Math.floor(minutes / 60);\n            const days = Math.floor(hours / 24);\n            const ago = days > 0 ? `${days} ${days === 1 ? "day" : "days"}` : hours > 0 ? `${hours} ${hours === 1 ? "hour" : "hours"}` : minutes > 0 ? `${minutes} ${minutes === 1 ? "minute" : "minutes"}` : "just now";\n            setReleaseAge(ago === "just now" ? ago : `${ago} ago`);\n          };\n          updateAge();\n          const timer = window.setInterval(updateAge, 60_000);\n          return () => window.clearInterval(timer);\n        }
       })
       .catch(() => {
         // Keep the GitHub Releases page as a safe fallback if API lookup fails.
