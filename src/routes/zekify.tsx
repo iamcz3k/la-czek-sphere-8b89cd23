@@ -82,6 +82,7 @@ function ZekifyPage() {
       })
       .then((release: {
         tag_name?: string;
+        published_at?: string;
         html_url?: string;
         assets?: Array<{ name?: string; browser_download_url?: string }>;
       }) => {
@@ -90,7 +91,36 @@ function ZekifyPage() {
         );
         if (!apk?.browser_download_url) return;
         setApkUrl(apk.browser_download_url);
-        setLatestVersion(release.tag_name?.replace(/^v/i, "") || "Latest");\n        if (release.published_at) {\n          const published = new Date(release.published_at);\n          setReleaseDate(published.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" }));\n          const updateAge = () => {\n            const seconds = Math.max(0, Math.floor((Date.now() - published.getTime()) / 1000));\n            const minutes = Math.floor(seconds / 60);\n            const hours = Math.floor(minutes / 60);\n            const days = Math.floor(hours / 24);\n            const ago = days > 0 ? `${days} ${days === 1 ? "day" : "days"}` : hours > 0 ? `${hours} ${hours === 1 ? "hour" : "hours"}` : minutes > 0 ? `${minutes} ${minutes === 1 ? "minute" : "minutes"}` : "just now";\n            setReleaseAge(ago === "just now" ? ago : `${ago} ago`);\n          };\n          updateAge();\n\n        }
+        setLatestVersion(release.tag_name?.replace(/^v/i, "") || "Latest");
+        if (release.published_at) {
+          const published = new Date(release.published_at);
+          setReleaseDate(
+            published.toLocaleDateString(undefined, {
+              year: "numeric",
+              month: "long",
+              day: "numeric",
+            }),
+          );
+          const updateAge = () => {
+            const seconds = Math.max(
+              0,
+              Math.floor((Date.now() - published.getTime()) / 1000),
+            );
+            const minutes = Math.floor(seconds / 60);
+            const hours = Math.floor(minutes / 60);
+            const days = Math.floor(hours / 24);
+            const ago =
+              days > 0
+                ? `${days} ${days === 1 ? "day" : "days"}`
+                : hours > 0
+                  ? `${hours} ${hours === 1 ? "hour" : "hours"}`
+                  : minutes > 0
+                    ? `${minutes} ${minutes === 1 ? "minute" : "minutes"}`
+                    : "just now";
+            setReleaseAge(ago === "just now" ? ago : `${ago} ago`);
+          };
+          updateAge();
+        }
       })
       .catch(() => {
         // Keep the GitHub Releases page as a safe fallback if API lookup fails.
@@ -118,7 +148,7 @@ function ZekifyPage() {
                 Meet Zekify. Keep up with live and upcoming matches, find available
                 streams and watch in a full-screen Android player.
               </p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-8 flex flex-col items-start gap-2">
                 <a
                   href={apkUrl}
                   className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#ff8a3d] px-7 py-4 text-sm font-extrabold uppercase tracking-[0.14em] text-black transition-transform hover:-translate-y-0.5 hover:bg-[#ff9a59]"
@@ -126,7 +156,7 @@ function ZekifyPage() {
                   <ArrowDownToLine className="h-5 w-5" />
                   {isAndroid ? "Download for Android" : "Download APK"}
                 </a>
-                <p className="mt-2 text-[10px] text-muted-foreground">
+                <p className="text-[10px] leading-tight text-muted-foreground">
                   {releaseDate ? `Updated ${releaseDate}${releaseAge ? ` · ${releaseAge}` : ""}` : "Checking latest release…"}
                 </p>
               </div>
