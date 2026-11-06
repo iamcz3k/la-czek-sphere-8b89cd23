@@ -126,6 +126,9 @@ function ZekifyPage() {
                   <ArrowDownToLine className="h-5 w-5" />
                   {isAndroid ? "Download for Android" : "Download APK"}
                 </a>
+                <p className="mt-2 text-[10px] text-muted-foreground">
+                  {releaseDate ? `Updated ${releaseDate}${releaseAge ? ` · ${releaseAge}` : ""}` : "Checking latest release…"}
+                </p>
               </div>
               <p className="mt-4 max-w-lg text-xs leading-relaxed text-muted-foreground">
                 {isAndroid
