@@ -11,8 +11,9 @@ import { useEffect, useState } from "react";
 import { SiteLayout } from "@/components/site-layout";
 import { Reveal } from "@/components/reveal";
 
-const APK_URL =
-  "https://github.com/iamcz3k/zekify/releases/download/v2.0.1/Zekify-v2.0.1.apk";
+const RELEASE_API = "https://api.github.com/repos/iamcz3k/zekify/releases/latest";
+const FALLBACK_APK_URL =
+  "https://github.com/iamcz3k/zekify/releases/latest";
 
 export const Route = createFileRoute("/zekify")({
   head: () => ({
@@ -62,9 +63,38 @@ const features = [
 
 function ZekifyPage() {
   const [isAndroid, setIsAndroid] = useState(false);
+  const [apkUrl, setApkUrl] = useState(FALLBACK_APK_URL);
+  const [latestVersion, setLatestVersion] = useState("Latest");
 
   useEffect(() => {
     setIsAndroid(/Android/i.test(navigator.userAgent));
+
+    const controller = new AbortController();
+    fetch(RELEASE_API, {
+      headers: { Accept: "application/vnd.github+json" },
+      signal: controller.signal,
+    })
+      .then((response) => {
+        if (!response.ok) throw new Error("GitHub release lookup failed");
+        return response.json();
+      })
+      .then((release: {
+        tag_name?: string;
+        html_url?: string;
+        assets?: Array<{ name?: string; browser_download_url?: string }>;
+      }) => {
+        const apk = release.assets?.find((asset) =>
+          asset.name?.toLowerCase().endsWith(".apk"),
+        );
+        if (!apk?.browser_download_url) return;
+        setApkUrl(apk.browser_download_url);
+        setLatestVersion(release.tag_name?.replace(/^v/i, "") || "Latest");
+      })
+      .catch(() => {
+        // Keep the GitHub Releases page as a safe fallback if API lookup fails.
+      });
+
+    return () => controller.abort();
   }, []);
 
   return (
@@ -88,7 +118,7 @@ function ZekifyPage() {
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
-                  href={APK_URL}
+                  href={apkUrl}
                   className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#ff8a3d] px-7 py-4 text-sm font-extrabold uppercase tracking-[0.14em] text-black transition-transform hover:-translate-y-0.5 hover:bg-[#ff9a59]"
                 >
                   <ArrowDownToLine className="h-5 w-5" />
@@ -149,16 +179,16 @@ function ZekifyPage() {
           <div className="grid gap-5 md:grid-cols-[1.1fr_0.9fr]">
             <div className="rounded-2xl border border-white/10 bg-[#111] p-6 md:p-8">
               <p className="eyebrow">Latest build</p>
-              <h2 className="mt-3 text-5xl md:text-6xl">Zekify 2.0.1</h2>
+              <h2 className="mt-3 text-5xl md:text-6xl">Zekify {latestVersion}</h2>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-                The current public Android release, built from the native-android-v2
-                branch and published through GitHub Releases.
+                Latest public Android release, automatically detected from GitHub
+                Releases. This page updates itself when a new APK is published.
               </p>
               <div className="mt-7 divide-y divide-white/10">
                 {[
-                  ["Version", "2.0.1"],
+                  ["Version", latestVersion],
                   ["Package ID", "com.v3x.zekify"],
-                  ["APK size", "8.9 MB"],
+                  ["Download", "Latest APK"],
                   ["Platform", "Android"],
                   ["Developer", "Titus LaCzek"],
                 ].map(([label, value]) => (
@@ -168,7 +198,7 @@ function ZekifyPage() {
                   </div>
                 ))}
               </div>
-              <a href={APK_URL} className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#ff8a3d] px-6 py-4 text-sm font-extrabold uppercase tracking-[0.14em] text-black transition-opacity hover:opacity-90">
+              <a href={apkUrl} className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#ff8a3d] px-6 py-4 text-sm font-extrabold uppercase tracking-[0.14em] text-black transition-opacity hover:opacity-90">
                 <ArrowDownToLine className="h-4 w-4" /> Download APK
               </a>
             </div>
